@@ -84,8 +84,10 @@ Satire. After the fact.
 
 <table>
 <tr>
-<td width="500" align="center"><strong>Investors, 2014</strong><br><img src="assets/examples/why-would-i-deceive-you.gif" alt="Close-up of Elizabeth Holmes with the subtitle, Why would I deceive you?" width="480"></td>
-<td align="center"><strong>This skill, 2014</strong><br><img src="assets/examples/theranos-cursor.png" alt="Satirical Cursor scan of Theranos: demo declined, two former Secretaries of State and zero lab scientists, one finger-prick and 200+ tests claimed, verdict RUN" width="412"></td>
+<td align="center"><strong>Investors, 2014</strong><br><img src="assets/examples/why-would-i-deceive-you.gif" alt="Close-up of Elizabeth Holmes with the subtitle, Why would I deceive you?" width="360"></td>
+</tr>
+<tr>
+<td align="center"><strong>This skill, 2014</strong><br><img src="assets/examples/theranos-cursor.png" alt="Satirical Cursor scan of Theranos: the prompt, ranked red flags, and verdict RUN" width="860"></td>
 </tr>
 </table>
 

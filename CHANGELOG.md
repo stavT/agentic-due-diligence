@@ -3,6 +3,7 @@
 ## 1.3.1
 
 - Replaced the portrait on the Theranos satire card with the "Why would I deceive you?" GIF and removed the photo credit.
+- Cropped the satire scan to the prompt, the red-flag table, and the verdict, and stacked it under the GIF so the table stays readable.
 
 ## 1.3.0
 
