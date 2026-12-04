@@ -43,7 +43,7 @@ Search the legal name on EDGAR. Brand-name searches miss issuers.
 
 ### Runway estimate
 
-Write this block or write `Runway: not estimated — inputs not found.`
+If a filing states cash and cash used in operations, estimate months as cash divided by that outflow over the period the filing states. Show the arithmetic and label it an estimate from the filing. Otherwise write this block, or write `Runway: not estimated — inputs not found.`
 
 ```text
 Runway (estimate, not a fact):
@@ -65,6 +65,7 @@ Pick a cost assumption and show it ("this run used $20,000 fully loaded per pers
 | Investor page does not list the company, while the company lists the investor | 3 |
 | Related persons on Form D overlap the board in a way phase 4 should score | hand off to phase 4 — do not double-count |
 | Filing, investor post, and amount all agree | green flag |
+| The filing states going-concern doubt, or cash that does not cover the burn or obligations in that filing | score once, from the rubric | Quote it in findings. Do not also score it as leverage. |
 
 Undisclosed does not mean illegal. Many companies file late or not in a way your search found. Say "no Form D found on <date>" rather than "they hid the round."
 

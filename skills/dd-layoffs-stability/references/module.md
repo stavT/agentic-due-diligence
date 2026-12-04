@@ -48,6 +48,7 @@ site:layoffs.fyi "<COMPANY>"
 | Company says "performance exits" and a notice or a tracker says a mass layoff in the same month | 4 — the conflict is the flag |
 | PE-owned and a public downgrade, a distressed multiple, or interest that filings say the business does not cover | 4 |
 | PE-owned and no rating found | no score — gap, not a clean bill |
+| A filing shows cash that does not cover stated burn or near-term obligations | score once, from the funding rubric row. Do not add a second flag for the same cash figure. The PE row above does not cover a company with no PE sponsor. |
 
 Phase 5 departures of a few executives are not automatically a layoff. Say which one you are looking at.
 

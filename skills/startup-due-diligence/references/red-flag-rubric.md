@@ -34,6 +34,10 @@ Use the row that matches. If two rows match, take the higher score and say why.
 | --- | --- | --- |
 | No product, no customers, and no revenue, while the company is open about being pre-revenue | 3 | Early is not fraud. The gap is still material. |
 | No product, customers, or revenue, while the site claims them | 5 | The story and the evidence point opposite ways. |
+| A filing states substantial doubt about continuing as a going concern, or states cash that does not cover the burn or the obligations the same filing states for the coming year | 5 in invest and partner. 4 in hire. | Quote the cash figure and the obligation or the burn. A risk-factor sentence that does not state doubt is not this row. |
+| The company lowers a reported revenue, volume, or customer figure and does not state the old figure or how the two reconcile | 5 in invest when the higher figure was used to raise money or to claim scale. 4 otherwise. | The company contradicted its own traction. |
+| Named reporting says the work is done by a different mechanism than the one the company sells, and nothing in the evidence rebuts it | 5 in invest and partner when that mechanism is the product. 4 in hire. | Shape only: the site says automation, the reporting says people do the work. A complaint's allegation stays on the legal rows until a judgment or a reported investigation states the mechanism. |
+| A registry strike-off or dissolution notice, including one later discontinued | 3 | The register moved to remove the company. An entered insolvency or winding-up order is 5. |
 | Unverifiable traction numbers (growth, revenue, "dozens of agencies") with no named source | 4 | You cannot underwrite a number you cannot trace. Becomes 5 if a filing or contract record contradicts it. |
 | Team of all sales and business development, no visible engineers, for a company that says it builds a product | 4 | Nothing in public shows who builds the thing. |
 | Opaque funding (no Form D, no investor named, aggregator blank) | 3 | 4 in invest mode if the round size is doing work in the pitch. 2 in hire mode if stability is otherwise evidenced. |

@@ -49,7 +49,8 @@ Office label, pick one: registered-agent mill, coworking or virtual office, ordi
 
 | Signal | Typical score | Notes |
 | --- | --- | --- |
-| You cannot pick a single legal entity | blocking | Verdict `pass`. Stop. |
+| You cannot pick a single legal entity | blocking | Verdict `pass`. Stop. Two candidates, or a site and a filing that name different operators. |
+| One brand, the same people, and no second entity, but the suffix, file number, or agent is missing | no score | Lock the operating name. Put each missing field in Gaps. Do not stop. |
 | Claimed history starts years before the formation date | 4 | Confirm you have the right entity before you score it. |
 | Dissolved or forfeited status while hiring or fundraising | 5 | Quote the status and the as-of date. |
 | Principal office is only the registered agent, and no other office exists | 2 | Common early. Pair it with product and people before it matters. |
@@ -65,4 +66,4 @@ Office label, pick one: registered-agent mill, coworking or virtual office, ordi
 5. Open one Wayback snapshot from at least a year ago, or write **not found** if the domain has no history.
 6. List lookalikes you opened and rejected, with the field that separated them.
 
-Do not start phase 2 until the lock is written or you have decided the entity cannot be locked.
+Do not start phase 2 until the lock is written or you have decided two entities still fit. A missing suffix does not by itself mean the entity cannot be locked.

@@ -35,7 +35,7 @@ Copy this file. Delete the italic notes as you fill it. Do not add sections. The
 | Domain and creation date | | | |
 | Lookalikes rejected | | | |
 
-*If Entity locked is no, skip to Gaps and write `Verdict (<mode>): pass — entity not disambiguated.`*
+*If two or more entities still fit, set Entity locked to no, skip to Gaps, and write `Verdict (<mode>): pass — entity not disambiguated.` A missing suffix or file number, with one brand and no competing entity, stays a gap. Lock the operating name and continue.*
 
 ## Evidence log
 

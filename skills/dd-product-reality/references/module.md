@@ -46,6 +46,7 @@ site:<DOMAIN> "years" (experience OR building OR research OR deployed)
 | Signal | Typical score |
 | --- | --- |
 | Manifesto, no product page, no docs, no customers, and the company implies it is in market | 4, or 5 if they also claim revenue or deployed customers |
+| Named reporting says a different mechanism does the work the company says its product does, and the evidence has no rebuttal | 5 in invest and partner when that mechanism is the product. 4 in hire. | Use the rubric row. Do not treat a single anonymous review as this row. |
 | "X years of work" squeezed into a formation that is much younger, or "X years delivered in Y weeks" | 4 when they use it as proof of maturity |
 | Customer logos you cannot tie to a named person or a customer-side source | 3 |
 | Pricing and docs both absent, and careers is mostly sales roles | 3, and feed phase 5 |

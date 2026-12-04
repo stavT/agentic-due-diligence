@@ -33,7 +33,7 @@ The reliability ladder is [skills/startup-due-diligence/references/source-reliab
 
 ## Phase order
 
-Do phase 1 before anything else. Write the entity lock. If you cannot tell which legal entity the URL belongs to, stop. Verdict is `pass` for every mode, reason: entity not disambiguated.
+Do phase 1 before anything else. Write the entity lock. If two or more entities still fit, or a site and a filing name different operators, stop. Verdict is `pass` for every mode, reason: entity not disambiguated. A missing suffix, with one brand and no competing entity, is a gap. Lock the operating name and continue.
 
 After the lock, phases 2–12 may run in any order or in parallel. Do not skip phase 5. It is the highest-signal module.
 
@@ -106,13 +106,13 @@ Use the highest applicable row. Do not average your way past a blocking flag.
 
 **Invest**
 
-- `pass` — entity not locked; or a severity-5 flag on product truth, fabricated traction, sanctions, or governance that hides who controls the company.
+- `pass` — entity not locked; or a severity-5 flag on product truth, fabricated traction, a filing's going-concern doubt, cash the same filing shows does not cover stated near-term obligations, sanctions, or governance that hides who controls the company.
 - `watch` — the story might be real, but a material number is unsupported, or severity-3/4 flags would need primary documents to clear.
 - `invest` — entity, product, and customers are verified, funding claims match records, and no severity-4 or severity-5 flag is open.
 
 **Partner**
 
-- `pass` — entity not locked; delivery is unverified and the deal depends on it; contract or certification claims are false; or a sanctions or export-list hit is on the entity.
+- `pass` — entity not locked; delivery is unverified and the deal depends on it; contract or certification claims are false; a filing states going-concern doubt or shows cash that does not cover stated near-term obligations; or a sanctions or export-list hit is on the entity.
 - `watch` — some delivery evidence, with open gaps on capacity or on a claim the deal would rely on.
 - `partner` — delivery is verified, the team is stable enough to perform, and claims match records.
 
@@ -142,6 +142,8 @@ Finish this in phase 1. Paste it into the entity lock.
 - [ ] Lookalikes you rejected, and the field that separated them (state, suffix, domain, founder)
 
 Add the city, the legal suffix, or the domain to later queries when the short name collides.
+
+Entity locked is **no** only when two or more entities still fit, or when a site and a filing name different operators. One brand, the same people, and no second entity in the evidence is a lock. A missing suffix, file number, agent, or street is a gap on that lock. Do not stop the scan for the gap.
 
 ## Minimum bar before you write the verdict
 

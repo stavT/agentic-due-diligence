@@ -2,7 +2,7 @@
 
 Use this when you can spawn sub-agents. The orchestrator owns the entity lock and the verdict. Sub-agents do not score the company and do not write the verdict. They return evidence rows and phase notes.
 
-Phase 1 is not parallel. Fan out only after the lock is written. If the lock fails, do not fan out. Verdict is `pass`.
+Phase 1 is not parallel. Fan out only after the lock is written. If two entities still fit, do not fan out. Verdict is `pass`. A missing suffix, with one brand and no competing entity, is a gap. Lock the operating name and fan out.
 
 ## Orchestrator prompt
 
@@ -12,8 +12,9 @@ You are the diligence orchestrator. Read AGENTS.md in this repository and run a 
 Role, if hire: <title or delete>
 Leads from me, all unverified: <none or sentences>
 
-Do phase 1 yourself (skills/dd-entity-registry/references/module.md). Write the entity lock. If you cannot lock the entity, stop and emit:
+Do phase 1 yourself (skills/dd-entity-registry/references/module.md). Write the entity lock. If two entities still fit, or a site and a filing name different operators, stop and emit:
 Verdict (<mode>): pass — entity not disambiguated.
+A missing suffix or file number, with one brand and no competing entity, is a gap. Lock the operating name and continue.
 
 If you lock it, spawn the sub-agents in the table below. Paste the same entity lock into each brief. They must not research a lookalike.
 

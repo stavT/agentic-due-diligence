@@ -44,6 +44,7 @@ Same-name companies will dominate this search. Require the legal suffix, the sta
 
 | Signal | Typical score |
 | --- | --- |
+| A registry strike-off or dissolution notice, including one later discontinued | 3 | An entered insolvency or winding-up order is 5. |
 | Exact-name hit on a sanctions, export, or debarment list | 5 |
 | Open judgment for fraud, wage theft, or a contracting ban | 5 |
 | Employment suits as a pattern (several, recent), not a single filing | 4 |

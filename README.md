@@ -117,7 +117,7 @@ The report shape is [report.md](skills/startup-due-diligence/references/report.m
 ## How it works
 
 1. `using-due-diligence` picks the skill.
-2. Phase 1 locks the legal entity. If it will not lock, the verdict is `pass`.
+2. Phase 1 locks the legal entity. If two entities still fit, the verdict is `pass`. A missing suffix, with one brand and no competing entity, is a gap, and the scan continues.
 3. Phases 2–11 run after the lock. People patterns are mandatory. Hire mode adds role fit.
 4. The orchestrator writes one evidence log and one verdict. Phase notes do not.
 
