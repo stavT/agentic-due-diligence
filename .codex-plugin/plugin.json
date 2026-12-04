@@ -1,0 +1,34 @@
+{
+  "name": "agentic-due-diligence",
+  "version": "1.0.0",
+  "description": "Evidence-backed startup due diligence skills for hire, invest, and partner scans.",
+  "author": {
+    "name": "Agentic Due Diligence contributors",
+    "url": "https://github.com/stavT/agentic-due-diligence"
+  },
+  "homepage": "https://github.com/stavT/agentic-due-diligence",
+  "repository": "https://github.com/stavT/agentic-due-diligence",
+  "license": "MIT",
+  "keywords": [
+    "due-diligence",
+    "startup",
+    "skills",
+    "research"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agentic Due Diligence",
+    "shortDescription": "Evidence-backed company diligence for coding agents",
+    "longDescription": "Run a hire, invest, or partner scan. The agent locks the legal entity, researches public sources, and returns ranked red flags with a source on every claim.",
+    "developerName": "Agentic Due Diligence contributors",
+    "category": "Research",
+    "capabilities": ["Interactive", "Read"],
+    "defaultPrompt": [
+      "Run a full diligence scan on this company URL."
+    ],
+    "websiteURL": "https://github.com/stavT/agentic-due-diligence",
+    "brandColor": "#8B5CF6",
+    "composerIcon": "./assets/mascot.svg",
+    "logo": "./assets/mascot.svg"
+  }
+}

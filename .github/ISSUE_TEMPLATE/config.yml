@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Responsible use
+    url: https://github.com/stavT/agentic-due-diligence/blob/main/SECURITY.md
+    about: Read this before requesting a skill that contacts people or collects private data.

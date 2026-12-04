@@ -1,0 +1,18 @@
+{
+  "name": "agentic-due-diligence",
+  "description": "Evidence-backed startup due diligence skills for hire, invest, and partner scans.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Agentic Due Diligence contributors"
+  },
+  "homepage": "https://github.com/stavT/agentic-due-diligence",
+  "repository": "https://github.com/stavT/agentic-due-diligence",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "due-diligence",
+    "startup",
+    "research",
+    "agents"
+  ]
+}

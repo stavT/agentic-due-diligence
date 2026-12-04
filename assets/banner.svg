@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Agentic Due Diligence banner">
+  <title>Agentic Due Diligence</title>
+  <defs>
+    <radialGradient id="blob" cx="38%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="42%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A1030"/>
+      <stop offset="100%" stop-color="#0E0A18"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="980" cy="40" r="160" fill="#7C5CFC" opacity="0.16"/>
+  <circle cx="140" cy="300" r="120" fill="#8B5CF6" opacity="0.12"/>
+  <g transform="translate(78,48) scale(1.1)">
+    <path d="M 120.00,30.00 C 128.93,30.00 135.95,52.84 146.79,57.33 C 157.63,61.82 178.74,50.63 185.05,56.95 C 191.37,63.26 180.18,84.37 184.67,95.21 C 189.16,106.05 212.00,113.07 212.00,122.00 C 212.00,130.93 189.16,137.95 184.67,148.79 C 180.18,159.63 191.37,180.74 185.05,187.05 C 178.74,193.37 157.63,182.18 146.79,186.67 C 135.95,191.16 128.93,214.00 120.00,214.00 C 111.07,214.00 104.05,191.16 93.21,186.67 C 82.37,182.18 61.26,193.37 54.95,187.05 C 48.63,180.74 59.82,159.63 55.33,148.79 C 50.84,137.95 28.00,130.93 28.00,122.00 C 28.00,113.07 50.84,106.05 55.33,95.21 C 59.82,84.37 48.63,63.26 54.95,56.95 C 61.26,50.63 82.37,61.82 93.21,57.33 C 104.05,52.84 111.07,30.00 120.00,30.00 Z" fill="url(#blob)"/>
+    <ellipse cx="86" cy="92" rx="28" ry="16" fill="#FFFFFF" opacity="0.22"/>
+    <ellipse cx="104" cy="118" rx="6.5" ry="12" fill="#1C1430"/>
+    <ellipse cx="136" cy="118" rx="6.5" ry="12" fill="#1C1430"/>
+  </g>
+  <text x="390" y="158" fill="#F5F3FF" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700">Agentic Due Diligence</text>
+  <text x="392" y="206" fill="#C4B5FD" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial, sans-serif" font-size="24">An AI agent skill for startup due diligence</text>
+  <rect x="392" y="236" width="148" height="8" rx="4" fill="#8B5CF6"/>
+</svg>

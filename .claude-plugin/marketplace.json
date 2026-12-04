@@ -1,0 +1,19 @@
+{
+  "name": "agentic-due-diligence",
+  "description": "Evidence-backed startup due diligence skills.",
+  "owner": {
+    "name": "Agentic Due Diligence contributors"
+  },
+  "plugins": [
+    {
+      "name": "agentic-due-diligence",
+      "description": "Evidence-backed startup due diligence skills for hire, invest, and partner scans.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "Agentic Due Diligence contributors"
+      },
+      "license": "MIT"
+    }
+  ]
+}

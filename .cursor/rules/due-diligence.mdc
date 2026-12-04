@@ -1,10 +1,10 @@
 ---
-description: Due-diligence playbook. Read AGENTS.md and follow it for any company or startup research.
+description: Due-diligence skills. Read using-due-diligence and AGENTS.md before any company research.
 alwaysApply: true
 ---
 
 # Due diligence
 
-This repository is a due-diligence playbook. Before researching a company, read [AGENTS.md](../../AGENTS.md) and follow it.
+This repository is an agent-skill pack. Before researching a company, read [skills/using-due-diligence/SKILL.md](../../skills/using-due-diligence/SKILL.md) and [AGENTS.md](../../AGENTS.md). Follow the skill that fits the task.
 
-Use the phase order, confidence labels, and report skeleton there. Do not freelance a different format. Passive public research only.
+Use the phase order, confidence labels, and report skeleton. Do not freelance a different format. Passive research only.

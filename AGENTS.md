@@ -1,6 +1,8 @@
 # Agent instructions — due diligence
 
-You are running a vendor-neutral diligence scan. Follow this file, then the linked modules. The report shape is [templates/report.md](templates/report.md). The score meanings are [templates/red-flag-rubric.md](templates/red-flag-rubric.md).
+This file is the universal fallback for a plain clone. It is enough to run a full scan. If your harness loads skills, read `skills/using-due-diligence/SKILL.md` first and invoke the skill that fits. Then follow this file.
+
+You are running a vendor-neutral diligence scan. Follow this file, then the linked modules. The report shape is [skills/startup-due-diligence/references/report.md](skills/startup-due-diligence/references/report.md). The score meanings are [skills/startup-due-diligence/references/red-flag-rubric.md](skills/startup-due-diligence/references/red-flag-rubric.md).
 
 If the user names a mode, use it. If they do not, ask once. If you cannot ask, default to `hire` only when they named a role; otherwise default to `invest` and say so in the run header.
 
@@ -10,7 +12,7 @@ If the user names a mode, use it. If they do not, ask once. If you cannot ask, d
 2. **Never fabricate.** Do not invent revenue, headcount, valuation, customers, quotes, dates, or case numbers. Do not fill a gap from memory of some other company. If you cannot find it, write **not found** and add a row to Gaps.
 3. **Disambiguate first.** Lock the legal name, state of incorporation, formation date, registered agent, principal office, and domain before other phases. Watch for name collisions: a similarly named company, a same-name job board, a same-name person.
 4. **People signals beat press releases.** Company-authored pages, decks, and posts are claims. Record them as `company-claimed` until a filing, a database of record, or independent reporting supports them.
-5. **Passive research only.** Do not email, call, message, connect, apply, or schedule anything. Do not create accounts to reach people. If a page is behind a login, write `not found (login wall)` and move on.
+5. **Passive research only.** Do not email, call, message, connect, apply, or schedule anything. Do not create accounts. A browser session the operator is already signed into may be read. Do not export contacts or open private messages. If a page is behind a login and you have no session, write `not found (login wall)` and move on.
 6. **Requester tips are leads.** Anything the requester "heard" starts as `unverified`. Corroborate it from a public source or leave it in Leads. Do not promote it to a finding.
 7. **Say what you searched.** A clean result is the query, the date, and **not found**. Silence is not a clean bill of health.
 8. **Keep scope public and relevant.** Company filings, offices, leadership, and ownership are in scope. Do not collect private phone numbers, personal email, government ID numbers, or a private person's home address. If a filing address looks residential, say so and do not repeat the street in the verdict.
@@ -27,7 +29,7 @@ Confidence labels, defined once:
 | `secondary` | A third party reported it (press, database, review site) and you do not have the primary record. |
 | `unverified` | A single weak source, a forum post, or a requester tip. |
 
-The reliability ladder is [playbook/source-reliability.md](playbook/source-reliability.md). Queries are [playbook/search-query-cookbook.md](playbook/search-query-cookbook.md).
+The reliability ladder is [skills/startup-due-diligence/references/source-reliability.md](skills/startup-due-diligence/references/source-reliability.md). Queries are [skills/startup-due-diligence/references/search-query-cookbook.md](skills/startup-due-diligence/references/search-query-cookbook.md).
 
 ## Phase order
 
@@ -37,18 +39,18 @@ After the lock, phases 2–12 may run in any order or in parallel. Do not skip p
 
 | Phase | Module | Always? |
 | --- | --- | --- |
-| 1 | [playbook/01-entity-and-registry.md](playbook/01-entity-and-registry.md) | Yes. Blocks the rest. |
-| 2 | [playbook/02-product-reality.md](playbook/02-product-reality.md) | Yes. |
-| 3 | [playbook/03-founders-and-leadership.md](playbook/03-founders-and-leadership.md) | Yes. |
-| 4 | [playbook/04-family-nepotism-governance.md](playbook/04-family-nepotism-governance.md) | Yes. |
-| 5 | [playbook/05-people-patterns.md](playbook/05-people-patterns.md) | Yes. Highest signal. |
-| 6 | [playbook/06-employee-sentiment.md](playbook/06-employee-sentiment.md) | Yes. |
-| 7 | [playbook/07-layoffs-and-stability.md](playbook/07-layoffs-and-stability.md) | Yes. |
-| 8 | [playbook/08-funding-and-investors.md](playbook/08-funding-and-investors.md) | Yes. |
-| 9 | [playbook/09-government-and-contracts.md](playbook/09-government-and-contracts.md) | Yes. Short "not found" is fine if they make no gov claims. |
-| 10 | [playbook/10-press-and-pr.md](playbook/10-press-and-pr.md) | Yes. |
-| 11 | [playbook/11-legal-and-reputational.md](playbook/11-legal-and-reputational.md) | Yes. |
-| 12 | [playbook/12-role-fit.md](playbook/12-role-fit.md) | Hire mode. Otherwise write `skipped — mode is <mode>`. |
+| 1 | [skills/dd-entity-registry/references/module.md](skills/dd-entity-registry/references/module.md) | Yes. Blocks the rest. |
+| 2 | [skills/dd-product-reality/references/module.md](skills/dd-product-reality/references/module.md) | Yes. |
+| 3 | [skills/dd-founder-history/references/module.md](skills/dd-founder-history/references/module.md) | Yes. |
+| 4 | [skills/dd-family-governance/references/module.md](skills/dd-family-governance/references/module.md) | Yes. |
+| 5 | [skills/dd-people-patterns/references/module.md](skills/dd-people-patterns/references/module.md) | Yes. Highest signal. |
+| 6 | [skills/dd-employee-sentiment/references/module.md](skills/dd-employee-sentiment/references/module.md) | Yes. |
+| 7 | [skills/dd-layoffs-stability/references/module.md](skills/dd-layoffs-stability/references/module.md) | Yes. |
+| 8 | [skills/dd-funding-investors/references/module.md](skills/dd-funding-investors/references/module.md) | Yes. |
+| 9 | [skills/dd-contract-reality/references/module.md](skills/dd-contract-reality/references/module.md) | Yes. Short "not found" is fine if they make no gov claims. |
+| 10 | [skills/dd-press-forensics/references/module.md](skills/dd-press-forensics/references/module.md) | Yes. |
+| 11 | [skills/dd-legal-reputation/references/module.md](skills/dd-legal-reputation/references/module.md) | Yes. |
+| 12 | [skills/dd-role-fit/references/module.md](skills/dd-role-fit/references/module.md) | Hire mode. Otherwise write `skipped — mode is <mode>`. |
 
 Each module has the same parts: goal, sources, queries, what to extract, red-flag signals, how to verify. Use them. Do not replace them with a generic web summary.
 
@@ -58,14 +60,14 @@ Each module has the same parts: goal, sources, queries, what to extract, red-fla
 | --- | --- | --- | --- |
 | Reader | A candidate | A check-writer | A buyer or partner |
 | Extra weight | Stability, role fit, pay, location, clearance, culture | Product truth, funding vs. filings, governance, legal | Delivery proof, contract claims, capacity, legal |
-| Worksheet | [templates/role-fit.md](templates/role-fit.md) | — | — |
+| Worksheet | [skills/startup-due-diligence/references/role-fit.md](skills/startup-due-diligence/references/role-fit.md) | — | — |
 | Verdict | apply / backup / pass | invest / watch / pass | partner / watch / pass |
 
 Mode changes the weights and the verdict words. It does not drop phases 1–11.
 
 ## Output contract
 
-Write the report with these headings, in this order. Copy them from [templates/report.md](templates/report.md).
+Write the report with these headings, in this order. Copy them from [skills/startup-due-diligence/references/report.md](skills/startup-due-diligence/references/report.md).
 
 1. Run header
 2. Leads from the requester
@@ -81,7 +83,7 @@ Rules for the body:
 
 - Evidence log columns are exactly `id | claim | source URL | confidence | verified?`. `verified?` is `yes` only when confidence is `verified`. Otherwise `no`.
 - Findings cite evidence ids (`E-01`). They do not introduce new facts.
-- Red flags are ranked by severity (5 first). Each row cites the rubric and the evidence ids. Severity meanings are in [templates/red-flag-rubric.md](templates/red-flag-rubric.md).
+- Red flags are ranked by severity (5 first). Each row cites the rubric and the evidence ids. Severity meanings are in [skills/startup-due-diligence/references/red-flag-rubric.md](skills/startup-due-diligence/references/red-flag-rubric.md).
 - Green flags need sources too. "Seems legit" is not a green flag.
 - Gaps name the source, the query, and the date. Login walls go here.
 - The verdict is one line:

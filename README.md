@@ -1,76 +1,165 @@
-# Agentic-Due-Dilligence-
+# Agentic Due Diligence: an AI agent skill for startup due diligence
 
-Agent-ready, vendor-neutral due diligence. Point any LLM agent at this repo with one prompt and it runs the same evidence-backed company scan: Claude Code, Cursor, Codex, or a custom agent.
+<p align="center">Point any coding agent at this repo. Get one evidence-backed scan, with a source on every claim.</p>
 
-The agent reads public sources only. It does not contact the company, apply, or message employees. Every claim in the report gets a source URL and a confidence label, or it is written as **not found**.
+<p align="center">
+  <img src="assets/mascot.svg" alt="A purple rounded star mascot with two oval eyes" width="180">
+</p>
 
-No real companies live in this repo. Targets are filled in at run time. The sample uses **Example Co.**
+<p align="center">
+  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-8B5CF6?style=flat-square"></a>
+  <a href="skills/"><img alt="14 skills" src="https://img.shields.io/badge/skills-14-7C5CFC?style=flat-square"></a>
+  <a href="#claude-code"><img alt="Works with Claude Code" src="https://img.shields.io/badge/Claude%20Code-supported-8B5CF6?style=flat-square"></a>
+  <a href="#cursor"><img alt="Works with Cursor" src="https://img.shields.io/badge/Cursor-supported-7C5CFC?style=flat-square"></a>
+  <a href="#codex"><img alt="Works with Codex" src="https://img.shields.io/badge/Codex-supported-8B5CF6?style=flat-square"></a>
+  <a href="AGENTS.md"><img alt="AGENTS.md fallback" src="https://img.shields.io/badge/AGENTS.md-fallback-7C5CFC?style=flat-square"></a>
+</p>
 
-## 30-second quickstart
+<p align="center">
+  <img src="assets/banner.svg" alt="Agentic Due Diligence banner on a dark background" width="880">
+</p>
 
-Paste this. Replace the company URL and pick one mode.
+The agent reads public sources. It does not contact the company. Company pages count as claims. Empty searches are written as **not found**. No real companies are stored in this repo. The sample is Example Co.
+
+## Best with always-on agents
+
+This pack is designed to work best with always-on agents such as Grok Bot, Dots, and other persistent agents. They can run a long multi-phase scan in the background, keep a signed-in browser the operator already uses so login-gated pages can be read (employee lists, review sites, forums), re-run the scan on a schedule, and deliver a ranked red-flag report when hires, departures, layoffs, or funding change.
+
+It still works in Claude Code, Cursor, and Codex. A one-shot session follows the same skills. If a page is login-walled and there is no session, the report records the gap. Reading a session the operator already signed into is still passive. The agent does not message anyone. See [SECURITY.md](SECURITY.md).
+
+## Quickstart
 
 ```text
 Read AGENTS.md in https://github.com/stavT/agentic-due-diligence and run a full diligence scan on <company URL>, mode: hire|invest|partner
 ```
 
-Hire mode also needs the role, on the same line: `role: <title>`.
+Hire mode can add `role: <title>` on the same line.
 
-What you get back: a report in the shape of [templates/report.md](templates/report.md), an evidence log, ranked red flags, green flags, gaps, and a one-line verdict.
-
-| Mode | Question | Verdict words |
+| Mode | Question | Verdict |
 | --- | --- | --- |
 | `hire` | Should a candidate take this employer seriously? | apply / backup / pass |
-| `invest` | Is this a real business with claims that match records? | invest / watch / pass |
+| `invest` | Do the claims match the records? | invest / watch / pass |
 | `partner` | Can you rely on this vendor to deliver? | partner / watch / pass |
 
-Longer paste-ready prompts: [prompts/single-agent.md](prompts/single-agent.md) and [prompts/orchestrator.md](prompts/orchestrator.md).
+### Claude Code
 
-## File map
-
-| Path | What it is |
-| --- | --- |
-| [AGENTS.md](AGENTS.md) | Master instructions. Operating rules, phase order, output contract. |
-| [CLAUDE.md](CLAUDE.md) | Pointer for Claude Code. |
-| [.cursor/rules/due-diligence.mdc](.cursor/rules/due-diligence.mdc) | Pointer for Cursor. |
-| [playbook/](playbook/) | One module per phase, plus the query cookbook and source ladder. |
-| [playbook/01-entity-and-registry.md](playbook/01-entity-and-registry.md) | Legal entity, name collisions, domain age, Wayback. |
-| [playbook/02-product-reality.md](playbook/02-product-reality.md) | Customers, pricing, docs, GitHub, manifesto vs. product. |
-| [playbook/03-founders-and-leadership.md](playbook/03-founders-and-leadership.md) | Careers, credentials, courts, regulators. |
-| [playbook/04-family-nepotism-governance.md](playbook/04-family-nepotism-governance.md) | Relatives, holding companies, board quality. |
-| [playbook/05-people-patterns.md](playbook/05-people-patterns.md) | Highest-signal module. Headcount, churn, title inflation. |
-| [playbook/06-employee-sentiment.md](playbook/06-employee-sentiment.md) | Reviews and forums. Recent beats old. |
-| [playbook/07-layoffs-and-stability.md](playbook/07-layoffs-and-stability.md) | WARN, layoff trackers, PE leverage. |
-| [playbook/08-funding-and-investors.md](playbook/08-funding-and-investors.md) | Form D, press amounts, runway as an estimate. |
-| [playbook/09-government-and-contracts.md](playbook/09-government-and-contracts.md) | SAM, awards, SBIR, inflated gov claims. |
-| [playbook/10-press-and-pr.md](playbook/10-press-and-pr.md) | Sponsored content, award mills, PR velocity. |
-| [playbook/11-legal-and-reputational.md](playbook/11-legal-and-reputational.md) | Suits, liens, trademarks, sanctions, breaches. |
-| [playbook/12-role-fit.md](playbook/12-role-fit.md) | Hire mode. Role, location, clearance, pay, peers. |
-| [playbook/search-query-cookbook.md](playbook/search-query-cookbook.md) | Dorks. Copy, substitute placeholders, record zeros. |
-| [playbook/source-reliability.md](playbook/source-reliability.md) | Which sources outrank which. |
-| [templates/report.md](templates/report.md) | Output skeleton. |
-| [templates/red-flag-rubric.md](templates/red-flag-rubric.md) | Severity 1–5 and mode weights. |
-| [templates/evidence-log.md](templates/evidence-log.md) | claim, source URL, confidence, verified? |
-| [templates/role-fit.md](templates/role-fit.md) | Hire-mode worksheet. |
-| [prompts/single-agent.md](prompts/single-agent.md) | One agent, start to finish. |
-| [prompts/orchestrator.md](prompts/orchestrator.md) | Phase 1, then parallel sub-agents, then merge. |
-| [examples/example-co-report.md](examples/example-co-report.md) | Fictional finished report. |
-| [scripts/check-report.sh](scripts/check-report.sh) | Optional check that a finished report has the required sections. |
-
-## How a run is shaped
-
-1. Lock the legal entity before judging it.
-2. Work the phase modules. People patterns (phase 5) are the highest-signal pass.
-3. Fill the evidence log as you go. Company websites are claims, not facts.
-4. Score red flags with the rubric. List gaps, including searches that returned nothing.
-5. End with one verdict line.
-
-Do not commit real target names, résumés, or case notes into this repo. Keep those outside the tree. Local folders `runs/` and `cases/` are gitignored for that reason.
-
-## Check a finished report
-
-```bash
-scripts/check-report.sh path/to/report.md
+```text
+/plugin marketplace add stavT/agentic-due-diligence
+/plugin install agentic-due-diligence@agentic-due-diligence
+/due-diligence <company URL> hire
 ```
 
-The Example Co. sample passes this check. It is fiction. Its URLs were not retrieved.
+Manifest: [.claude-plugin/plugin.json](.claude-plugin/plugin.json). Command: [commands/due-diligence.md](commands/due-diligence.md).
+
+### Cursor
+
+In Agent chat:
+
+```text
+/add-plugin agentic-due-diligence
+```
+
+Opening this repo also loads [.cursor/rules/due-diligence.mdc](.cursor/rules/due-diligence.mdc), which points at the skills. Manifest: [.cursor-plugin/plugin.json](.cursor-plugin/plugin.json).
+
+### Codex
+
+Install the plugin from this repository. Codex reads [.codex-plugin/plugin.json](.codex-plugin/plugin.json) (`skills` points at `skills/`). Then use the one-line prompt above.
+
+### Plain clone
+
+```bash
+git clone https://github.com/stavT/agentic-due-diligence.git
+```
+
+[AGENTS.md](AGENTS.md) is the universal fallback. An agent that never loads plugins can still run the scan from that file. The same instructions are split into skills for harnesses that discover `skills/*/SKILL.md`.
+
+Longer prompts: [single agent](skills/startup-due-diligence/references/single-agent-prompt.md), [orchestrator plus sub-agents](skills/startup-due-diligence/references/orchestrator-prompt.md).
+
+## How it works
+
+```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor':'#8B5CF6','primaryTextColor':'#ffffff','primaryBorderColor':'#7C5CFC','lineColor':'#A78BFA','secondaryColor':'#2E1065','tertiaryColor':'#1E1B4B','background':'#0F0A1A','clusterBkg':'#1E1B4B','clusterBorder':'#8B5CF6','titleColor':'#EDE9FE','fontFamily':'ui-sans-serif, system-ui, sans-serif'}}}%%
+flowchart TD
+  prompt[One prompt] --> boot[using-due-diligence]
+  boot --> orch[startup-due-diligence]
+  orch --> lock[1 Entity lock]
+  lock -->|not locked| stop[Verdict: pass]
+  lock -->|locked| fan[Phases 2 to 11, plus role fit in hire mode]
+  fan --> people[5 People patterns]
+  fan --> rest[Product, leaders, governance, sentiment, stability, funding, contracts, press, legal]
+  people --> merge[Evidence log and rubric]
+  rest --> merge
+  merge --> verdict[One-line verdict]
+```
+
+Phase 1 blocks the rest. After the lock, phase skills may run in parallel. People patterns are mandatory on a full scan. The orchestrator merges rows and writes the verdict. Phase researchers do not.
+
+## Skills
+
+Users load the skill that matches the question. A full scan starts at `startup-due-diligence`.
+
+| Skill | When |
+| --- | --- |
+| [using-due-diligence](skills/using-due-diligence/SKILL.md) | Before any diligence response |
+| [startup-due-diligence](skills/startup-due-diligence/SKILL.md) | Full scan and verdict |
+| [dd-entity-registry](skills/dd-entity-registry/SKILL.md) | Legal entity, lookalikes, domain age |
+| [dd-product-reality](skills/dd-product-reality/SKILL.md) | Product, customers, docs, code |
+| [dd-founder-history](skills/dd-founder-history/SKILL.md) | Leadership timelines and records |
+| [dd-family-governance](skills/dd-family-governance/SKILL.md) | Relatives, board, related parties |
+| [dd-people-patterns](skills/dd-people-patterns/SKILL.md) | Headcount, churn, titles. Highest signal |
+| [dd-employee-sentiment](skills/dd-employee-sentiment/SKILL.md) | Reviews and forums |
+| [dd-layoffs-stability](skills/dd-layoffs-stability/SKILL.md) | Notices, trackers, leverage |
+| [dd-funding-investors](skills/dd-funding-investors/SKILL.md) | Filings versus press, runway estimate |
+| [dd-contract-reality](skills/dd-contract-reality/SKILL.md) | Registration versus awards |
+| [dd-press-forensics](skills/dd-press-forensics/SKILL.md) | Sponsored content and award mills |
+| [dd-legal-reputation](skills/dd-legal-reputation/SKILL.md) | Dockets, lists, breaches |
+| [dd-role-fit](skills/dd-role-fit/SKILL.md) | Hire mode: seat, pay, clearance, peers |
+
+Each phase skill keeps queries and red flags in `references/module.md`. Acceptance criteria and test scenarios sit in `references/acceptance.md`, so a narrow task does not have to load them. Shared templates and the query cookbook live in [skills/startup-due-diligence/references/](skills/startup-due-diligence/references/).
+
+## Output
+
+The report skeleton is [report.md](skills/startup-due-diligence/references/report.md). Sections, in order: run header, leads, entity lock, evidence log, findings by phase, ranked red flags, green flags, gaps, verdict.
+
+| Confidence | Meaning |
+| --- | --- |
+| `verified` | A primary record states it, or two independent primary sources agree |
+| `company-claimed` | The company said it |
+| `secondary` | A third party reported it |
+| `unverified` | A tip, a single weak post, or a forum thread |
+
+Severity is 1–5 in [red-flag-rubric.md](skills/startup-due-diligence/references/red-flag-rubric.md). The fictional finished report is [examples/example-co-report.md](examples/example-co-report.md).
+
+```bash
+python3 scripts/validate.py
+scripts/check-report.sh examples/example-co-report.md
+```
+
+## Principles
+
+- **Evidence over vibes.** No source, no sentence.
+- **HUMINT first.** How people arrive and leave beats a press release.
+- **Passive only.** Read. Do not contact.
+- **No fabrication.** Say not found, and list the gap.
+
+## Responsible use
+
+Do not use this pack to pretext, harass, or collect private personal data. Family research stops at the business. Allegations stay allegations. Details: [SECURITY.md](SECURITY.md).
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). The code of conduct is [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). History is [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+[MIT](LICENSE).
+
+## GitHub About
+
+Set these on the repository. They are not applied automatically.
+
+Suggested description:
+
+> Evidence-backed startup due diligence skills for Claude Code, Cursor, Codex, and any agent that reads AGENTS.md.
+
+Suggested topics: `agent-skills`, `due-diligence`, `startup`, `claude-code`, `cursor`, `codex`, `agents-md`, `company-research`
