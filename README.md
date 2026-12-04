@@ -152,12 +152,12 @@ The [report skeleton](skills/startup-due-diligence/references/report.md) is the 
 4. The orchestrator writes one evidence log and one verdict. Phase notes do not.
 
 <p align="center">
-  <img src="assets/examples/phase-flow.png" alt="Axonometric plan of a due diligence scan: Intake, Entity lock, Research, Evidence merge, and Verdict as the focal stage" width="880">
+  <img src="assets/examples/phase-flow.png" alt="Isometric due diligence pipeline: Intake, Entity lock, Research, Evidence merge, and Verdict" width="880">
 </p>
 
 [Phase flow SVG](assets/examples/phase-flow.svg) · [Phase flow PNG](assets/examples/phase-flow.png)
 
-Scan plan adapted from the [diagram-design](https://github.com/cathrynlavery/diagram-design) axonometric plan (office floor) template ([MIT](https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE)).
+Pipeline diagram uses the axonometric extruded-block style from [diagram-design](https://github.com/cathrynlavery/diagram-design) ([MIT](https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE)).
 
 The orchestrator locks the entity, researchers run in parallel, and only the merge writes the verdict.
 
@@ -364,4 +364,4 @@ scripts/check-report.sh examples/example-co-report.md
 
 [MIT](LICENSE).
 
-The scan-plan diagram in `assets/examples/phase-flow.svg` is adapted from the axonometric plan (office floor) template in [diagram-design](https://github.com/cathrynlavery/diagram-design) (MIT). See that project's LICENSE for the upstream copyright notice.
+The pipeline diagram in `assets/examples/phase-flow.svg` uses the axonometric projection and extruded-block style from [diagram-design](https://github.com/cathrynlavery/diagram-design) (MIT). See that project's LICENSE for the upstream copyright notice.
