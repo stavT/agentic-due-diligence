@@ -6,4 +6,6 @@ Each pack is frozen before the shutdown or the decisive public collapse. The ans
 
 `heldout/` is a second set, chosen after that commit and not used to tune it. It includes two companies that were still operating. The skill was not changed for those scans.
 
+`reruns-v2/` is a rescan of all 14 packs on `main` at `e3df19f`. The skill was not changed on this branch.
+
 Do not merge this branch into `main`.
