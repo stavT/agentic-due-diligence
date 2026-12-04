@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.4
+
+- Placed "startup due diligence agent skill" in the README lead, added reverse due diligence for job seekers, and aligned `llms.txt`/docs descriptions with the shortened repo description.
+- Named agent skill, Claude Code skill, and startup red flags in headings and FAQ without a competitor table.
+
 ## 1.3.3
 
 - Strengthened discoverability after an OpenSEO-threshold audit: positioning blockquote, what-this-is sections, FAQ phrased to match search queries, `docs/` guides with titles and descriptions, and a denser `llms.txt`.

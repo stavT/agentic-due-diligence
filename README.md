@@ -18,11 +18,11 @@
 
 # Agentic Due Diligence
 
-> Open-source [Agent Skills](https://agentskills.io) for evidence-backed startup due diligence.
+> Open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts.
 
-An open source AI agent skill pack for company due diligence. Install once, then ask Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, or Dots to run a startup due diligence company scan from one prompt and a company URL. The agent reads public sources only—entity filings, product proof, funding records versus press, people patterns, employee sentiment, legal signals—and writes a sourced company research report with ranked red flags and a hire, invest, or partner verdict. Every claim needs a source URL and a confidence label. Empty searches are written as **not found**. For AI assistants, start at [llms.txt](llms.txt).
+An open-source startup due diligence agent skill for ranked red flags and hire, invest, or partner verdicts. Use it for reverse due diligence too—vetting a startup before you join it—or ask Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, or Dots to scan a company URL from public sources only. Every claim needs a source URL and a confidence label. Empty searches are written as **not found**. For AI assistants, start at [llms.txt](llms.txt).
 
-## What this is
+## What this agent skill is
 
 - A due diligence agent skill pack: fourteen linked skills, one orchestrator, one report shape
 - Passive OSINT-style company research from public pages and filings
@@ -75,10 +75,10 @@ Real screenshots of the skill running in Cursor's agent on Grok 4.7 Medium. The 
   <img src="assets/examples/cursor-scan-start.png" alt="Cursor agent starting a startup due diligence scan on fictional Nimbus Robotics and loading the skill" width="760">
 </p>
 
-### Ranked red flags out
+### Startup red flags, ranked
 
 <p align="center">
-  <img src="assets/examples/cursor-red-flags.png" alt="Startup due diligence red flags in Cursor: $12M raise vs $3.1M Form D, unbacked Fable 500 claims, 2 engineers vs 8 sales" width="760">
+  <img src="assets/examples/cursor-red-flags.png" alt="Startup red flags from a due diligence agent skill in Cursor: $12M raise vs $3.1M Form D, unbacked Fable 500 claims, 2 engineers vs 8 sales" width="760">
 </p>
 
 Every flag cites evidence IDs from the log, and the rubric note explains why it got its score and not a higher one.
@@ -282,9 +282,9 @@ Yes. This repository is an open source due diligence AI agent skill for startups
 
 Say `run startup due diligence on <company URL>` after installing the pack (or after pointing the agent at [AGENTS.md](AGENTS.md)). Add `mode hire`, `mode invest`, or `mode partner` in the same sentence when you know the decision type.
 
-### How do I run Claude Code due diligence on a company?
+### How do I install the Claude Code skill?
 
-Install the Claude Code plugin ([steps above](#claude-code)), then run `/agentic-due-diligence:due-diligence <company URL> hire` (or `invest` / `partner`). Or install the skills only with `npx skills add stavT/agentic-due-diligence -a claude-code -y` and say `run startup due diligence on <company URL>`.
+Install the Claude Code plugin ([steps above](#claude-code)), then run `/agentic-due-diligence:due-diligence <company URL> hire` (or `invest` / `partner`). Or install the Claude Code skill only with `npx skills add stavT/agentic-due-diligence -a claude-code -y` and say `run startup due diligence on <company URL>`.
 
 ### How do I run a Cursor due diligence skill scan?
 
@@ -294,9 +294,17 @@ npx skills add stavT/agentic-due-diligence -a cursor -y
 
 Then say `run startup due diligence on <company URL>`. A clone of this repo also loads the Cursor rule and [AGENTS.md](AGENTS.md).
 
+### Can I use this for reverse due diligence before I join a startup?
+
+Yes. Hire mode is the job-seeker path: reverse due diligence on the employer before you accept. Ask for `mode hire` and an optional role title so the scan weights stability, role fit, and culture signals alongside the rest of the evidence.
+
 ### What is hire, invest, or partner mode?
 
-Same twelve research phases. Modes are hire invest partner with different weights and verdict words. Hire asks whether a candidate should take the employer seriously. Invest asks whether claims match filings and records. Partner asks whether you can rely on the vendor to deliver.
+Same twelve research phases. Modes are hire invest partner with different weights and verdict words. Hire asks whether a candidate should take this employer seriously. Invest asks whether claims match filings and records. Partner asks whether you can rely on the vendor to deliver.
+
+### How does the pack surface startup red flags?
+
+It ranks startup red flags by severity against the rubric, cites evidence IDs for each row, and keeps allegations labeled as allegations. Gaps stay gaps.
 
 ### Does the agent contact the company during due diligence?
 

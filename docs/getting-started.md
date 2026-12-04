@@ -1,6 +1,6 @@
 ---
 title: Getting started with startup due diligence agent skills
-description: Install the Agentic Due Diligence skill pack and run your first evidence-backed company scan in Claude Code, Cursor, Codex, or any Agent Skills host.
+description: Install the open-source agent skill for startup due diligence and run your first company scan with ranked red flags and hire, invest or partner verdicts.
 ---
 
 # Getting started with startup due diligence agent skills

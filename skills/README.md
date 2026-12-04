@@ -1,6 +1,6 @@
 ---
 title: Startup due diligence skills
-description: Index of fourteen open-source Agent Skills for evidence-backed startup due diligence, ranked red flags, and hire, invest, or partner verdicts.
+description: Index of fourteen skills in the open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts.
 ---
 
 # Startup due diligence skills

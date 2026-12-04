@@ -1,6 +1,6 @@
 ---
 title: Contributing to Agentic Due Diligence
-description: How to change the open-source startup due diligence agent skill pack, keep one source of truth per phase, and validate reports before opening a pull request.
+description: How to change the open-source agent skill for startup due diligence, keep one source of truth per phase, and validate reports before a pull request.
 ---
 
 # Contributing to Agentic Due Diligence

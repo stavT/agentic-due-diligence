@@ -1,6 +1,6 @@
 ---
 title: Agentic Due Diligence docs
-description: Guides for the open-source AI agent skill pack that runs evidence-backed startup due diligence scans with ranked red flags and clear verdicts.
+description: Guides for the open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts.
 ---
 
 # Agentic Due Diligence docs

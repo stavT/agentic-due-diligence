@@ -1,6 +1,6 @@
 # Agentic Due Diligence docs
 
-> Docs for the open source / open-source AI agent skills pack that runs evidence-backed startup due diligence company scans from public sources, with ranked red flags and hire, invest, or partner verdicts.
+> Docs for the open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts.
 
 The canonical AI map is the root [llms.txt](https://github.com/stavT/agentic-due-diligence/blob/main/llms.txt). Prefer that file for Claude Code, Cursor, Codex, and other assistants. This folder only holds short human guides about install, modes, and company research.
 

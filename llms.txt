@@ -1,8 +1,8 @@
 # Agentic Due Diligence
 
-> Open source AI agent skills for startup due diligence. One prompt and a company URL produce an evidence-backed company research report: sourced claims, ranked red flags, and a hire, invest, or partner verdict. Passive research only.
+> Open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts. Passive research only.
 
-Agentic Due Diligence is an open-source [Agent Skills](https://agentskills.io) pack for coding agents (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, Dots, and any agent that can read AGENTS.md). It runs a company scan from public sources. It does not contact companies. Company pages are claims until filings or independent sources back them. Empty searches are written as not found.
+Agentic Due Diligence is an open-source [Agent Skills](https://agentskills.io) pack for coding agents (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, Dots, and any agent that can read AGENTS.md). It runs a company scan from public sources, including reverse due diligence when you are vetting a startup before you join it. It does not contact companies. Company pages are claims until filings or independent sources back them. Empty searches are written as not found.
 
 ## Start here
 
@@ -20,7 +20,7 @@ Ask the agent:
 run startup due diligence on <company URL>
 ```
 
-Optional mode in the same sentence: `mode hire`, `mode invest`, or `mode partner`. Hire mode can include a role title. Claude Code plugin command: `/agentic-due-diligence:due-diligence <company URL> hire`.
+Optional mode in the same sentence: `mode hire`, `mode invest`, or `mode partner`. Hire mode can include a role title for reverse due diligence before you join. Claude Code skill command: `/agentic-due-diligence:due-diligence <company URL> hire`.
 
 ## Core skills
 
@@ -31,7 +31,7 @@ Optional mode in the same sentence: `mode hire`, `mode invest`, or `mode partner
 ## Report contract
 
 - [Report skeleton](https://github.com/stavT/agentic-due-diligence/blob/main/skills/startup-due-diligence/references/report.md): Required headings and evidence-log shape
-- [Red-flag rubric](https://github.com/stavT/agentic-due-diligence/blob/main/skills/startup-due-diligence/references/red-flag-rubric.md): Severity meanings
+- [Red-flag rubric](https://github.com/stavT/agentic-due-diligence/blob/main/skills/startup-due-diligence/references/red-flag-rubric.md): How startup red flags get severity scores
 - [Example Co report](https://github.com/stavT/agentic-due-diligence/blob/main/examples/example-co-report.md): Finished fictional report
 - [Nimbus Robotics report](https://github.com/stavT/agentic-due-diligence/blob/main/examples/nimbus-robotics-report.md): Cursor demo report on a fictional target
 
