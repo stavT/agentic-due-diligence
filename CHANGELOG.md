@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0
+
+- Added fictional sample pictures under `assets/examples/`: a Nimbus Robotics report, a mid-scan terminal, a phase-flow diagram, and a labeled Theranos satire card.
+- Credited the 2014 Elizabeth Holmes portrait (Max Morse for TechCrunch, CC BY 2.0) used only on that satire card.
+
 ## 1.2.0
 
 - Lead the README with the banner, brand-colored badges, a one-line description, and one install command for the whole pack.

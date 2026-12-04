@@ -43,6 +43,56 @@ Add a mode in the same sentence: `run startup due diligence on <url>, mode hire,
 
 The agent reads public sources and does not contact the company. Company pages are claims. An empty search is written as **not found**. The sample company in this repo is fictional.
 
+## See it in action
+
+Pictures of fictional output. Nimbus Robotics is not a real company. GitHub shows the PNG. The SVG next to each one is the same drawing, with no scripts and no external images or fonts.
+
+### Example output
+
+<p align="center">
+  <img src="assets/examples/nimbus-report.png" alt="Fictional invest report for Nimbus Robotics: verdict watch, ranked red flags, evidence log, people patterns, and gaps" width="880">
+</p>
+
+[SVG](assets/examples/nimbus-report.svg) · [PNG](assets/examples/nimbus-report.png)
+
+An invest scan that comes back `watch`. Severity pills run from 1 to 5. Confidence labels are `verified`, `company-claimed`, `secondary`, and `unverified`. People patterns include a headcount trend, a sales-to-engineer ratio, and tenure. Empty searches sit in Gaps.
+
+### Mid-scan
+
+<p align="center">
+  <img src="assets/examples/mid-scan.png" alt="Terminal view of a fictional scan with phases ticking off and findings streaming" width="880">
+</p>
+
+[SVG](assets/examples/mid-scan.svg) · [PNG](assets/examples/mid-scan.png)
+
+### Phase flow
+
+<p align="center">
+  <img src="assets/examples/phase-flow.png" alt="Flow from the orchestrator through parallel researchers to a merged report" width="880">
+</p>
+
+[SVG](assets/examples/phase-flow.svg) · [PNG](assets/examples/phase-flow.png)
+
+The orchestrator locks the entity, researchers run in parallel, and only the merge writes the verdict.
+
+### What if you'd run this on Theranos in 2014?
+
+Satire, drawn after the fact from the widely reported public record. This pack did not scan Theranos in 2014. The card is an illustration, not a prediction. The pack's real verdict word for a case like this would be `pass`. The card says `run` on purpose, so the joke is obvious.
+
+<p align="center">
+  <img src="assets/examples/elizabeth-holmes-2014.jpg" alt="Elizabeth Holmes in 2014, photographed by Max Morse for TechCrunch" width="280">
+</p>
+
+<p align="center">
+  <img src="assets/examples/theranos-2014.png" alt="Satirical report card for Theranos in 2014 with every listed flag at severity 5 and a verdict of run" width="880">
+</p>
+
+[SVG](assets/examples/theranos-2014.svg) · [PNG](assets/examples/theranos-2014.png)
+
+Photo by Max Morse for TechCrunch, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elizabeth_Holmes_2014_cropped.jpg). The Commons file is a crop of the [TechCrunch Flickr original](https://www.flickr.com/photos/techcrunch/15178532521/). This repository uses that Commons file unchanged. Attribution does not mean TechCrunch endorses this illustration. Theranos and Elizabeth Holmes are the only real company and person named in this repo.
+
+The card uses six points from that public record: a board heavy with former cabinet officials and generals and light on medical or lab experts, no peer-reviewed validation, secrecy and nondisclosure agreements, unverified finger-prick test claims, churn among executives and lab directors, and a founder-controlled board.
+
 ## What's inside
 
 A full scan starts at `startup-due-diligence`.
