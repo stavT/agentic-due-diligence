@@ -20,7 +20,7 @@
 
 > Open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts.
 
-An open-source startup due diligence agent skill for ranked red flags and hire, invest, or partner verdicts. Use it for reverse due diligence too—vetting a startup before you join it—or ask Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, or Dots to scan a company URL from public sources only. Every claim needs a source URL and a confidence label. Empty searches are written as **not found**. For AI assistants, start at [llms.txt](llms.txt).
+An open-source startup due diligence agent skill for ranked red flags and hire, invest, or partner verdicts. Use it for reverse due diligence too—to vet a startup before joining—or ask Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, or Dots to scan a company URL from public sources only. Every claim needs a source URL and a confidence label. Empty searches are written as **not found**. Site: [stavt.github.io/agentic-due-diligence](https://stavt.github.io/agentic-due-diligence/). For AI assistants, start at [llms.txt](llms.txt).
 
 ## What this agent skill is
 
@@ -38,6 +38,23 @@ An open-source startup due diligence agent skill for ranked red flags and hire, 
 ## Core idea
 
 Do not start with a fluent memo. Start with an evidence log. Company pages are claims. Press is secondary until a primary record backs it. People signals beat a press release. If two legal entities still fit, the verdict is `pass`. If a fact is missing, write **not found**.
+
+## Startup due diligence checklist
+
+A full scan checks these public-source phases before it writes a verdict:
+
+- Legal entity lock, lookalikes, and domain age
+- Product, customers, docs, and public code
+- Leadership timelines and founder records
+- Family, board, and related-party governance
+- People patterns (headcount, churn, titles)
+- Employee sentiment on reviews and forums
+- Layoffs and workforce stability
+- Funding claims versus filings
+- Government contract claims versus awards
+- Press forensics (sponsored content, award mills)
+- Legal and reputation dockets, lists, breaches
+- Hire mode only: role fit, pay, clearance, peers
 
 ## Install the skill pack
 
@@ -296,7 +313,7 @@ Then say `run startup due diligence on <company URL>`. A clone of this repo also
 
 ### Can I use this for reverse due diligence before I join a startup?
 
-Yes. Hire mode is the job-seeker path: reverse due diligence on the employer before you accept. Ask for `mode hire` and an optional role title so the scan weights stability, role fit, and culture signals alongside the rest of the evidence.
+Yes. Hire mode is the job-seeker path: reverse due diligence when you want to vet a startup before joining. Ask for `mode hire` and an optional role title so the scan weights stability, role fit, and culture signals alongside the rest of the evidence.
 
 ### What is hire, invest, or partner mode?
 

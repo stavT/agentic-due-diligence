@@ -1,18 +1,35 @@
-# Agentic Due Diligence docs
+# Agentic Due Diligence
 
-> Docs for the open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts.
+> Open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts. Passive research only.
 
-The canonical AI map is the root [llms.txt](https://github.com/stavT/agentic-due-diligence/blob/main/llms.txt). Prefer that file for Claude Code, Cursor, Codex, and other assistants. This folder only holds short human guides about install, modes, and company research.
+Site: https://stavt.github.io/agentic-due-diligence/
+Source: https://github.com/stavT/agentic-due-diligence
 
-## Docs in this folder
+Agentic Due Diligence is an open-source Agent Skills pack for coding agents (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, Dots, and any agent that can read AGENTS.md). It runs a company scan from public sources, including reverse due diligence when you need to vet a startup before joining. It does not contact companies. Company pages are claims until filings or independent sources back them. Empty searches are written as not found.
 
-- [Docs index](https://github.com/stavT/agentic-due-diligence/blob/main/docs/README.md): Titles and short guides for the skill pack
-- [Getting started](https://github.com/stavT/agentic-due-diligence/blob/main/docs/getting-started.md): Install and run your first company scan with passive research rules
+## Start here
 
-## Also useful
-
-- [README](https://github.com/stavT/agentic-due-diligence/blob/main/README.md): Banner install path, FAQ, and per-agent quickstarts
+- [Site home](https://stavt.github.io/agentic-due-diligence/): Landing page, install, checklist
+- [Getting started](https://stavt.github.io/agentic-due-diligence/getting-started.html): First scan
+- [GitHub README](https://github.com/stavT/agentic-due-diligence/blob/main/README.md): Full install, FAQ, per-agent quickstarts
 - [AGENTS.md](https://github.com/stavT/agentic-due-diligence/blob/main/AGENTS.md): Full scan instructions without installing skills
-- [Skill index](https://github.com/stavT/agentic-due-diligence/blob/main/skills/README.md): Fourteen phase skills for the due diligence pack
+- [Install](https://github.com/stavT/agentic-due-diligence#install-the-skill-pack): `npx skills add stavT/agentic-due-diligence -y`
 
-Use these docs when you need a human-readable path into the repo. For tool use and citation, stay on the root llms.txt map so absolute GitHub URLs stay stable.
+## How to run a company scan
+
+```text
+run startup due diligence on <company URL>
+```
+
+Optional mode: `mode hire`, `mode invest`, or `mode partner`. Hire mode can include a role title when you want to vet a startup before joining. Claude Code skill: `/agentic-due-diligence:due-diligence <company URL> hire`.
+
+## Core skills
+
+- [using-due-diligence](https://github.com/stavT/agentic-due-diligence/blob/main/skills/using-due-diligence/SKILL.md)
+- [startup-due-diligence](https://github.com/stavT/agentic-due-diligence/blob/main/skills/startup-due-diligence/SKILL.md)
+- [Skill index](https://github.com/stavT/agentic-due-diligence/blob/main/skills/README.md)
+
+## Report contract
+
+- [Report skeleton](https://github.com/stavT/agentic-due-diligence/blob/main/skills/startup-due-diligence/references/report.md)
+- [Red-flag rubric](https://github.com/stavT/agentic-due-diligence/blob/main/skills/startup-due-diligence/references/red-flag-rubric.md)

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Getting started | Startup Due Diligence Agent Skill</title>
+    <meta
+      name="description"
+      content="Install the open-source agent skill for startup due diligence and run your first company scan with ranked red flags and hire, invest or partner verdicts."
+    />
+    <link
+      rel="canonical"
+      href="https://stavt.github.io/agentic-due-diligence/getting-started.html"
+    />
+    <link rel="icon" type="image/png" href="assets/icon.png" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Getting started | Startup Due Diligence Agent Skill" />
+    <meta
+      property="og:description"
+      content="Install the open-source agent skill for startup due diligence and run your first company scan."
+    />
+    <meta
+      property="og:url"
+      content="https://stavt.github.io/agentic-due-diligence/getting-started.html"
+    />
+    <meta
+      property="og:image"
+      content="https://stavt.github.io/agentic-due-diligence/assets/social-preview.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Syne:wght@600;700;750&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/site.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site-header">
+        <a class="brand" href="./">
+          <img src="assets/mascot.svg" width="36" height="36" alt="" />
+          Agentic Due Diligence
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="./#install">Install</a>
+          <a href="./#checklist">Checklist</a>
+          <a href="getting-started.html" aria-current="page">Getting started</a>
+          <a href="https://github.com/stavT/agentic-due-diligence">GitHub</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="page-title">
+          <h1 id="page-title">Getting started</h1>
+          <p class="lede">
+            Install the open-source agent skill for startup due diligence, then run one prompt
+            against a company URL. The agent does not contact the company.
+          </p>
+        </section>
+
+        <section aria-labelledby="step1">
+          <h2 id="step1">1. Install</h2>
+          <p>Requires Node.js 22.20 or later.</p>
+          <pre><code>npx skills add stavT/agentic-due-diligence -y</code></pre>
+          <p class="footnote">
+            Add <code>-a cursor</code> (or <code>claude-code</code>, <code>codex</code>,
+            <code>gemini-cli</code>, <code>github-copilot</code>, <code>grok</code>) to target one
+            host. Add <code>-g</code> for every project.
+          </p>
+        </section>
+
+        <section aria-labelledby="step2">
+          <h2 id="step2">2. Run a company scan</h2>
+          <pre><code>run startup due diligence on &lt;company URL&gt;</code></pre>
+          <p>
+            Optional mode: <code>mode hire</code>, <code>mode invest</code>, or
+            <code>mode partner</code>. Hire mode can include a role title when you want to vet a
+            startup before joining.
+          </p>
+          <p>Claude Code skill command:</p>
+          <pre><code>/agentic-due-diligence:due-diligence &lt;company URL&gt; hire</code></pre>
+        </section>
+
+        <section aria-labelledby="step3">
+          <h2 id="step3">3. Read the report</h2>
+          <p>
+            Expect an evidence log, findings by phase, ranked red flags, gaps, and a one-line
+            verdict. Confidence labels are <code>verified</code>,
+            <code>company-claimed</code>, <code>secondary</code>, or
+            <code>unverified</code>.
+          </p>
+        </section>
+
+        <section aria-labelledby="next">
+          <h2 id="next">Next</h2>
+          <ul class="checklist">
+            <li>
+              <a href="https://github.com/stavT/agentic-due-diligence/blob/main/AGENTS.md"
+                >AGENTS.md</a
+              >
+              — full scan without installing skills
+            </li>
+            <li><a href="llms.txt">llms.txt</a> — AI map of the project</li>
+            <li>
+              <a href="https://github.com/stavT/agentic-due-diligence#faq">README FAQ</a>
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          <a href="./">Home</a> ·
+          <a href="https://github.com/stavT/agentic-due-diligence">GitHub</a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

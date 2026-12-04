@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.5
+
+- Added a GitHub Pages landing site under `docs/` (HTML, sitemap, robots, site `llms.txt`) and a Pages deploy workflow.
+- Linked the site from the README, added a startup due diligence checklist, and used the phrase "vet a startup before joining".
+
 ## 1.3.4
 
 - Placed "startup due diligence agent skill" in the README lead, added reverse due diligence for job seekers, and aligned `llms.txt`/docs descriptions with the shortened repo description.

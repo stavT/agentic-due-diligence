@@ -2,10 +2,11 @@
 
 > Open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts. Passive research only.
 
-Agentic Due Diligence is an open-source [Agent Skills](https://agentskills.io) pack for coding agents (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, Dots, and any agent that can read AGENTS.md). It runs a company scan from public sources, including reverse due diligence when you are vetting a startup before you join it. It does not contact companies. Company pages are claims until filings or independent sources back them. Empty searches are written as not found.
+Agentic Due Diligence is an open-source [Agent Skills](https://agentskills.io) pack for coding agents (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, Dots, and any agent that can read AGENTS.md). It runs a company scan from public sources, including reverse due diligence when you need to vet a startup before joining. It does not contact companies. Company pages are claims until filings or independent sources back them. Empty searches are written as not found.
 
 ## Start here
 
+- [Public site](https://stavt.github.io/agentic-due-diligence/): Landing page, install, checklist
 - [README](https://github.com/stavT/agentic-due-diligence/blob/main/README.md): Install, modes, examples, FAQ, and per-agent quickstarts
 - [Docs index](https://github.com/stavT/agentic-due-diligence/blob/main/docs/README.md): Titles and short guides for the skill pack
 - [Getting started](https://github.com/stavT/agentic-due-diligence/blob/main/docs/getting-started.md): Install and run your first startup due diligence scan
@@ -20,7 +21,7 @@ Ask the agent:
 run startup due diligence on <company URL>
 ```
 
-Optional mode in the same sentence: `mode hire`, `mode invest`, or `mode partner`. Hire mode can include a role title for reverse due diligence before you join. Claude Code skill command: `/agentic-due-diligence:due-diligence <company URL> hire`.
+Optional mode in the same sentence: `mode hire`, `mode invest`, or `mode partner`. Hire mode can include a role title when you want to vet a startup before joining. Claude Code skill command: `/agentic-due-diligence:due-diligence <company URL> hire`.
 
 ## Core skills
 

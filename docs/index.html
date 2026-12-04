@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--
+      Google Search Console verification placeholder.
+      Preferred: HTML-file verification — add googleXXXXXXXX.html next to this page
+      (see README / report). Meta-tag alternative: replace the empty content below.
+    -->
+    <meta name="google-site-verification" content="" />
+    <title>Startup Due Diligence Agent Skill | agentic-due-diligence</title>
+    <meta
+      name="description"
+      content="Open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts. Passive public-source company scans for Claude Code, Cursor, and other agents."
+    />
+    <link rel="canonical" href="https://stavt.github.io/agentic-due-diligence/" />
+    <link rel="icon" type="image/png" href="assets/icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Agentic Due Diligence" />
+    <meta property="og:title" content="Startup Due Diligence Agent Skill | agentic-due-diligence" />
+    <meta
+      property="og:description"
+      content="Open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts."
+    />
+    <meta property="og:url" content="https://stavt.github.io/agentic-due-diligence/" />
+    <meta
+      property="og:image"
+      content="https://stavt.github.io/agentic-due-diligence/assets/social-preview.png"
+    />
+    <meta property="og:image:alt" content="Agentic Due Diligence social preview" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Startup Due Diligence Agent Skill | agentic-due-diligence" />
+    <meta
+      name="twitter:description"
+      content="Open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts."
+    />
+    <meta
+      name="twitter:image"
+      content="https://stavt.github.io/agentic-due-diligence/assets/social-preview.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Syne:wght@600;700;750&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/site.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": "Agentic Due Diligence",
+        "alternateName": "startup due diligence agent skill",
+        "description": "Open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts.",
+        "url": "https://stavt.github.io/agentic-due-diligence/",
+        "codeRepository": "https://github.com/stavT/agentic-due-diligence",
+        "programmingLanguage": ["Markdown", "Python"],
+        "runtimePlatform": "AI coding agents (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok)",
+        "license": "https://github.com/stavT/agentic-due-diligence/blob/main/LICENSE",
+        "image": "https://stavt.github.io/agentic-due-diligence/assets/social-preview.png",
+        "keywords": [
+          "startup due diligence",
+          "agent skill",
+          "ranked red flags",
+          "hire invest partner",
+          "OSINT"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site-header">
+        <a class="brand" href="./">
+          <img src="assets/mascot.svg" width="36" height="36" alt="" />
+          Agentic Due Diligence
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#install">Install</a>
+          <a href="#checklist">Checklist</a>
+          <a href="getting-started.html">Getting started</a>
+          <a href="https://github.com/stavT/agentic-due-diligence">GitHub</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="hero-title">
+          <img
+            class="hero-banner"
+            src="assets/banner.svg"
+            width="880"
+            height="264"
+            alt="Agentic Due Diligence — open-source AI agent skills for evidence-backed startup due diligence"
+          />
+          <h1 id="hero-title">Startup due diligence agent skill</h1>
+          <p class="lede">
+            An open-source startup due diligence agent skill for ranked red flags and hire,
+            invest, or partner verdicts. Use it for reverse due diligence too—to vet a startup
+            before joining—or ask Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, or
+            Dots to scan a company URL from public sources only.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://github.com/stavT/agentic-due-diligence"
+              >View on GitHub</a
+            >
+            <a class="btn btn-ghost" href="#install">Install the skill pack</a>
+          </div>
+        </section>
+
+        <section id="install" aria-labelledby="install-title">
+          <h2 id="install-title">Install</h2>
+          <p>Requires Node.js 22.20 or later. From the project where you want the skills:</p>
+          <pre><code>npx skills add stavT/agentic-due-diligence -y</code></pre>
+          <p class="footnote">
+            Then say <code>run startup due diligence on &lt;company URL&gt;</code>. Per-agent
+            quickstarts live in the
+            <a href="https://github.com/stavT/agentic-due-diligence#install-for-claude-code-cursor-codex-and-other-agents"
+              >GitHub README</a
+            >. Step-by-step:
+            <a href="getting-started.html">getting started</a>.
+          </p>
+        </section>
+
+        <section id="checklist" aria-labelledby="checklist-title">
+          <h2 id="checklist-title">Startup due diligence checklist</h2>
+          <p>A full scan checks these public-source phases before it writes a verdict:</p>
+          <ul class="checklist">
+            <li>Legal entity lock, lookalikes, and domain age</li>
+            <li>Product, customers, docs, and public code</li>
+            <li>Leadership timelines and founder records</li>
+            <li>Family, board, and related-party governance</li>
+            <li>People patterns (headcount, churn, titles)</li>
+            <li>Employee sentiment on reviews and forums</li>
+            <li>Layoffs and workforce stability</li>
+            <li>Funding claims versus filings</li>
+            <li>Government contract claims versus awards</li>
+            <li>Press forensics (sponsored content, award mills)</li>
+            <li>Legal and reputation dockets, lists, breaches</li>
+            <li>Hire mode only: role fit, pay, clearance, peers</li>
+          </ul>
+        </section>
+
+        <section id="modes" aria-labelledby="modes-title">
+          <h2 id="modes-title">Hire, invest, or partner</h2>
+          <ul class="modes">
+            <li><strong>hire</strong> — reverse due diligence: vet a startup before joining</li>
+            <li><strong>invest</strong> — do the claims match the records?</li>
+            <li><strong>partner</strong> — can you rely on this vendor to deliver?</li>
+          </ul>
+          <p class="footnote">
+            Passive research only. No outreach, no new accounts. Every claim needs a source URL and
+            a confidence label. Empty searches are written as <strong>not found</strong>.
+          </p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          MIT ·
+          <a href="https://github.com/stavT/agentic-due-diligence">stavT/agentic-due-diligence</a>
+          · <a href="llms.txt">llms.txt</a> · <a href="sitemap.xml">sitemap</a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

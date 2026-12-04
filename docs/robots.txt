@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stavt.github.io/agentic-due-diligence/sitemap.xml
