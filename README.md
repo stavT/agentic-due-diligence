@@ -77,21 +77,18 @@ The orchestrator locks the entity, researchers run in parallel, and only the mer
 
 ### What if you'd run this on Theranos in 2014?
 
-Satire, drawn after the fact from the widely reported public record. This pack did not scan Theranos in 2014. The card is an illustration, not a prediction. The pack's real verdict word for a case like this would be `pass`. The card says `run` on purpose, so the joke is obvious.
+Satire. After the fact.
 
-<p align="center">
-  <img src="assets/examples/elizabeth-holmes-2014.jpg" alt="Elizabeth Holmes in 2014, photographed by Max Morse for TechCrunch" width="280">
-</p>
-
-<p align="center">
-  <img src="assets/examples/theranos-2014.png" alt="Satirical report card for Theranos in 2014 with every listed flag at severity 5 and a verdict of run" width="880">
-</p>
+<table>
+<tr>
+<td width="280" align="center"><strong>Investors, 2014</strong><br><img src="assets/examples/elizabeth-holmes-2014.jpg" alt="Elizabeth Holmes in 2014, photographed by Max Morse for TechCrunch" width="240"></td>
+<td><strong>This skill, 2014</strong><br><img src="assets/examples/theranos-2014.png" alt="Satirical deadpan scan of Theranos: demo declined, two former Secretaries of State and zero lab scientists, one finger-prick and 240 tests claimed, verdict run" width="640"></td>
+</tr>
+</table>
 
 [SVG](assets/examples/theranos-2014.svg) · [PNG](assets/examples/theranos-2014.png)
 
-Photo by Max Morse for TechCrunch, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elizabeth_Holmes_2014_cropped.jpg). The Commons file is a crop of the [TechCrunch Flickr original](https://www.flickr.com/photos/techcrunch/15178532521/). This repository uses that Commons file unchanged. Attribution does not mean TechCrunch endorses this illustration. Theranos and Elizabeth Holmes are the only real company and person named in this repo.
-
-The card uses six points from that public record: a board heavy with former cabinet officials and generals and light on medical or lab experts, no peer-reviewed validation, secrecy and nondisclosure agreements, unverified finger-prick test claims, churn among executives and lab directors, and a founder-controlled board.
+Photo by Max Morse for TechCrunch, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elizabeth_Holmes_2014_cropped.jpg). The Commons file is a crop of the [TechCrunch Flickr original](https://www.flickr.com/photos/techcrunch/15178532521/). This repository uses that Commons file unchanged. Attribution does not mean TechCrunch endorses this satire.
 
 ## What's inside
 
