@@ -56,7 +56,7 @@ Real screenshots of the skill running in Cursor's agent on Grok 4.7 Medium. The 
 ### Ranked red flags out
 
 <p align="center">
-  <img src="assets/examples/cursor-red-flags.png" alt="Cursor agent showing ranked red flags: a $12M raise vs a $3.1M Form D, unbacked Fortune 500 claims, 2 engineers vs 8 sales" width="760">
+  <img src="assets/examples/cursor-red-flags.png" alt="Cursor agent showing ranked red flags: a $12M raise vs a $3.1M Form D, unbacked Fable 500 claims, 2 engineers vs 8 sales" width="760">
 </p>
 
 Every flag cites evidence IDs from the log, and the rubric note explains why it got its score and not a higher one.
