@@ -16,7 +16,7 @@ If a due-diligence skill might apply, read it before you research. Do not open w
 1. Read [references/skill-index.md](references/skill-index.md).
 2. Say which skill you are using, then follow that skill's `SKILL.md`.
 3. A full scan uses [startup-due-diligence](../startup-due-diligence/SKILL.md). A narrow question uses the one phase skill that matches, after the entity is locked.
-4. User instructions and [AGENTS.md](../../../AGENTS.md) win when they conflict with a skill. Do not skip the evidence rules in AGENTS.md.
+4. User instructions and [AGENTS.md](../../AGENTS.md) win when they conflict with a skill. Do not skip the evidence rules in AGENTS.md.
 
 ## Priority
 

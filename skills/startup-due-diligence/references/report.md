@@ -1,6 +1,6 @@
 # Diligence report: <COMPANY>
 
-Copy this file. Delete the italic notes as you fill it. Do not add sections above the verdict. Do not drop empty phases: write **not found** or `skipped — mode is <mode>`.
+Copy this file. Delete the italic notes as you fill it. Do not add sections. The verdict stays last. Do not drop empty phases: write **not found** or `skipped — mode is <mode>`.
 
 ## Run header
 

@@ -17,7 +17,7 @@ This skill is phase 6 of a diligence scan. The full module, with sources, querie
 4. Return phase notes that cite those ids. Do not write the verdict. The orchestrating skill scores flags.
 5. When the notes are drafted, load [references/acceptance.md](references/acceptance.md) and do not finish until the criteria hold.
 
-Shared ladder and queries: [source reliability](../../startup-due-diligence/references/source-reliability.md), [query cookbook](../../startup-due-diligence/references/search-query-cookbook.md). Rules that always apply: [AGENTS.md](../../../AGENTS.md).
+Shared ladder and queries: [source reliability](../startup-due-diligence/references/source-reliability.md), [query cookbook](../startup-due-diligence/references/search-query-cookbook.md). Rules that always apply: [AGENTS.md](../../AGENTS.md).
 
 ## Do not
 

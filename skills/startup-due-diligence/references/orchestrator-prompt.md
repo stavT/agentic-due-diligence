@@ -30,19 +30,19 @@ When they return, merge:
 
 | Sub-agent | Read | Return |
 | --- | --- | --- |
-| Product | [skills/dd-product-reality/references/module.md](../../../skills/dd-product-reality/references/module.md) | Evidence rows and phase notes |
-| Leaders | [skills/dd-founder-history/references/module.md](../../../skills/dd-founder-history/references/module.md) | Timeline tables, cases kept, cases rejected |
-| Governance | [skills/dd-family-governance/references/module.md](../../../skills/dd-family-governance/references/module.md) | Board table, relationship leads |
-| People | [skills/dd-people-patterns/references/module.md](../../../skills/dd-people-patterns/references/module.md) | Counts with sample size |
-| Sentiment | [skills/dd-employee-sentiment/references/module.md](../../../skills/dd-employee-sentiment/references/module.md) | Ratings, dates, themes |
-| Stability | [skills/dd-layoffs-stability/references/module.md](../../../skills/dd-layoffs-stability/references/module.md) | Notices or explicit not-found |
-| Funding | [skills/dd-funding-investors/references/module.md](../../../skills/dd-funding-investors/references/module.md) | Filings vs. press, runway block or "not estimated" |
-| Government | [skills/dd-contract-reality/references/module.md](../../../skills/dd-contract-reality/references/module.md) | Claims vs. award rows |
-| Press | [skills/dd-press-forensics/references/module.md](../../../skills/dd-press-forensics/references/module.md) | Tell checklist per article that matters |
-| Legal | [skills/dd-legal-reputation/references/module.md](../../../skills/dd-legal-reputation/references/module.md) | Dockets and list checks, including negative searches |
+| Product | [skills/dd-product-reality/references/module.md](../../dd-product-reality/references/module.md) | Evidence rows and phase notes |
+| Leaders | [skills/dd-founder-history/references/module.md](../../dd-founder-history/references/module.md) | Timeline tables, cases kept, cases rejected |
+| Governance | [skills/dd-family-governance/references/module.md](../../dd-family-governance/references/module.md) | Board table, relationship leads |
+| People | [skills/dd-people-patterns/references/module.md](../../dd-people-patterns/references/module.md) | Counts with sample size |
+| Sentiment | [skills/dd-employee-sentiment/references/module.md](../../dd-employee-sentiment/references/module.md) | Ratings, dates, themes |
+| Stability | [skills/dd-layoffs-stability/references/module.md](../../dd-layoffs-stability/references/module.md) | Notices or explicit not-found |
+| Funding | [skills/dd-funding-investors/references/module.md](../../dd-funding-investors/references/module.md) | Filings vs. press, runway block or "not estimated" |
+| Government | [skills/dd-contract-reality/references/module.md](../../dd-contract-reality/references/module.md) | Claims vs. award rows |
+| Press | [skills/dd-press-forensics/references/module.md](../../dd-press-forensics/references/module.md) | Tell checklist per article that matters |
+| Legal | [skills/dd-legal-reputation/references/module.md](../../dd-legal-reputation/references/module.md) | Dockets and list checks, including negative searches |
 | Role | [skills/dd-role-fit/references/module.md](../../dd-role-fit/references/module.md) | Hire only. A filled role-fit worksheet |
 
-Give every sub-agent the cookbook and the reliability ladder as well: [skills/startup-due-diligence/references/search-query-cookbook.md](../../../skills/startup-due-diligence/references/search-query-cookbook.md), [skills/startup-due-diligence/references/source-reliability.md](../../../skills/startup-due-diligence/references/source-reliability.md).
+Give every sub-agent the cookbook and the reliability ladder as well: [search-query-cookbook.md](search-query-cookbook.md), [source-reliability.md](source-reliability.md).
 
 ## Sub-agent brief
 

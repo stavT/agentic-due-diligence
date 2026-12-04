@@ -9,6 +9,8 @@
   "homepage": "https://github.com/stavT/agentic-due-diligence",
   "repository": "https://github.com/stavT/agentic-due-diligence",
   "license": "MIT",
+  "logo": "./assets/mascot.svg",
+  "category": "Research",
   "keywords": [
     "skills",
     "due-diligence",
@@ -16,9 +18,8 @@
     "research",
     "agents"
   ],
-  "logo": "assets/mascot.svg",
-  "skills": "./skills/",
-  "rules": "./.cursor/rules",
-  "commands": "./commands",
-  "agents": "./agents"
+  "skills": "./skills/*/SKILL.md",
+  "rules": "./.cursor/rules/*.mdc",
+  "commands": "./commands/*.md",
+  "agents": "./agents/*.md"
 }

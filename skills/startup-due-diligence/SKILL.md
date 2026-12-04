@@ -13,7 +13,7 @@ Use this for a full scan. If the user asked one narrow question, use the matchin
 
 ## Instructions
 
-1. Read [AGENTS.md](../../../AGENTS.md). It is the operating rules and the output contract. Follow it.
+1. Read [AGENTS.md](../../AGENTS.md) when this repository is checked out. A skills install copies this folder and its siblings, not `AGENTS.md`. If that file is not on disk, the same contract is [references/report.md](references/report.md), [references/red-flag-rubric.md](references/red-flag-rubric.md), and [references/evidence-log.md](references/evidence-log.md). Follow it.
 2. Copy [references/report.md](references/report.md) as the skeleton. Score flags with [references/red-flag-rubric.md](references/red-flag-rubric.md). Log claims with [references/evidence-log.md](references/evidence-log.md).
 3. Run [dd-entity-registry](../dd-entity-registry/SKILL.md) yourself. If the entity will not lock, stop. Verdict is `pass`.
 4. After the lock, run the other phase skills. They may run in parallel. Do not skip [dd-people-patterns](../dd-people-patterns/SKILL.md). Run [dd-role-fit](../dd-role-fit/SKILL.md) in hire mode only.
@@ -23,7 +23,7 @@ Use this for a full scan. If the user asked one narrow question, use the matchin
 
 Paste-ready prompts, if you need to brief a sub-agent: [references/single-agent-prompt.md](references/single-agent-prompt.md), [references/orchestrator-prompt.md](references/orchestrator-prompt.md).
 
-Shape only, not facts: [examples/example-co-report.md](../../../examples/example-co-report.md).
+Shape only, not facts: [examples/example-co-report.md](../../examples/example-co-report.md).
 
 ## Verdict words
 

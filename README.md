@@ -22,16 +22,10 @@
 Requires Node.js 22.20 or later. From the project where you want the skills:
 
 ```bash
-npx skills add stavT/agentic-due-diligence
+npx skills add stavT/agentic-due-diligence -y
 ```
 
-That is the [skills CLI](https://github.com/vercel-labs/skills). It installs every `skills/<name>/SKILL.md`. The agent triggers a skill from its description. The Claude Code slash command is [below](#claude-code).
-
-```bash
-npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -y
-npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -g -y
-npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a claude-code -y
-```
+That is the [skills CLI](https://github.com/vercel-labs/skills). `-y` installs every skill with no prompts. A full scan needs the whole pack, because the skills link to each other. Add `-g` to install for every project, or `-a claude-code` (or `cursor`, `codex`, `gemini-cli`, `github-copilot`, `grok`) to pick a host. The agent triggers a skill from its description. The Claude Code slash command is [below](#claude-code).
 
 ## Usage
 
@@ -112,12 +106,12 @@ Then:
 /agentic-due-diligence:due-diligence <company URL> hire
 ```
 
-`hire` may be `invest` or `partner`. Plugin commands are namespaced, so the command is not `/due-diligence`. The file is [commands/due-diligence.md](commands/due-diligence.md).
+`hire` may be `invest` or `partner`. Claude Code namespaces plugin commands, so you run `/agentic-due-diligence:due-diligence`. The file is [commands/due-diligence.md](commands/due-diligence.md).
 
 Skills only, no slash command:
 
 ```bash
-npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a claude-code -y
+npx skills add stavT/agentic-due-diligence -a claude-code -y
 ```
 
 Project path: `.claude/skills/`. Global path: `~/.claude/skills/`.
@@ -127,7 +121,7 @@ Project path: `.claude/skills/`. Global path: `~/.claude/skills/`.
 ### Cursor
 
 ```bash
-npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a cursor -y
+npx skills add stavT/agentic-due-diligence -a cursor -y
 ```
 
 Project path: `.agents/skills/`. Global path: `~/.agents/skills/`. Say `run startup due diligence on <url>`.
@@ -143,10 +137,10 @@ codex plugin marketplace add stavT/agentic-due-diligence
 codex plugin add agentic-due-diligence@agentic-due-diligence
 ```
 
-Or the skill only:
+Or the skills, which trigger from their descriptions:
 
 ```bash
-npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a codex -y
+npx skills add stavT/agentic-due-diligence -a codex -y
 ```
 
 Project path: `.agents/skills/`. Global path: `~/.agents/skills/`. Say `run startup due diligence on <url>`.
@@ -172,14 +166,24 @@ The skills CLI equivalent is `npx skills add stavT/agentic-due-diligence -a gemi
 Requires GitHub CLI 2.90 or later ([`gh skill install`](https://cli.github.com/manual/gh_skill_install)):
 
 ```bash
-gh skill install stavT/agentic-due-diligence startup-due-diligence --agent github-copilot --scope user
+gh skill install stavT/agentic-due-diligence --all --agent github-copilot --scope user
 ```
 
-`--scope user` installs for every project (`~/.copilot/skills`). Omit it to install into the current project. Change `--agent` to `claude-code`, `cursor`, `codex`, or `gemini-cli` for another host. Say `run startup due diligence on <url>`.
+`--all` installs every skill. `--scope user` installs for every project (`~/.copilot/skills`). Omit it to install into the current project. Change `--agent` to `claude-code`, `cursor`, `codex`, `gemini-cli`, or `grok` for another host. Say `run startup due diligence on <url>`.
 
 <a id="always-on"></a>
 
 ### Grok Bot, Dots, and other always-on agents
+
+Grok Build:
+
+```bash
+npx skills add stavT/agentic-due-diligence -a grok -g -y
+```
+
+That writes `~/.grok/skills/`.
+
+Grok Bot and Dots have no skill folder. Paste this. Replace the URL and the mode.
 
 ```text
 Read AGENTS.md in https://github.com/stavT/agentic-due-diligence and run a full diligence scan on <company URL>, mode: hire
@@ -204,7 +208,7 @@ Other skills CLI hosts, including OpenCode, take the same `npx skills add` comma
 | Problem | What to do |
 | --- | --- |
 | `npx skills` refuses to run | Install Node.js 22.20 or later. |
-| Private repository | `npx skills add` uses your git credentials, then `gh`. From a local checkout: `npx skills add ./agentic-due-diligence --skill startup-due-diligence -y`. Gemini: `gemini skills install ./skills --consent`. |
+| Clone or `npx skills add` returns 404 | You cannot read `stavT/agentic-due-diligence`. From a local checkout: `npx skills add ./agentic-due-diligence -y`. Gemini: `gemini skills install . --path skills --consent`. Codex: `codex plugin marketplace add .`. |
 | Skill does not trigger | Start a new session. In Gemini CLI run `/skills reload`. The description is what the agent matches. |
 | Expected `/due-diligence` | The Claude Code plugin command is `/agentic-due-diligence:due-diligence`. `npx skills` and `gh skill` do not install it. |
 | Login-walled page | With no signed-in browser, the report says `not found (login wall)`. Do not create an account to get past it. |

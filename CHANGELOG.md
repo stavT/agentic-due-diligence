@@ -2,9 +2,13 @@
 
 ## 1.2.0
 
-- Lead the README with the banner, then color brand badges, a one-line description, and the install command.
+- Lead the README with the banner, brand-colored badges, a one-line description, and one install command for the whole pack.
 - Document the Claude Code command as `/agentic-due-diligence:due-diligence`.
-- Document `gemini skills install … --path skills`, which is the path Gemini CLI actually scans.
+- Document `gemini skills install … --path skills`, which installs every skill in this pack.
+- Fix skill links that pointed one directory above the files they named.
+- Move project instructions to `.claude/CLAUDE.md` so `claude plugin validate --strict` passes.
+- Teach the validator to require the leads section, resolving links, and no leftover TODOs.
+- Add a PNG listing icon rendered from the mascot.
 
 ## 1.1.0
 

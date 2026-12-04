@@ -48,6 +48,7 @@ ORCH_REFERENCES = {
 
 REPORT_SECTIONS = (
     "Run header",
+    "Leads from the requester",
     "Entity lock",
     "Evidence log",
     "Findings by phase",
@@ -55,6 +56,12 @@ REPORT_SECTIONS = (
     "Green flags",
     "Gaps",
     "Verdict",
+)
+
+LINK_RE = re.compile(r"\[[^\]]*\]\(([^)\s]+)(?:\s[^)]*)?\)")
+BANNED_RE = re.compile(
+    r"set this yourself|\bTODO\b|\bFIXME\b|your name here|\bchangeme\b",
+    re.IGNORECASE,
 )
 
 NAME_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -162,6 +169,15 @@ def check_plugins(errors: list[str]) -> None:
                 fail(errors, f"{rel}: plugins list is empty")
         elif data.get("name") != "agentic-due-diligence":
             fail(errors, f"{rel}: name must be agentic-due-diligence")
+        if rel == ".cursor-plugin/plugin.json":
+            pattern = str(data.get("skills", ""))
+            matches = list(ROOT.glob(pattern.removeprefix("./"))) if pattern else []
+            if not matches:
+                fail(errors, f"{rel}: skills glob {pattern!r} matches no files")
+        if rel == ".codex-plugin/plugin.json":
+            skills = ROOT / str(data.get("skills", "")).removeprefix("./")
+            if not skills.is_dir() or not any(skills.glob("*/SKILL.md")):
+                fail(errors, f"{rel}: skills path does not contain skill folders")
 
 
 def check_layout(errors: list[str]) -> None:
@@ -170,6 +186,7 @@ def check_layout(errors: list[str]) -> None:
             fail(errors, f"{banned}/ duplicates the skill pack; keep a single source of truth under skills/")
     for rel in (
         "AGENTS.md",
+        ".claude/CLAUDE.md",
         "LICENSE",
         "CONTRIBUTING.md",
         "CODE_OF_CONDUCT.md",
@@ -178,14 +195,29 @@ def check_layout(errors: list[str]) -> None:
         "commands/due-diligence.md",
         "assets/mascot.svg",
         "assets/banner.svg",
+        "assets/icon.png",
         ".github/workflows/validate.yml",
         ".github/PULL_REQUEST_TEMPLATE.md",
     ):
         if not (ROOT / rel).is_file():
             fail(errors, f"missing {rel}")
+    if (ROOT / "CLAUDE.md").exists():
+        fail(errors, "CLAUDE.md at the plugin root fails `claude plugin validate --strict`; use .claude/CLAUDE.md")
     command = ROOT / "commands/due-diligence.md"
-    if command.is_file() and not command.read_text().startswith("---\n"):
-        fail(errors, "commands/due-diligence.md needs frontmatter")
+    if command.is_file():
+        command_text = command.read_text()
+        if not command_text.startswith("---\n"):
+            fail(errors, "commands/due-diligence.md needs frontmatter")
+        else:
+            meta = parse_frontmatter(command_text, command, errors)
+            if meta.get("name") != "due-diligence":
+                fail(errors, "commands/due-diligence.md frontmatter name must be due-diligence")
+            if not meta.get("description"):
+                fail(errors, "commands/due-diligence.md needs a description")
+            if "agentic-due-diligence:due-diligence" not in command_text:
+                fail(errors, "commands/due-diligence.md must name the slash command /agentic-due-diligence:due-diligence")
+            if "${CLAUDE_PLUGIN_ROOT}" not in command_text:
+                fail(errors, "commands/due-diligence.md must read skills via ${CLAUDE_PLUGIN_ROOT}")
     agents = ROOT / "agents"
     expected = {"dd-orchestrator.md"} | {f"{name}.md" for name in PHASE_SKILLS}
     found = {path.name for path in agents.glob("*.md")} if agents.is_dir() else set()
@@ -209,6 +241,38 @@ def check_layout(errors: list[str]) -> None:
             fail(errors, f"using-due-diligence missing references/{name}")
 
 
+def check_links(errors: list[str]) -> None:
+    for path in ROOT.rglob("*.md"):
+        rel = path.relative_to(ROOT)
+        if any(part.startswith(".") for part in rel.parts):
+            continue
+        text = path.read_text()
+        for match in LINK_RE.finditer(text):
+            url = match.group(1)
+            if url.startswith(("http://", "https://", "mailto:")):
+                continue
+            target = url.split("#", 1)[0]
+            if not target:
+                continue
+            if not (path.parent / target).resolve().exists():
+                fail(errors, f"{rel}: broken link {url}")
+
+
+def check_notes(errors: list[str]) -> None:
+    here = Path(__file__).resolve()
+    for path in ROOT.rglob("*"):
+        if not path.is_file() or path.resolve() == here:
+            continue
+        rel = path.relative_to(ROOT)
+        if ".git" in rel.parts:
+            continue
+        if path.suffix not in {".md", ".mdc", ".json", ".py", ".yml", ".yaml", ".sh"}:
+            continue
+        text = path.read_text(errors="replace")
+        if BANNED_RE.search(text):
+            fail(errors, f"{rel}: maintainer note or TODO left in the tree")
+
+
 def main() -> int:
     errors: list[str] = []
     skills_root = ROOT / "skills"
@@ -223,6 +287,8 @@ def main() -> int:
         check_skill(skills_root / name, errors)
     check_layout(errors)
     check_plugins(errors)
+    check_links(errors)
+    check_notes(errors)
     reports = [Path(arg) if Path(arg).is_absolute() else ROOT / arg for arg in sys.argv[1:]]
     if not reports:
         reports = [ROOT / "examples/example-co-report.md"]

@@ -10,7 +10,7 @@ if [[ -z "$file" || ! -f "$file" ]]; then
 fi
 
 missing=0
-for h in "Run header" "Entity lock" "Evidence log" "Findings by phase" "Red flags" "Green flags" "Gaps" "Verdict"; do
+for h in "Run header" "Leads from the requester" "Entity lock" "Evidence log" "Findings by phase" "Red flags" "Green flags" "Gaps" "Verdict"; do
   if ! grep -q "$h" "$file"; then
     echo "missing section: $h"
     missing=1
