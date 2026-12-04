@@ -1,0 +1,3 @@
+# Local diligence runs. Do not commit real targets.
+/runs/
+/cases/
