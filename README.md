@@ -1,53 +1,45 @@
-# Agentic Due Diligence: an AI agent skill for startup due diligence
+<p align="center"><img src="assets/banner.svg" alt="Agentic Due Diligence: An AI agent skill for startup due diligence" width="880"></p>
 
-<p align="center">Point any coding agent at this repo. Get one evidence-backed scan, with a source on every claim.</p>
+<p align="center">
+  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-8B5CF6?style=flat-square&labelColor=F5F3FF&logo=opensourceinitiative&logoColor=3DA639"></a>
+  <a href="skills/"><img alt="14 skills" src="https://img.shields.io/badge/skills-14-8B5CF6?style=flat-square&labelColor=F5F3FF"></a>
+  <a href="#claude-code"><img alt="Works with Claude Code" src="https://img.shields.io/badge/Claude%20Code-supported-8B5CF6?style=flat-square&labelColor=F5F3FF&logo=claude&logoColor=D97757"></a>
+  <a href="#cursor"><img alt="Works with Cursor" src="https://img.shields.io/badge/Cursor-supported-8B5CF6?style=flat-square&labelColor=F5F3FF&logo=cursor&logoColor=000000"></a>
+  <a href="#codex"><img alt="Works with Codex" src="https://img.shields.io/badge/Codex-supported-8B5CF6?style=flat-square&labelColor=F5F3FF&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjNDEyOTkxIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BT3BlbkFJPC90aXRsZT48cGF0aCBkPSJNMjIuMjgxOSA5LjgyMTFhNS45ODQ3IDUuOTg0NyAwIDAgMC0uNTE1Ny00LjkxMDggNi4wNDYyIDYuMDQ2MiAwIDAgMC02LjUwOTgtMi45QTYuMDY1MSA2LjA2NTEgMCAwIDAgNC45ODA3IDQuMTgxOGE1Ljk4NDcgNS45ODQ3IDAgMCAwLTMuOTk3NyAyLjkgNi4wNDYyIDYuMDQ2MiAwIDAgMCAuNzQyNyA3LjA5NjYgNS45OCA1Ljk4IDAgMCAwIC41MTEgNC45MTA3IDYuMDUxIDYuMDUxIDAgMCAwIDYuNTE0NiAyLjkwMDFBNS45ODQ3IDUuOTg0NyAwIDAgMCAxMy4yNTk5IDI0YTYuMDU1NyA2LjA1NTcgMCAwIDAgNS43NzE4LTQuMjA1OCA1Ljk4OTQgNS45ODk0IDAgMCAwIDMuOTk3Ny0yLjkwMDEgNi4wNTU3IDYuMDU1NyAwIDAgMC0uNzQ3NS03LjA3Mjl6bS05LjAyMiAxMi42MDgxYTQuNDc1NSA0LjQ3NTUgMCAwIDEtMi44NzY0LTEuMDQwOGwuMTQxOS0uMDgwNCA0Ljc3ODMtMi43NTgyYS43OTQ4Ljc5NDggMCAwIDAgLjM5MjctLjY4MTN2LTYuNzM2OWwyLjAyIDEuMTY4NmEuMDcxLjA3MSAwIDAgMSAuMDM4LjA1MnY1LjU4MjZhNC41MDQgNC41MDQgMCAwIDEtNC40OTQ1IDQuNDk0NHptLTkuNjYwNy00LjEyNTRhNC40NzA4IDQuNDcwOCAwIDAgMS0uNTM0Ni0zLjAxMzdsLjE0Mi4wODUyIDQuNzgzIDIuNzU4MmEuNzcxMi43NzEyIDAgMCAwIC43ODA2IDBsNS44NDI4LTMuMzY4NXYyLjMzMjRhLjA4MDQuMDgwNCAwIDAgMS0uMDMzMi4wNjE1TDkuNzQgMTkuOTUwMmE0LjQ5OTIgNC40OTkyIDAgMCAxLTYuMTQwOC0xLjY0NjR6TTIuMzQwOCA3Ljg5NTZhNC40ODUgNC40ODUgMCAwIDEgMi4zNjU1LTEuOTcyOFYxMS42YS43NjY0Ljc2NjQgMCAwIDAgLjM4NzkuNjc2NWw1LjgxNDQgMy4zNTQzLTIuMDIwMSAxLjE2ODVhLjA3NTcuMDc1NyAwIDAgMS0uMDcxIDBsLTQuODMwMy0yLjc4NjVBNC41MDQgNC41MDQgMCAwIDEgMi4zNDA4IDcuODcyem0xNi41OTYzIDMuODU1OEwxMy4xMDM4IDguMzY0IDE1LjExOTIgNy4yYS4wNzU3LjA3NTcgMCAwIDEgLjA3MSAwbDQuODMwMyAyLjc5MTNhNC40OTQ0IDQuNDk0NCAwIDAgMS0uNjc2NSA4LjEwNDJ2LTUuNjc3MmEuNzkuNzkgMCAwIDAtLjQwNy0uNjY3em0yLjAxMDctMy4wMjMxbC0uMTQyLS4wODUyLTQuNzczNS0yLjc4MThhLjc3NTkuNzc1OSAwIDAgMC0uNzg1NCAwTDkuNDA5IDkuMjI5N1Y2Ljg5NzRhLjA2NjIuMDY2MiAwIDAgMSAuMDI4NC0uMDYxNWw0LjgzMDMtMi43ODY2YTQuNDk5MiA0LjQ5OTIgMCAwIDEgNi42ODAyIDQuNjZ6TTguMzA2NSAxMi44NjNsLTIuMDItMS4xNjM4YS4wODA0LjA4MDQgMCAwIDEtLjAzOC0uMDU2N1Y2LjA3NDJhNC40OTkyIDQuNDk5MiAwIDAgMSA3LjM3NTctMy40NTM3bC0uMTQyLjA4MDVMOC43MDQgNS40NTlhLjc5NDguNzk0OCAwIDAgMC0uMzkyNy42ODEzem0xLjA5NzYtMi4zNjU0bDIuNjAyLTEuNDk5OCAyLjYwNjkgMS40OTk4djIuOTk5NGwtMi41OTc0IDEuNDk5Ny0yLjYwNjctMS40OTk3WiIvPjwvc3ZnPg%3D%3D"></a>
+</p>
+
+<p align="center">
+  <a href="#gemini-cli"><img alt="Works with Gemini CLI" src="https://img.shields.io/badge/Gemini%20CLI-supported-8B5CF6?style=flat-square&labelColor=F5F3FF&logo=data:image/svg%2Bxml;base64,PHN2ZyB3aWR0aD0iMjgiIGhlaWdodD0iMjgiIHZpZXdCb3g9IjAgMCAyOCAyOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE0IDI4QzE0IDI2LjA2MzMgMTMuNjI2NyAyNC4yNDMzIDEyLjg4IDIyLjU0QzEyLjE1NjcgMjAuODM2NyAxMS4xNjUgMTkuMzU1IDkuOTA1IDE4LjA5NUM4LjY0NSAxNi44MzUgNy4xNjMzMyAxNS44NDMzIDUuNDYgMTUuMTJDMy43NTY2NyAxNC4zNzMzIDEuOTM2NjcgMTQgMCAxNEMxLjkzNjY3IDE0IDMuNzU2NjcgMTMuNjM4MyA1LjQ2IDEyLjkxNUM3LjE2MzMzIDEyLjE2ODMgOC42NDUgMTEuMTY1IDkuOTA1IDkuOTA1QzExLjE2NSA4LjY0NSAxMi4xNTY3IDcuMTYzMzMgMTIuODggNS40NkMxMy42MjY3IDMuNzU2NjcgMTQgMS45MzY2NyAxNCAwQzE0IDEuOTM2NjcgMTQuMzYxNyAzLjc1NjY3IDE1LjA4NSA1LjQ2QzE1LjgzMTcgNy4xNjMzMyAxNi44MzUgOC42NDUgMTguMDk1IDkuOTA1QzE5LjM1NSAxMS4xNjUgMjAuODM2NyAxMi4xNjgzIDIyLjU0IDEyLjkxNUMyNC4yNDMzIDEzLjYzODMgMjYuMDYzMyAxNCAyOCAxNEMyNi4wNjMzIDE0IDI0LjI0MzMgMTQuMzczMyAyMi41NCAxNS4xMkMyMC44MzY3IDE1Ljg0MzMgMTkuMzU1IDE2LjgzNSAxOC4wOTUgMTguMDk1QzE2LjgzNSAxOS4zNTUgMTUuODMxNyAyMC44MzY3IDE1LjA4NSAyMi41NEMxNC4zNjE3IDI0LjI0MzMgMTQgMjYuMDYzMyAxNCAyOFoiIGZpbGw9InVybCgjcGFpbnQwX3JhZGlhbF8xNjc3MV81MzIxMikiLz4KPGRlZnM%2BCjxyYWRpYWxHcmFkaWVudCBpZD0icGFpbnQwX3JhZGlhbF8xNjc3MV81MzIxMiIgY3g9IjAiIGN5PSIwIiByPSIxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgyLjc3ODc2IDExLjM3OTUpIHJvdGF0ZSgxOC42ODMyKSBzY2FsZSgyOS44MDI1IDIzOC43MzcpIj4KPHN0b3Agb2Zmc2V0PSIwLjA2NzEyNDYiIHN0b3AtY29sb3I9IiM5MTY4QzAiLz4KPHN0b3Agb2Zmc2V0PSIwLjM0MjU1MSIgc3RvcC1jb2xvcj0iIzU2ODREMSIvPgo8c3RvcCBvZmZzZXQ9IjAuNjcyMDc2IiBzdG9wLWNvbG9yPSIjMUJBMUUzIi8%2BCjwvcmFkaWFsR3JhZGllbnQ%2BCjwvZGVmcz4KPC9zdmc%2B"></a>
+  <a href="#github-copilot"><img alt="Works with GitHub Copilot" src="https://img.shields.io/badge/GitHub%20Copilot-supported-8B5CF6?style=flat-square&labelColor=F5F3FF&logo=githubcopilot&logoColor=000000"></a>
+  <a href="AGENTS.md"><img alt="AGENTS.md fallback" src="https://img.shields.io/badge/AGENTS.md-fallback-8B5CF6?style=flat-square&labelColor=F5F3FF&logo=markdown&logoColor=000000"></a>
+  <a href="#always-on"><img alt="Grok Bot and always-on agents" src="https://img.shields.io/badge/Grok%20Bot%20%2F%20always--on-supported-8B5CF6?style=flat-square&labelColor=F5F3FF"></a>
+</p>
+
+<p align="center">Evidence-backed startup due diligence for any coding agent. One prompt. A source on every claim.</p>
 
 ## Install
 
-Requires Node.js 22.20 or later. From the project you want the skills in:
+Requires Node.js 22.20 or later. From the project where you want the skills:
 
 ```bash
 npx skills add stavT/agentic-due-diligence
 ```
 
-That is the [skills CLI](https://github.com/vercel-labs/skills). It discovers `skills/<name>/SKILL.md` and installs every skill it finds. The agent then triggers a skill from its `description`, with no slash command.
+That is the [skills CLI](https://github.com/vercel-labs/skills). It installs every `skills/<name>/SKILL.md`. The agent triggers a skill from its description. The Claude Code slash command is [below](#claude-code).
 
 ```bash
-# one skill, no prompts
 npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -y
-
-# available in every project
 npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -g -y
-
-# one agent
 npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a claude-code -y
 ```
 
-Say `run startup due diligence on <company URL>`. For a full scan the skill to name is `startup-due-diligence`.
+## Usage
 
-The `/due-diligence` slash command is not part of this install. It comes from the Claude Code plugin, in the section below.
+```text
+run startup due diligence on <company URL>
+```
 
-<p align="center">
-  <img src="assets/mascot.svg" alt="A purple rounded star mascot with two oval eyes" width="180">
-</p>
-
-<p align="center">
-  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-8B5CF6?style=flat-square&logo=opensourceinitiative&logoColor=white"></a>
-  <a href="skills/"><img alt="14 skills" src="https://img.shields.io/badge/skills-14-7C5CFC?style=flat-square"></a>
-  <a href="#claude-code"><img alt="Works with Claude Code" src="https://img.shields.io/badge/Claude%20Code-supported-8B5CF6?style=flat-square&logo=claude&logoColor=white"></a>
-  <a href="#cursor"><img alt="Works with Cursor" src="https://img.shields.io/badge/Cursor-supported-7C5CFC?style=flat-square&logo=cursor&logoColor=white"></a>
-  <a href="#codex"><img alt="Works with Codex" src="https://img.shields.io/badge/Codex-supported-8B5CF6?style=flat-square"></a>
-  <a href="#gemini-cli"><img alt="Works with Gemini CLI" src="https://img.shields.io/badge/Gemini%20CLI-supported-7C5CFC?style=flat-square&logo=googlegemini&logoColor=white"></a>
-  <a href="#github-copilot"><img alt="Works with GitHub Copilot" src="https://img.shields.io/badge/GitHub%20Copilot-supported-8B5CF6?style=flat-square&logo=githubcopilot&logoColor=white"></a>
-  <a href="#always-on"><img alt="Grok Bot and always-on agents" src="https://img.shields.io/badge/Grok%20Bot%20%2F%20always--on-supported-7C5CFC?style=flat-square"></a>
-  <a href="AGENTS.md"><img alt="AGENTS.md fallback" src="https://img.shields.io/badge/AGENTS.md-fallback-8B5CF6?style=flat-square&logo=markdown&logoColor=white"></a>
-</p>
-
-<p align="center">
-  <img src="assets/banner.svg" alt="Agentic Due Diligence banner on a dark background" width="880">
-</p>
-
-The agent reads public sources. It does not contact the company. Company pages count as claims. Empty searches are written as **not found**. No real companies are stored in this repo. The sample is Example Co.
+Add a mode in the same sentence: `run startup due diligence on <url>, mode hire, role <title>`.
 
 | Mode | Question | Verdict |
 | --- | --- | --- |
@@ -55,173 +47,11 @@ The agent reads public sources. It does not contact the company. Company pages c
 | `invest` | Do the claims match the records? | invest / watch / pass |
 | `partner` | Can you rely on this vendor to deliver? | partner / watch / pass |
 
-Hire mode can add the role in the same sentence: `run startup due diligence on <url>, mode hire, role <title>`.
+The agent reads public sources and does not contact the company. Company pages are claims. An empty search is written as **not found**. The sample company in this repo is fictional.
 
-## Quickstart by agent
+## What's inside
 
-<a id="claude-code"></a>
-<details>
-<summary>Claude Code</summary>
-
-Two different installs. The plugin adds the slash command. The skills CLI only adds skills, which trigger from their descriptions.
-
-Plugin, from a Claude Code session ([install docs](https://code.claude.com/docs/en/plugins/install)):
-
-```text
-/plugin marketplace add stavT/agentic-due-diligence
-/plugin install agentic-due-diligence@agentic-due-diligence
-```
-
-Then:
-
-```text
-/due-diligence <company URL> hire
-```
-
-`hire` may be `invest` or `partner`. The command file is [commands/due-diligence.md](commands/due-diligence.md). The marketplace name and the plugin name are both `agentic-due-diligence` ([.claude-plugin/marketplace.json](.claude-plugin/marketplace.json), [.claude-plugin/plugin.json](.claude-plugin/plugin.json)).
-
-Skills only, no slash command:
-
-```bash
-npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a claude-code -y
-```
-
-Then say `run startup due diligence on <url>`.
-
-</details>
-
-<a id="cursor"></a>
-<details>
-<summary>Cursor</summary>
-
-```bash
-npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a cursor -y
-```
-
-Project installs land in `.agents/skills/`. A global install (`-g`) lands in `~/.cursor/skills/`. Cursor triggers the skill from its description. Say `run startup due diligence on <url>`.
-
-A plain clone of this repo also loads [.cursor/rules/due-diligence.mdc](.cursor/rules/due-diligence.mdc) and [AGENTS.md](AGENTS.md). Open the repo and ask for the scan. There is no Cursor slash command for this pack.
-
-</details>
-
-<a id="codex"></a>
-<details>
-<summary>Codex</summary>
-
-Plugin, from the Codex CLI ([plugin commands](https://learn.chatgpt.com/docs/developer-commands.md)):
-
-```bash
-codex plugin marketplace add stavT/agentic-due-diligence
-codex plugin add agentic-due-diligence@agentic-due-diligence
-```
-
-Or install the skill, which triggers from its description:
-
-```bash
-npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a codex -y
-```
-
-Project path: `.agents/skills/`. Global path: `~/.agents/skills/`. Say `run startup due diligence on <url>`. A clone can also be pointed at [AGENTS.md](AGENTS.md). This plugin does not add `/due-diligence`.
-
-</details>
-
-<a id="gemini-cli"></a>
-<details>
-<summary>Gemini CLI</summary>
-
-From the Gemini CLI docs ([Agent Skills](https://geminicli.com/docs/cli/skills/)):
-
-```bash
-gemini skills install https://github.com/stavT/agentic-due-diligence.git --consent
-```
-
-In the Gemini session:
-
-```text
-/skills reload
-```
-
-Then say `run startup due diligence on <url>`. Gemini reads the skill `description` and asks before it activates the skill. The same files install with `npx skills add … -a gemini-cli` into `.agents/skills/` (project) or `~/.gemini/skills/` (global).
-
-</details>
-
-<a id="github-copilot"></a>
-<details>
-<summary>GitHub Copilot</summary>
-
-Requires GitHub CLI 2.90 or later ([`gh skill install`](https://cli.github.com/manual/gh_skill_install)):
-
-```bash
-gh skill install stavT/agentic-due-diligence startup-due-diligence --agent github-copilot --scope user
-```
-
-Change `--agent` to `claude-code`, `cursor`, `codex`, or `gemini-cli` when you want a different host. `--scope user` installs for every project. The default scope is the current project. Copilot triggers the skill from its description. Say `run startup due diligence on <url>`.
-
-</details>
-
-<a id="always-on"></a>
-<details>
-<summary>Grok Bot, Dots, and other always-on agents</summary>
-
-Paste this. Replace the URL and the mode.
-
-```text
-Read AGENTS.md in https://github.com/stavT/agentic-due-diligence and run a full diligence scan on <company URL>, mode: hire
-```
-
-Or ask the agent to save that as a reusable skill. These agents can run the scan on a schedule and watch a company for new hires, departures, layoffs, and funding. If the operator is already signed into a browser, the agent may read LinkedIn, review sites, and forums through that session. It still must not message anyone. See [SECURITY.md](SECURITY.md). This page does not document product menus for those agents.
-
-</details>
-
-<a id="any-agent"></a>
-<details>
-<summary>Any other agent</summary>
-
-```bash
-git clone https://github.com/stavT/agentic-due-diligence.git
-```
-
-Point the agent at [AGENTS.md](AGENTS.md). That file is enough for a full scan. Say `run startup due diligence on <url>`.
-
-The skills CLI also supports OpenCode, Gemini CLI, Copilot, and the rest of its agent list (`npx skills add … -a opencode`). See [supported agents](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
-
-</details>
-
-Longer prompts, if you are briefing a sub-agent by hand: [single agent](skills/startup-due-diligence/references/single-agent-prompt.md), [orchestrator](skills/startup-due-diligence/references/orchestrator-prompt.md).
-
-## Troubleshooting
-
-| Problem | What to do |
-| --- | --- |
-| `npx skills` refuses to run | Install Node.js 22.20 or later. `node -v` must print `v22.20` or a newer 22, or any 24+. |
-| `No skills found` | The repo must contain `skills/<name>/SKILL.md` with `name` and `description` in the frontmatter. This repo does. |
-| Private repository | `npx skills add` uses your existing git credentials, then `gh` if that fails. If you cannot clone `stavT/agentic-due-diligence`, pass a local checkout: `npx skills add ./agentic-due-diligence --skill startup-due-diligence -y`. |
-| Skill does not trigger | Start a new session. In Gemini CLI run `/skills reload`. Confirm the files with `npx skills list` or `gh skill list`. The description is what the agent matches. |
-| Expected `/due-diligence` and it is missing | The slash command is only installed by the Claude Code plugin (`/plugin install agentic-due-diligence@agentic-due-diligence`). `npx skills` and `gh skill` do not install it. |
-| Login-walled page | With no signed-in browser, the report says `not found (login wall)`. Do not create an account to get past it. |
-
-## How it works
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor':'#8B5CF6','primaryTextColor':'#ffffff','primaryBorderColor':'#7C5CFC','lineColor':'#A78BFA','secondaryColor':'#2E1065','tertiaryColor':'#1E1B4B','background':'#0F0A1A','clusterBkg':'#1E1B4B','clusterBorder':'#8B5CF6','titleColor':'#EDE9FE','fontFamily':'ui-sans-serif, system-ui, sans-serif'}}}%%
-flowchart TD
-  prompt[One prompt] --> boot[using-due-diligence]
-  boot --> orch[startup-due-diligence]
-  orch --> lock[1 Entity lock]
-  lock -->|not locked| stop[Verdict: pass]
-  lock -->|locked| fan[Phases 2 to 11, plus role fit in hire mode]
-  fan --> people[5 People patterns]
-  fan --> rest[Product, leaders, governance, sentiment, stability, funding, contracts, press, legal]
-  people --> merge[Evidence log and rubric]
-  rest --> merge
-  merge --> verdict[One-line verdict]
-```
-
-Phase 1 blocks the rest. After the lock, phase skills may run in parallel. People patterns are mandatory on a full scan. The orchestrator merges rows and writes the verdict. Phase researchers do not.
-
-## Skills
-
-Users load the skill that matches the question. A full scan starts at `startup-due-diligence`.
+A full scan starts at `startup-due-diligence`.
 
 | Skill | When |
 | --- | --- |
@@ -234,46 +64,159 @@ Users load the skill that matches the question. A full scan starts at `startup-d
 | [dd-people-patterns](skills/dd-people-patterns/SKILL.md) | Headcount, churn, titles. Highest signal |
 | [dd-employee-sentiment](skills/dd-employee-sentiment/SKILL.md) | Reviews and forums |
 | [dd-layoffs-stability](skills/dd-layoffs-stability/SKILL.md) | Notices, trackers, leverage |
-| [dd-funding-investors](skills/dd-funding-investors/SKILL.md) | Filings versus press, runway estimate |
+| [dd-funding-investors](skills/dd-funding-investors/SKILL.md) | Filings versus press |
 | [dd-contract-reality](skills/dd-contract-reality/SKILL.md) | Registration versus awards |
 | [dd-press-forensics](skills/dd-press-forensics/SKILL.md) | Sponsored content and award mills |
 | [dd-legal-reputation](skills/dd-legal-reputation/SKILL.md) | Dockets, lists, breaches |
 | [dd-role-fit](skills/dd-role-fit/SKILL.md) | Hire mode: seat, pay, clearance, peers |
 
-Each phase skill keeps queries and red flags in `references/module.md`. Acceptance criteria and test scenarios sit in `references/acceptance.md`, so a narrow task does not have to load them. Shared templates and the query cookbook live in [skills/startup-due-diligence/references/](skills/startup-due-diligence/references/).
+The report shape is [report.md](skills/startup-due-diligence/references/report.md). Scores are in [red-flag-rubric.md](skills/startup-due-diligence/references/red-flag-rubric.md). A finished fictional report is [examples/example-co-report.md](examples/example-co-report.md).
 
-## Output
+## How it works
 
-The report skeleton is [report.md](skills/startup-due-diligence/references/report.md). Sections, in order: run header, leads, entity lock, evidence log, findings by phase, ranked red flags, green flags, gaps, verdict.
+1. `using-due-diligence` picks the skill.
+2. Phase 1 locks the legal entity. If it will not lock, the verdict is `pass`.
+3. Phases 2–11 run after the lock. People patterns are mandatory. Hire mode adds role fit.
+4. The orchestrator writes one evidence log and one verdict. Phase notes do not.
 
-| Confidence | Meaning |
+```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor':'#8B5CF6','primaryTextColor':'#ffffff','primaryBorderColor':'#7C5CFC','lineColor':'#A78BFA','secondaryColor':'#2E1065','tertiaryColor':'#1E1B4B'}}}%%
+flowchart TD
+  prompt[One prompt] --> lock[1 Entity lock]
+  lock -->|not locked| stop[Verdict: pass]
+  lock -->|locked| fan[Phases 2 to 11]
+  fan --> people[5 People patterns]
+  fan --> rest[Product, leaders, funding, legal, and the rest]
+  people --> verdict[One-line verdict]
+  rest --> verdict
+```
+
+Evidence over vibes. People signals beat a press release. Read only. If a fact is missing, write not found.
+
+## Install for your agent
+
+<a id="claude-code"></a>
+
+### Claude Code
+
+Plugin, from a Claude Code session ([install docs](https://code.claude.com/docs/en/plugins/install)):
+
+```text
+/plugin marketplace add stavT/agentic-due-diligence
+/plugin install agentic-due-diligence@agentic-due-diligence
+```
+
+Then:
+
+```text
+/agentic-due-diligence:due-diligence <company URL> hire
+```
+
+`hire` may be `invest` or `partner`. Plugin commands are namespaced, so the command is not `/due-diligence`. The file is [commands/due-diligence.md](commands/due-diligence.md).
+
+Skills only, no slash command:
+
+```bash
+npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a claude-code -y
+```
+
+Project path: `.claude/skills/`. Global path: `~/.claude/skills/`.
+
+<a id="cursor"></a>
+
+### Cursor
+
+```bash
+npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a cursor -y
+```
+
+Project path: `.agents/skills/`. Global path: `~/.agents/skills/`. Say `run startup due diligence on <url>`.
+
+A clone of this repo also loads [.cursor/rules/due-diligence.mdc](.cursor/rules/due-diligence.mdc) and [AGENTS.md](AGENTS.md).
+
+<a id="codex"></a>
+
+### Codex
+
+```bash
+codex plugin marketplace add stavT/agentic-due-diligence
+codex plugin add agentic-due-diligence@agentic-due-diligence
+```
+
+Or the skill only:
+
+```bash
+npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a codex -y
+```
+
+Project path: `.agents/skills/`. Global path: `~/.agents/skills/`. Say `run startup due diligence on <url>`.
+
+<a id="gemini-cli"></a>
+
+### Gemini CLI
+
+Gemini CLI looks one directory deep, so pass the `skills` directory ([Agent Skills](https://geminicli.com/docs/cli/skills/)):
+
+```bash
+gemini skills install https://github.com/stavT/agentic-due-diligence.git --path skills --consent
+```
+
+In the session, run `/skills reload`, then say `run startup due diligence on <url>`. Installed skills land in `~/.gemini/skills/`.
+
+The skills CLI equivalent is `npx skills add stavT/agentic-due-diligence -a gemini-cli -y`, which uses `.agents/skills/` (project) or `~/.agents/skills/` (global).
+
+<a id="github-copilot"></a>
+
+### GitHub Copilot
+
+Requires GitHub CLI 2.90 or later ([`gh skill install`](https://cli.github.com/manual/gh_skill_install)):
+
+```bash
+gh skill install stavT/agentic-due-diligence startup-due-diligence --agent github-copilot --scope user
+```
+
+`--scope user` installs for every project (`~/.copilot/skills`). Omit it to install into the current project. Change `--agent` to `claude-code`, `cursor`, `codex`, or `gemini-cli` for another host. Say `run startup due diligence on <url>`.
+
+<a id="always-on"></a>
+
+### Grok Bot, Dots, and other always-on agents
+
+```text
+Read AGENTS.md in https://github.com/stavT/agentic-due-diligence and run a full diligence scan on <company URL>, mode: hire
+```
+
+[AGENTS.md](AGENTS.md) is enough for a full scan. The agent may read a browser session you are already signed into. It still must not message anyone. See [SECURITY.md](SECURITY.md).
+
+<a id="any-agent"></a>
+
+### Any other agent
+
+```bash
+git clone https://github.com/stavT/agentic-due-diligence.git
+```
+
+Point the agent at [AGENTS.md](AGENTS.md) and say `run startup due diligence on <url>`.
+
+Other skills CLI hosts, including OpenCode, take the same `npx skills add` command with `-a`. See [supported agents](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
+
+## Troubleshooting
+
+| Problem | What to do |
 | --- | --- |
-| `verified` | A primary record states it, or two independent primary sources agree |
-| `company-claimed` | The company said it |
-| `secondary` | A third party reported it |
-| `unverified` | A tip, a single weak post, or a forum thread |
+| `npx skills` refuses to run | Install Node.js 22.20 or later. |
+| Private repository | `npx skills add` uses your git credentials, then `gh`. From a local checkout: `npx skills add ./agentic-due-diligence --skill startup-due-diligence -y`. Gemini: `gemini skills install ./skills --consent`. |
+| Skill does not trigger | Start a new session. In Gemini CLI run `/skills reload`. The description is what the agent matches. |
+| Expected `/due-diligence` | The Claude Code plugin command is `/agentic-due-diligence:due-diligence`. `npx skills` and `gh skill` do not install it. |
+| Login-walled page | With no signed-in browser, the report says `not found (login wall)`. Do not create an account to get past it. |
 
-Severity is 1–5 in [red-flag-rubric.md](skills/startup-due-diligence/references/red-flag-rubric.md). The fictional finished report is [examples/example-co-report.md](examples/example-co-report.md).
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). The code of conduct is [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). History is [CHANGELOG.md](CHANGELOG.md).
 
 ```bash
 python3 scripts/validate.py
 scripts/check-report.sh examples/example-co-report.md
 ```
-
-## Principles
-
-- **Evidence over vibes.** No source, no sentence.
-- **HUMINT first.** How people arrive and leave beats a press release.
-- **Passive only.** Read. Do not contact.
-- **No fabrication.** Say not found, and list the gap.
-
-## Responsible use
-
-Do not use this pack to pretext, harass, or collect private personal data. Family research stops at the business. Allegations stay allegations. Details: [SECURITY.md](SECURITY.md).
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md). The code of conduct is [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). History is [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 

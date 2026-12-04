@@ -8,7 +8,7 @@
     {
       "name": "agentic-due-diligence",
       "description": "Evidence-backed startup due diligence skills for hire, invest, and partner scans.",
-      "version": "1.0.0",
+      "version": "1.2.0",
       "source": "./",
       "author": {
         "name": "Agentic Due Diligence contributors"

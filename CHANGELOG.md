@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- Lead the README with the banner, then color brand badges, a one-line description, and the install command.
+- Document the Claude Code command as `/agentic-due-diligence:due-diligence`.
+- Document `gemini skills install … --path skills`, which is the path Gemini CLI actually scans.
+
 ## 1.1.0
 
 - Lead the README with `npx skills add stavT/agentic-due-diligence`.

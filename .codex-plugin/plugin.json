@@ -1,6 +1,6 @@
 {
   "name": "agentic-due-diligence",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Evidence-backed startup due diligence skills for hire, invest, and partner scans.",
   "author": {
     "name": "Agentic Due Diligence contributors",
@@ -18,7 +18,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Agentic Due Diligence",
-    "shortDescription": "Evidence-backed company diligence for coding agents",
+    "shortDescription": "Evidence-backed company scans",
     "longDescription": "Run a hire, invest, or partner scan. The agent locks the legal entity, researches public sources, and returns ranked red flags with a source on every claim.",
     "developerName": "Agentic Due Diligence contributors",
     "category": "Research",

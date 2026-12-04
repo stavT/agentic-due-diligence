@@ -1,4 +1,5 @@
 ---
+name: due-diligence
 description: Run a full evidence-backed diligence scan on a company.
 argument-hint: <company-url> <hire|invest|partner> [role]
 ---
@@ -16,5 +17,5 @@ User arguments: $ARGUMENTS
 Example:
 
 ```text
-/due-diligence https://example.com hire Senior engineer
+/agentic-due-diligence:due-diligence https://example.com hire Senior engineer
 ```
