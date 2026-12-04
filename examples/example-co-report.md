@@ -26,9 +26,9 @@ Hire-mode scan of Example Co. for a senior engineer seat. People patterns, the f
 | Field | Value | Source | Confidence |
 | --- | --- | --- | --- |
 | Legal name | Example Co., Inc. | Registry row and the site privacy page | verified |
-| Formation state and file number | Delaware, file 0000001 | Registry row | verified |
+| Formation state and file number | Sample State, file 0000001 | Registry row | verified |
 | Formation date | 14 March 2024 | Registry row | verified |
-| Registered agent | Sample Agent Services, 1 Example Plaza, Wilmington, DE 00000 | Registry row | verified |
+| Registered agent | Sample Agent Services, 1 Example Plaza, Sample City, ST 00000 | Registry row | verified |
 | Principal office | 100 Sample Street, Suite 200, Sample City, ST 00000. Ordinary commercial suite, not the agent address. | Registry row | verified |
 | Domain and creation date | example.com, created 2012 | WHOIS placeholder | verified |
 | Lookalikes rejected | Example Co. Staffing LLC, other state, different suffix, no use of this domain. | Other state's registry | verified rejection |
@@ -41,7 +41,7 @@ An aged domain (2012) with a 2024 formation is a note, not a flag. Buying an age
 
 | id | claim | source URL | confidence | verified? |
 | --- | --- | --- | --- | --- |
-| E-01 | Example Co., Inc. formed in Delaware on 14 March 2024, file 0000001, status active. | https://example.com/example-co/registry | verified | yes |
+| E-01 | Example Co., Inc. formed in Sample State on 14 March 2024, file 0000001, status active. | https://example.com/example-co/registry | verified | yes |
 | E-02 | Privacy page states the operator is Example Co., Inc. | https://example.com/example-co/privacy | company-claimed | no |
 | E-03 | Domain example.com shows a 2012 creation date. | https://example.com/example-co/whois | verified | yes |
 | E-04 | Homepage says "building since 2017" and "trusted by federal agencies." | https://example.com/example-co | company-claimed | no |
@@ -81,7 +81,7 @@ An aged domain (2012) with a 2024 formation is a note, not a flag. Buying an age
 
 ### Phase 1 — Entity and registry
 
-The site and the Delaware row describe the same company (E-01, E-02). Staffing LLC was a name collision and is excluded. Formation is 14 March 2024. The homepage's "building since 2017" (E-04) is earlier than formation. Domain age (E-03) is noted and not scored.
+The site and the Sample State row describe the same company (E-01, E-02). Staffing LLC was a name collision and is excluded. Formation is 14 March 2024. The homepage's "building since 2017" (E-04) is earlier than formation. Domain age (E-03) is noted and not scored.
 
 ### Phase 2 — Product reality
 
