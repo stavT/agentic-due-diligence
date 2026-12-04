@@ -84,11 +84,9 @@ Satire. After the fact.
 <table>
 <tr>
 <td width="280" align="center"><strong>Investors, 2014</strong><br><img src="assets/examples/elizabeth-holmes-2014.jpg" alt="Elizabeth Holmes in 2014, photographed by Max Morse for TechCrunch" width="240"></td>
-<td><strong>This skill, 2014</strong><br><img src="assets/examples/theranos-2014.png" alt="Satirical deadpan scan of Theranos: demo declined, two former Secretaries of State and zero lab scientists, one finger-prick and 240 tests claimed, verdict run" width="640"></td>
+<td><strong>This skill, 2014</strong><br><img src="assets/examples/theranos-cursor.png" alt="Satirical Cursor scan of Theranos: demo declined, two former Secretaries of State and zero lab scientists, one finger-prick and 200+ tests claimed, verdict RUN" width="640"></td>
 </tr>
 </table>
-
-[SVG](assets/examples/theranos-2014.svg) · [PNG](assets/examples/theranos-2014.png)
 
 Photo by Max Morse for TechCrunch, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elizabeth_Holmes_2014_cropped.jpg). The Commons file is a crop of the [TechCrunch Flickr original](https://www.flickr.com/photos/techcrunch/15178532521/). This repository uses that Commons file unchanged. Attribution does not mean TechCrunch endorses this satire.
 
