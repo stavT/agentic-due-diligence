@@ -12,7 +12,8 @@
   <a href="#gemini-cli"><img alt="Works with Gemini CLI" src="https://img.shields.io/badge/Gemini%20CLI-supported-8B5CF6?style=flat-square&labelColor=F5F3FF&logo=data:image/svg%2Bxml;base64,PHN2ZyB3aWR0aD0iMjgiIGhlaWdodD0iMjgiIHZpZXdCb3g9IjAgMCAyOCAyOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE0IDI4QzE0IDI2LjA2MzMgMTMuNjI2NyAyNC4yNDMzIDEyLjg4IDIyLjU0QzEyLjE1NjcgMjAuODM2NyAxMS4xNjUgMTkuMzU1IDkuOTA1IDE4LjA5NUM4LjY0NSAxNi44MzUgNy4xNjMzMyAxNS44NDMzIDUuNDYgMTUuMTJDMy43NTY2NyAxNC4zNzMzIDEuOTM2NjcgMTQgMCAxNEMxLjkzNjY3IDE0IDMuNzU2NjcgMTMuNjM4MyA1LjQ2IDEyLjkxNUM3LjE2MzMzIDEyLjE2ODMgOC42NDUgMTEuMTY1IDkuOTA1IDkuOTA1QzExLjE2NSA4LjY0NSAxMi4xNTY3IDcuMTYzMzMgMTIuODggNS40NkMxMy42MjY3IDMuNzU2NjcgMTQgMS45MzY2NyAxNCAwQzE0IDEuOTM2NjcgMTQuMzYxNyAzLjc1NjY3IDE1LjA4NSA1LjQ2QzE1LjgzMTcgNy4xNjMzMyAxNi44MzUgOC42NDUgMTguMDk1IDkuOTA1QzE5LjM1NSAxMS4xNjUgMjAuODM2NyAxMi4xNjgzIDIyLjU0IDEyLjkxNUMyNC4yNDMzIDEzLjYzODMgMjYuMDYzMyAxNCAyOCAxNEMyNi4wNjMzIDE0IDI0LjI0MzMgMTQuMzczMyAyMi41NCAxNS4xMkMyMC44MzY3IDE1Ljg0MzMgMTkuMzU1IDE2LjgzNSAxOC4wOTUgMTguMDk1QzE2LjgzNSAxOS4zNTUgMTUuODMxNyAyMC44MzY3IDE1LjA4NSAyMi41NEMxNC4zNjE3IDI0LjI0MzMgMTQgMjYuMDYzMyAxNCAyOFoiIGZpbGw9InVybCgjcGFpbnQwX3JhZGlhbF8xNjc3MV81MzIxMikiLz4KPGRlZnM%2BCjxyYWRpYWxHcmFkaWVudCBpZD0icGFpbnQwX3JhZGlhbF8xNjc3MV81MzIxMiIgY3g9IjAiIGN5PSIwIiByPSIxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgyLjc3ODc2IDExLjM3OTUpIHJvdGF0ZSgxOC42ODMyKSBzY2FsZSgyOS44MDI1IDIzOC43MzcpIj4KPHN0b3Agb2Zmc2V0PSIwLjA2NzEyNDYiIHN0b3AtY29sb3I9IiM5MTY4QzAiLz4KPHN0b3Agb2Zmc2V0PSIwLjM0MjU1MSIgc3RvcC1jb2xvcj0iIzU2ODREMSIvPgo8c3RvcCBvZmZzZXQ9IjAuNjcyMDc2IiBzdG9wLWNvbG9yPSIjMUJBMUUzIi8%2BCjwvcmFkaWFsR3JhZGllbnQ%2BCjwvZGVmcz4KPC9zdmc%2B"></a>
   <a href="#github-copilot"><img alt="Works with GitHub Copilot" src="https://img.shields.io/badge/GitHub%20Copilot-supported-8B5CF6?style=flat-square&labelColor=F5F3FF&logo=githubcopilot&logoColor=000000"></a>
   <a href="AGENTS.md"><img alt="AGENTS.md fallback" src="https://img.shields.io/badge/AGENTS.md-fallback-8B5CF6?style=flat-square&labelColor=F5F3FF&logo=markdown&logoColor=000000"></a>
-  <a href="#always-on"><img alt="Grok Bot and always-on agents" src="https://img.shields.io/badge/Grok%20Bot%20%2F%20always--on-supported-8B5CF6?style=flat-square&labelColor=F5F3FF"></a>
+  <a href="#grok-bot"><img alt="Works with Grok Bot" src="https://img.shields.io/badge/Grok%20Bot-supported-8B5CF6?style=flat-square&labelColor=F5F3FF&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0xNSAtMTUgMjU5IDI1OSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHcm9rIEJvdCI%2BCiAgPHRpdGxlPkdyb2sgQm90PC90aXRsZT4KICA8cGF0aCBmaWxsPSIjMTExMTExIiBkPSJNMjIxLjIzIDc0LjA3QzIyNi44MyA4OC45NiAyMjkuMjYgMTA0Ljk4IDIyOC4zNSAxMjAuODZDMjI3LjQ4IDEzNS44MCAyMjMuNjUgMTUwLjU1IDIxNy4xNCAxNjQuMDJDMTk0LjgyIDIxMC4xNyAxNDQuMTkgMjM1Ljg5IDkzLjc2IDIyNi42OEM4MS44MCAyMjQuNTAgNzAuMjAgMjIwLjQwIDU5LjUzIDIxNC41OEM0OC4wNCAyMDguMzEgMzcuNjQgMjAwLjA1IDI4Ljk0IDE5MC4yN0MxOS42MCAxNzkuODAgMTIuMjQgMTY3LjYxIDcuMzAgMTU0LjQ3QzEuNzAgMTM5LjU4IC0wLjczIDEyMy41NiAwLjE5IDEwNy42OEMxLjA1IDkyLjc0IDQuODggNzcuOTkgMTEuMzkgNjQuNTJDMzMuNzEgMTguMzcgODQuMzQgLTcuMzUgMTM0Ljc3IDEuODZDMTQ2LjczIDQuMDQgMTU4LjMzIDguMTQgMTY5LjAwIDEzLjk2QzE4MC40OSAyMC4yMyAxOTAuODkgMjguNDkgMTk5LjU5IDM4LjI3QzIwOC45MyA0OC43NCAyMTYuMjkgNjAuOTQgMjIxLjIzIDc0LjA3WiIvPgogIDxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Ik0xMTQuNDAgNDkuNDVMMTE3LjY4IDQ5LjQ3TDEyMC44OSA1MC4xMkwxMjMuOTAgNTEuNDBMMTI2LjU4IDUzLjI5TDEyOC43NSA1NS43NEwxMzAuNzQgNTguMzZMMTMyLjY3IDYxLjAxTDEzNC41OSA2My42N0wxMzYuNDkgNjYuMzVMMTM4LjM1IDY5LjA2TDE0MC4xOCA3MS43OEwxNDIuMDAgNzQuNTJMMTQzLjc4IDc3LjI2TDE0NS41NSA4MC4wM0wxNDcuMjggODIuODJMMTQ4LjgxIDg1LjcyTDE0OS43MSA4OC44N0wxNDkuODkgOTIuMTNMMTQ5LjMyIDk1LjM2TDE0OC4wMSA5OC4zN0wxNDYuMDIgMTAwLjk3TDE0My40NyAxMDMuMDJMMTQwLjUxIDEwNC40MUwxMzcuMjkgMTA1LjA3TDEzNC4wMiAxMDQuOThMMTMwLjg1IDEwNC4xN0wxMjcuOTIgMTAyLjcwTDEyNS4zNiAxMDAuNjRMMTIzLjMwIDk4LjEwTDEyMS41NSA5NS4zM0wxMTkuNzYgOTIuNTdMMTE3Ljk2IDg5LjgzTDExNi4xNSA4Ny4wOUwxMTQuMzAgODQuMzdMMTEyLjQ2IDgxLjY3TDExMC41OCA3OC45N0wxMDguNjggNzYuMjlMMTA2Ljc3IDczLjYyTDEwNC44NCA3MC45N0wxMDIuOTcgNjguMjdMMTAxLjc2IDY1LjIzTDEwMS40MyA2MS45OEwxMDEuOTkgNTguNzZMMTAzLjM5IDU1LjgwTDEwNS41MiA1My4zMEwxMDguMTcgNTEuMzhMMTExLjE4IDUwLjA5WiIvPgogIDxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Ik0xNjIuNzUgMjYuNDNMMTY1LjcxIDI2LjczTDE2OC41NiAyNy41OEwxNzEuMjggMjguODNMMTczLjgxIDMwLjM3TDE3Ni4xOCAzMi4xOUwxNzguMzIgMzQuMjdMMTgwLjI5IDM2LjUxTDE4Mi4yMCAzOC44MUwxODQuMDYgNDEuMTRMMTg1Ljg2IDQzLjUyTDE4Ny42MCA0NS45MkwxODkuMzAgNDguMzlMMTkwLjkzIDUwLjg4TDE5Mi41MSA1My40MUwxOTQuMDMgNTUuOThMMTk1LjUwIDU4LjU4TDE5Ni45MCA2MS4yMEwxOTguMjMgNjMuODZMMTk5LjIzIDY2LjY4TDE5OS44MCA2OS42MEwxOTkuNzcgNzIuNThMMTk4Ljk1IDc1LjQyTDE5Ny4wNSA3Ny43MEwxOTQuMzAgNzguNzZMMTkxLjM0IDc4LjU1TDE4OC41NiA3Ny40OUwxODYuMDYgNzUuODhMMTgzLjg0IDczLjg4TDE4MS45MiA3MS42MEwxODAuMjkgNjkuMTFMMTc4LjkwIDY2LjQ3TDE3Ny40NiA2My44N0wxNzUuOTggNjEuMjdMMTc0LjQzIDU4LjcyTDE3Mi44NCA1Ni4yMEwxNzEuMjAgNTMuNzFMMTY5LjUxIDUxLjI1TDE2Ny43NiA0OC44NUwxNjUuOTYgNDYuNDdMMTY0LjExIDQ0LjEyTDE2Mi4yMCA0MS44NEwxNjAuMjQgMzkuNThMMTU4LjUwIDM3LjE2TDE1Ny4yMSAzNC40OEwxNTYuNjkgMzEuNTZMMTU3LjUxIDI4Ljc0TDE1OS44MyAyNi45NFoiLz4KPC9zdmc%2BCg%3D%3D"></a>
+  <a href="#dots"><img alt="Works with Dots" src="https://img.shields.io/badge/Dots-supported-8B5CF6?style=flat-square&labelColor=F5F3FF&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MC4wNzgxIDgwLjA3ODEiPjxwYXRoIGZpbGw9IiMxMTExMTEiIGQ9Ik00MC4wMzkxIDBDNjIuMTUyIDAgODAuMDc4MSAxNy45MjYxIDgwLjA3ODEgNDAuMDM5MUM4MC4wNzgxIDYyLjE1MiA2Mi4xNTIgODAuMDc4MSA0MC4wMzkxIDgwLjA3ODFDMTcuOTI2MSA4MC4wNzgxIDAgNjIuMTUyIDAgNDAuMDM5MUMwIDE3LjkyNjEgMTcuOTI2MSAwIDQwLjAzOTEgMFpNNDAuMDM5MSAyNC4xOTkyQzMxLjI5MDcgMjQuMTk5MiAyNC4xOTkyIDMxLjI5MDcgMjQuMTk5MiA0MC4wMzkxQzI0LjE5OTIgNDguNzg3NCAzMS4yOTA3IDU1Ljg3ODkgNDAuMDM5MSA1NS44Nzg5QzQ4Ljc4NzQgNTUuODc4OSA1NS44Nzg5IDQ4Ljc4NzQgNTUuODc4OSA0MC4wMzkxQzU1Ljg3ODkgMzEuMjkwNyA0OC43ODc0IDI0LjE5OTIgNDAuMDM5MSAyNC4xOTkyWiIvPjwvc3ZnPg%3D%3D"></a>
 </p>
 
 <p align="center">Evidence-backed startup due diligence for any coding agent. One prompt. A source on every claim.</p>
@@ -218,19 +219,31 @@ gh skill install stavT/agentic-due-diligence --all --agent github-copilot --scop
 
 `--all` installs every skill. `--scope user` installs for every project (`~/.copilot/skills`). Omit it to install into the current project. Change `--agent` to `claude-code`, `cursor`, `codex`, `gemini-cli`, or `grok` for another host. Say `run startup due diligence on <url>`.
 
-<a id="always-on"></a>
+<a id="grok-build"></a>
 
-### Grok Bot, Dots, and other always-on agents
-
-Grok Build:
+### Grok Build
 
 ```bash
 npx skills add stavT/agentic-due-diligence -a grok -g -y
 ```
 
-That writes `~/.grok/skills/`.
+That writes `~/.grok/skills/`. Say `run startup due diligence on <url>`.
 
-Grok Bot and Dots have no skill folder. Paste this. Replace the URL and the mode.
+<a id="grok-bot"></a>
+
+### Grok Bot
+
+Grok Bot has no skill folder. Paste this. Replace the URL and the mode.
+
+```text
+Read AGENTS.md in https://github.com/stavT/agentic-due-diligence and run a full diligence scan on <company URL>, mode: hire
+```
+
+<a id="dots"></a>
+
+### Dots
+
+Dots has no skill folder. Paste the same prompt. Replace the URL and the mode.
 
 ```text
 Read AGENTS.md in https://github.com/stavT/agentic-due-diligence and run a full diligence scan on <company URL>, mode: hire
