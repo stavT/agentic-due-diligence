@@ -1,3 +1,8 @@
+---
+title: Security and responsible use for Agentic Due Diligence
+description: Passive-research rules for the startup due diligence agent skill pack, and how to report a vulnerability in the repository.
+---
+
 # Security and responsible use for Agentic Due Diligence
 
 Rules for safe use of this startup due diligence skill pack, and how to report a vulnerability in the repository.

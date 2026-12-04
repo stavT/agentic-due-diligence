@@ -1,16 +1,18 @@
 # Agentic Due Diligence
 
-> Open-source AI agent skills for startup due diligence. One prompt and a company URL produce an evidence-backed company research report: sourced claims, ranked red flags, and a hire, invest, or partner verdict. Passive research only.
+> Open source AI agent skills for startup due diligence. One prompt and a company URL produce an evidence-backed company research report: sourced claims, ranked red flags, and a hire, invest, or partner verdict. Passive research only.
 
-Agentic Due Diligence is a skill pack for coding agents (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, Dots, and any agent that can read AGENTS.md). It does not contact companies. Company pages are claims until filings or independent sources back them. Empty searches are written as not found.
+Agentic Due Diligence is an open-source [Agent Skills](https://agentskills.io) pack for coding agents (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, Dots, and any agent that can read AGENTS.md). It runs a company scan from public sources. It does not contact companies. Company pages are claims until filings or independent sources back them. Empty searches are written as not found.
 
 ## Start here
 
 - [README](https://github.com/stavT/agentic-due-diligence/blob/main/README.md): Install, modes, examples, FAQ, and per-agent quickstarts
+- [Docs index](https://github.com/stavT/agentic-due-diligence/blob/main/docs/README.md): Titles and short guides for the skill pack
+- [Getting started](https://github.com/stavT/agentic-due-diligence/blob/main/docs/getting-started.md): Install and run your first startup due diligence scan
 - [AGENTS.md](https://github.com/stavT/agentic-due-diligence/blob/main/AGENTS.md): Full scan instructions any coding agent can follow without installing skills
 - [Install with the skills CLI](https://github.com/stavT/agentic-due-diligence#install-the-skill-pack): `npx skills add stavT/agentic-due-diligence -y`
 
-## How to run a scan
+## How to run a company scan
 
 Ask the agent:
 
@@ -18,13 +20,13 @@ Ask the agent:
 run startup due diligence on <company URL>
 ```
 
-Optional mode in the same sentence: `mode hire`, `mode invest`, or `mode partner`. Hire mode can include a role title.
+Optional mode in the same sentence: `mode hire`, `mode invest`, or `mode partner`. Hire mode can include a role title. Claude Code plugin command: `/agentic-due-diligence:due-diligence <company URL> hire`.
 
 ## Core skills
 
 - [using-due-diligence](https://github.com/stavT/agentic-due-diligence/blob/main/skills/using-due-diligence/SKILL.md): Bootstrap before any diligence response
 - [startup-due-diligence](https://github.com/stavT/agentic-due-diligence/blob/main/skills/startup-due-diligence/SKILL.md): Orchestrates the full scan and one-line verdict
-- [Skill index](https://github.com/stavT/agentic-due-diligence/blob/main/skills/README.md): All fourteen phase skills
+- [Skill index](https://github.com/stavT/agentic-due-diligence/blob/main/skills/README.md): All fourteen phase skills for the due diligence agent skill pack
 
 ## Report contract
 

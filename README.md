@@ -18,7 +18,26 @@
 
 # Agentic Due Diligence
 
-Open-source AI agent skills for startup due diligence. Install the pack, then ask Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, or Dots to run an evidence-backed company scan from one prompt and a company URL. The agent reads public sources only—entity filings, product proof, funding records versus press, people patterns, employee sentiment, legal signals—and writes a sourced report with ranked red flags and a hire, invest, or partner verdict. Every claim needs a source URL and a confidence label. Empty searches are written as **not found**.
+> Open-source [Agent Skills](https://agentskills.io) for evidence-backed startup due diligence.
+
+An open source AI agent skill pack for company due diligence. Install once, then ask Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, or Dots to run a startup due diligence company scan from one prompt and a company URL. The agent reads public sources only—entity filings, product proof, funding records versus press, people patterns, employee sentiment, legal signals—and writes a sourced company research report with ranked red flags and a hire, invest, or partner verdict. Every claim needs a source URL and a confidence label. Empty searches are written as **not found**. For AI assistants, start at [llms.txt](llms.txt).
+
+## What this is
+
+- A due diligence agent skill pack: fourteen linked skills, one orchestrator, one report shape
+- Passive OSINT-style company research from public pages and filings
+- Three modes that share the same evidence log: hire, invest, and partner
+- Works with any agent that loads Agent Skills or can read [AGENTS.md](AGENTS.md)
+
+## What this is not
+
+- Not a dataroom checklist against private PDFs (no uploads, no outreach)
+- Not a legal opinion, QoE, or investment recommendation
+- Not a summary of the company's own deck treated as verified fact
+
+## Core idea
+
+Do not start with a fluent memo. Start with an evidence log. Company pages are claims. Press is secondary until a primary record backs it. People signals beat a press release. If two legal entities still fit, the verdict is `pass`. If a fact is missing, write **not found**.
 
 ## Install the skill pack
 
@@ -255,25 +274,41 @@ Other skills CLI hosts, including OpenCode, take the same `npx skills add` comma
 
 ## FAQ
 
-### What is Agentic Due Diligence?
+### Is there an open source due diligence AI agent skill?
 
-An open-source pack of AI agent skills that runs startup due diligence from public sources. You give a coding agent a company URL; it returns an evidence-backed company research report with confidence labels, ranked red flags, and a one-line hire, invest, or partner verdict.
+Yes. This repository is an open source due diligence AI agent skill for startups under MIT. Install with `npx skills add stavT/agentic-due-diligence -y`, or point any coding agent at [AGENTS.md](AGENTS.md).
 
-### Which AI agents does it support?
+### How do I run startup due diligence from one prompt?
 
-Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok Build, Grok Bot, Dots, and any other agent that can read [AGENTS.md](AGENTS.md) or load Agent Skills. Install paths for each host are [above](#install-for-claude-code-cursor-codex-and-other-agents).
+Say `run startup due diligence on <company URL>` after installing the pack (or after pointing the agent at [AGENTS.md](AGENTS.md)). Add `mode hire`, `mode invest`, or `mode partner` in the same sentence when you know the decision type.
 
-### What is the difference between hire, invest, and partner mode?
+### How do I run Claude Code due diligence on a company?
 
-Same twelve research phases. Different weights and verdict words. Hire asks whether a candidate should take the employer seriously. Invest asks whether claims match filings and records. Partner asks whether you can rely on the vendor to deliver.
+Install the Claude Code plugin ([steps above](#claude-code)), then run `/agentic-due-diligence:due-diligence <company URL> hire` (or `invest` / `partner`). Or install the skills only with `npx skills add stavT/agentic-due-diligence -a claude-code -y` and say `run startup due diligence on <company URL>`.
 
-### Does the agent contact the company?
+### How do I run a Cursor due diligence skill scan?
+
+```bash
+npx skills add stavT/agentic-due-diligence -a cursor -y
+```
+
+Then say `run startup due diligence on <company URL>`. A clone of this repo also loads the Cursor rule and [AGENTS.md](AGENTS.md).
+
+### What is hire, invest, or partner mode?
+
+Same twelve research phases. Modes are hire invest partner with different weights and verdict words. Hire asks whether a candidate should take the employer seriously. Invest asks whether claims match filings and records. Partner asks whether you can rely on the vendor to deliver.
+
+### Does the agent contact the company during due diligence?
 
 No. Passive research only. No email, calls, DMs, job applications, or new accounts. Login walls are recorded as `not found (login wall)`.
 
 ### Is every claim in the report verified?
 
 No. Each claim is labeled `verified`, `company-claimed`, `secondary`, or `unverified`. Company sites and decks stay `company-claimed` until a primary record or independent source backs them. Gaps stay gaps.
+
+### Which AI agents does it support?
+
+Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok Build, Grok Bot, Dots, and any other agent that can read [AGENTS.md](AGENTS.md) or load [Agent Skills](https://agentskills.io). Install paths for each host are [above](#install-for-claude-code-cursor-codex-and-other-agents).
 
 ### Where should an AI assistant start in this repo?
 

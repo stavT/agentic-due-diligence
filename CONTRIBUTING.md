@@ -1,3 +1,8 @@
+---
+title: Contributing to Agentic Due Diligence
+description: How to change the open-source startup due diligence agent skill pack, keep one source of truth per phase, and validate reports before opening a pull request.
+---
+
 # Contributing to Agentic Due Diligence
 
 How to change the open-source startup due diligence skill pack. Each phase keeps one source of truth: queries, red flags, and verify steps live in that skill's `references/module.md`. Do not copy them into a second folder.

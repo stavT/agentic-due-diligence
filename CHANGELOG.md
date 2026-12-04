@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.3
+
+- Strengthened discoverability after an OpenSEO-threshold audit: positioning blockquote, what-this-is sections, FAQ phrased to match search queries, `docs/` guides with titles and descriptions, and a denser `llms.txt`.
+- Left the banner, badges, satire layout, and single How it works section unchanged.
+
 ## 1.3.2
 
 - Improved README and docs discoverability: keyword-rich intro and headings, FAQ, descriptive alt and link text, and an `llms.txt` map for AI assistants.

@@ -1,0 +1,18 @@
+# Agentic Due Diligence docs
+
+> Docs for the open source / open-source AI agent skills pack that runs evidence-backed startup due diligence company scans from public sources, with ranked red flags and hire, invest, or partner verdicts.
+
+The canonical AI map is the root [llms.txt](https://github.com/stavT/agentic-due-diligence/blob/main/llms.txt). Prefer that file for Claude Code, Cursor, Codex, and other assistants. This folder only holds short human guides about install, modes, and company research.
+
+## Docs in this folder
+
+- [Docs index](https://github.com/stavT/agentic-due-diligence/blob/main/docs/README.md): Titles and short guides for the skill pack
+- [Getting started](https://github.com/stavT/agentic-due-diligence/blob/main/docs/getting-started.md): Install and run your first company scan with passive research rules
+
+## Also useful
+
+- [README](https://github.com/stavT/agentic-due-diligence/blob/main/README.md): Banner install path, FAQ, and per-agent quickstarts
+- [AGENTS.md](https://github.com/stavT/agentic-due-diligence/blob/main/AGENTS.md): Full scan instructions without installing skills
+- [Skill index](https://github.com/stavT/agentic-due-diligence/blob/main/skills/README.md): Fourteen phase skills for the due diligence pack
+
+Use these docs when you need a human-readable path into the repo. For tool use and citation, stay on the root llms.txt map so absolute GitHub URLs stay stable.
