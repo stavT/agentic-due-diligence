@@ -1,6 +1,6 @@
-# Contributing
+# Contributing to Agentic Due Diligence
 
-The pack is a set of skills with one source of truth. A phase's queries, red flags, and verify steps live in that skill's `references/module.md`. Do not copy them into a second folder.
+How to change the open-source startup due diligence skill pack. Each phase keeps one source of truth: queries, red flags, and verify steps live in that skill's `references/module.md`. Do not copy them into a second folder.
 
 ## Before you open a pull request
 

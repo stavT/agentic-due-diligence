@@ -1,8 +1,8 @@
-# Agent instructions — due diligence
+# Agent instructions — startup due diligence
 
-This file is the universal fallback for a plain clone. It is enough to run a full scan. If your harness loads skills, read `skills/using-due-diligence/SKILL.md` first and invoke the skill that fits. Then follow this file.
+This file is the universal fallback for a plain clone of Agentic Due Diligence. It is enough to run a full evidence-backed startup due diligence scan. If your harness loads skills, read `skills/using-due-diligence/SKILL.md` first and invoke the skill that fits. Then follow this file.
 
-You are running a vendor-neutral diligence scan. Follow this file, then the linked modules. The report shape is [skills/startup-due-diligence/references/report.md](skills/startup-due-diligence/references/report.md). The score meanings are [skills/startup-due-diligence/references/red-flag-rubric.md](skills/startup-due-diligence/references/red-flag-rubric.md).
+You are running a vendor-neutral company due diligence scan from public sources. Follow this file, then the linked modules. The report shape is [skills/startup-due-diligence/references/report.md](skills/startup-due-diligence/references/report.md). The score meanings are [skills/startup-due-diligence/references/red-flag-rubric.md](skills/startup-due-diligence/references/red-flag-rubric.md).
 
 If the user names a mode, use it. If they do not, ask once. If you cannot ask, default to `hire` only when they named a role; otherwise default to `invest` and say so in the run header.
 

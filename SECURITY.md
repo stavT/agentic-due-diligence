@@ -1,4 +1,6 @@
-# Security and responsible use
+# Security and responsible use for Agentic Due Diligence
+
+Rules for safe use of this startup due diligence skill pack, and how to report a vulnerability in the repository.
 
 ## Reporting a vulnerability in this repository
 

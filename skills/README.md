@@ -1,4 +1,6 @@
-# Skills
+# Startup due diligence skills
+
+Fourteen [Agent Skills](https://github.com/vercel-labs/skills) for evidence-backed startup due diligence: company research from public sources, ranked red flags, and a hire, invest, or partner verdict.
 
 Load one skill, not the whole pack, unless the task is a full scan.
 

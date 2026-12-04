@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Agentic Due Diligence: An AI agent skill for startup due diligence" width="880"></p>
+<p align="center"><img src="assets/banner.svg" alt="Agentic Due Diligence — open-source AI agent skills for evidence-backed startup due diligence" width="880"></p>
 
 <p align="center">
   <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-8B5CF6?style=flat-square&labelColor=F5F3FF&logo=opensourceinitiative&logoColor=3DA639"></a>
@@ -16,9 +16,11 @@
   <a href="#dots"><img alt="Works with Dots" src="https://img.shields.io/badge/Dots-supported-8B5CF6?style=flat-square&labelColor=F5F3FF&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAIzUlEQVR42uVbT2gb2Rn%2Fjf54VAXZa7uXqHXB9cFhDVukQ1P30NK63bKJaEs2dWFh3c1lwT0ETA9xt86hOGXTQ%2FGhB0OhmHVhD6637BolucQRtAdtDvXsBgxVwAQiorK7tbzRYEVj2Z49jL6nNzNv%2FkmaxJt%2BIGyNZt7M9%2Ft%2B35%2F3vTeSLMsIUy7lTuFPvxvA0GQFAKBu53Snc1MTeYn%2BrxbTAMCuC0uksAEgcVPcDYxqMR0qCKEAQNaL92cBwKR4s7bleF3rfBsQYYIQCQvZ1gPrvOJuyvPn8Oep2zl9aLLCQD3xAJC1eMp7Ke4EBgcCwgKh5y6gbueY5TtR3MU1pNREvucxIdJLy4dF05boNH4v7xMJy%2B97ZX1%2BrHh%2FVh%2BarCCZ%2Bc%2FJAOCVc%2BdYruf9vpfKW0FQt3OoK2d6xoKuALh18yYAYCW%2Fj0u5U6HXEi0Q9F7GgG6CoC4IfqFYX1Qr9Ko%2BiHRCeavyAHD5SiHQjffKu9gr73bsCsS4hqY9HQa8cu4cUd61pN1ZkzE4Moy98i4GR4aFil9bjWElv2%2BaLyzMHArP92KBup1DaiIfLgNclJcan61K6naOWeTaaoxZ1vr3zm0VY9OaSXmKIWPTmiMjrMf5gNisbXUVEIMygAdA4ic5zdoW88elWRk%2F%2FUH7xMGRYdy5reLiVZVZ%2FPzZCDLjB1BKfbhx95iBQgwSgWA9Hu%2FPIjWRlxrzGhLX5XBjgJfyALC%2BmAIA5D%2BM2h5%2B%2BR9HJrpnxg8AAJnxAyzMHJoYJLK6k3uo2znUfzbaMQsiAQKfSf689GPbsR%2F%2ByABgU6lDKfWx40qpD5tKHVOZJBZmDoXj0fGV%2FD7u3FZZHPGTjbrJBBEflre5DQC88bJssj49LFmyXDlgF5D1Zy9EXe%2B1NGvQ%2BMbdY1%2FZgosFHc8Y%2FbqA7mV9kvNnjSHvlWM26xPtnYTixkp%2B36a0ExB8QHxqlaCT9ffKu0xJCmrEhG98TfLdQiPgrH5P3x0Y0RELAgPQaNRgVX5wZJh9rEJMeGnk0Nf4dF65cmBSlB%2Fbeh96ljBdoH2zndf0y1cKuHNbZQ%2BzV97FO6u77JhIRtJ9ge5zrxxjivIKu8UDmi025rVwACB6ruT3cfGqiqHJCn7x688xNq1hblkzBT6Sh490lu4AYKNgt6JS6mPHCSjKBkqpT6i0ExBB02IgALJT32VUIzAowK0vpkzFD8mmUjd9n1vWMDat4Td%2FeIyNgpH3L15VbbUDAFy8ahRPY9OajV0id%2BNni8kPZnzpFAsCwOH9f6L5HYPyCzPAwgxVX0etj12mMkkTCDtrMt58O8qVwxqmMslWijwysWhpVmYxhM8gZH234igxcd1X%2BywW1C%2B9xCiADKV4UJRSH1PiL789AiBzx%2BwAXsqdwq9mBkzKilKjKCDG%2B7M61StduQDRnPK%2BKD9baWlNe%2FRXFB%2BocnTKGvy9nEpjl1jgKy1G3Jqcy%2B9Vsb6Ywhsvy6b87DbHJwWoIKK0JmKPG5heWYNPv17FkRsIrgxIyDJ%2BcuH7Oq8QX6aK6E%2B%2BTXTnqzs%2FYr3eT1OF%2F4iKo%2BQHD4IB0NA0JLMPhHRdye%2BzlGUVAodqeqIqsWejANemB43r1l8UXS9iAj9PSFyXHVkgBKC%2BNYqELDtOd%2BeWNZsr8F0eazok9swta660n1vWTOf7EQqObuO6uUA0FovZSt3U6Fumpa1j7b8AgNFvyvj0k2N8dL%2BJtcIB1CcJfF49xt%2F%2F1VZ%2BfTGF019tR%2FRG7QlezLzArlOfJPC9b9nd6NpqDB%2Fdb%2BJS7hR%2BOdV0LsVrTzy%2Ff2UgyZ47Kp9GVD79%2Bxey%2F0a1mMYf%2F6r66wi59fjfWd1l1uJlfTFl8l1r6hqb1lhtMHshisz4ATYKbctPZZKtFAlPF%2FDKRqLOkaguMAFArSU%2FC5t75V1sFIzoTu0tP%2FLm21FbdehX%2BSDCg0Bri6QLDwIDoFpMG0tO6vtofrqmeynvZ5Li1NUh4PgZoKiM7hUIbmsJDABqL%2FtZ3vLbz3eiq6ht3skaQQcsQHzsXamunGEgSLIs8zs6fK%2Fpi%2Bbq1rI1QF8vFBHFgselIyl5%2BmMksw%2BQkOV2GuRp4Wd5S9QE8Zujn5aIwB8Yj%2BpDkxXUt0aNOqAxP2%2Fb0dFL1MOidycg8CUyzRMkvVXyhrW0%2FSyVdwuIzdqWFO%2FPIhKG8tYlsZMkfCps1rYQoSbn82Zxp4mTdbocgfo%2BurV%2BkJ7dSWJBo1FDhIqe%2F0dp7rwWrCXmVgecZIu7iB7phP6i3tyXVSJBlf4yKysQKeK3e%2Fq8KM%2FrkJrII2LdXyOy9HNmdbMLVItp2zb151lha6keM%2BYBWUe6OE1klFKfrdfPt7L9NEjcWuy0f8hvoyWI8AaX5FYpzGcCLwaIlBeJW2%2Ff7Xrrdb0CwTIfkFITeVYHSPDY%2F0didH9VTGWSjpse%2BDV%2BL7HuH7hXjiH%2F4RE2lTrbUNVLJnDdIajbOcSqxTR9kZq1Ld3L8it5o6u6qdQBpf2bsRZoLIVZ211OSpM8fKTj4SPqFbabrSv5fZw%2Fmwq1JI7RhoJEC5Fmbct3ZcdtoGSNzim0gRApSwqTiBqkVlcJurnCif6i3mAMABLXZQJBqhbTvucGt27eNIFgUkiB0E0ePtI9lRYFxF4pHx97V6oW2z1BZh5aPhqarEjVYloXNTRFPi3YRmcGQzHvLHkW6Y63PNBvWimy8bPVHpfqyhmdH6ib2qAbxQ36HwRS2CHoSQ1NQ0KWTf1PEwD0Q4siJncYHBnGSFo1BalnVbwEifiPS0fS1y%2FcQrWYRkKwW0Q4HaaGYQsEANDj%2FVncuFvo6EF21oy1B1oaC1PMdK8wVjttlXHdLS64MHDzpPHZqoTUz5FI9Hc8BgBpaVY2rUc25ufxv29%2FjIHxqOP7An7eP%2FbcLt%2FQNMy%2BOkS%2BHOThvWaZvseqFtMSv93FqhDNZ%2BJ%2Few%2FN11%2FF5SsF33En6DtDehDF6c1xWoXpcEyJxiKl6DUZWtzoZrd4Jy9N6R1Y%2BySMLZQvADmfYp%2B%2BNg0QAAAAAElFTkSuQmCC"></a>
 </p>
 
-<p align="center">Evidence-backed startup due diligence for any coding agent. One prompt. A source on every claim.</p>
+# Agentic Due Diligence
 
-## Install
+Open-source AI agent skills for startup due diligence. Install the pack, then ask Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, or Dots to run an evidence-backed company scan from one prompt and a company URL. The agent reads public sources only—entity filings, product proof, funding records versus press, people patterns, employee sentiment, legal signals—and writes a sourced report with ranked red flags and a hire, invest, or partner verdict. Every claim needs a source URL and a confidence label. Empty searches are written as **not found**.
+
+## Install the skill pack
 
 Requires Node.js 22.20 or later. From the project where you want the skills:
 
@@ -26,9 +28,9 @@ Requires Node.js 22.20 or later. From the project where you want the skills:
 npx skills add stavT/agentic-due-diligence -y
 ```
 
-That is the [skills CLI](https://github.com/vercel-labs/skills). `-y` installs every skill with no prompts. A full scan needs the whole pack, because the skills link to each other. Add `-g` to install for every project, or `-a claude-code` (or `cursor`, `codex`, `gemini-cli`, `github-copilot`, `grok`) to pick a host. The agent triggers a skill from its description. The Claude Code slash command is [below](#claude-code).
+That is the [skills CLI](https://github.com/vercel-labs/skills). `-y` installs every skill with no prompts. A full startup due diligence scan needs the whole pack, because the skills link to each other. Add `-g` to install for every project, or `-a claude-code` (or `cursor`, `codex`, `gemini-cli`, `github-copilot`, `grok`) to pick a host. The agent triggers a skill from its description. The Claude Code slash command is [below](#claude-code).
 
-## Usage
+## Run a startup due diligence scan
 
 ```text
 run startup due diligence on <company URL>
@@ -42,22 +44,22 @@ Add a mode in the same sentence: `run startup due diligence on <url>, mode hire,
 | `invest` | Do the claims match the records? | invest / watch / pass |
 | `partner` | Can you rely on this vendor to deliver? | partner / watch / pass |
 
-The agent reads public sources and does not contact the company. Company pages are claims. An empty search is written as **not found**. The sample company in this repo is fictional.
+Passive research only: the agent does not email, call, or message the company. Company pages are claims until a filing or independent source backs them. The sample company in this repo is fictional.
 
-## See it in action
+## Example startup due diligence scan
 
-Real screenshots of the skill running in Cursor's agent on Grok 4.7 Medium. The target, Nimbus Robotics, is a fictional company. Its evidence pack is in [`examples/nimbus-robotics`](examples/nimbus-robotics), and the full report the agent wrote is [`examples/nimbus-robotics-report.md`](examples/nimbus-robotics-report.md). Point your own agent at the same folder to reproduce it.
+Real screenshots of the skill running in Cursor's agent on Grok 4.7 Medium. The target, Nimbus Robotics, is a fictional company. Its evidence pack is in the [Nimbus Robotics example folder](examples/nimbus-robotics), and the full report the agent wrote is the [Nimbus Robotics due diligence report](examples/nimbus-robotics-report.md). Point your own agent at the same folder to reproduce it.
 
 ### One prompt in
 
 <p align="center">
-  <img src="assets/examples/cursor-scan-start.png" alt="Cursor agent receiving the scan prompt for the fictional Nimbus Robotics and reading the skill" width="760">
+  <img src="assets/examples/cursor-scan-start.png" alt="Cursor agent starting a startup due diligence scan on fictional Nimbus Robotics and loading the skill" width="760">
 </p>
 
 ### Ranked red flags out
 
 <p align="center">
-  <img src="assets/examples/cursor-red-flags.png" alt="Cursor agent showing ranked red flags: a $12M raise vs a $3.1M Form D, unbacked Fable 500 claims, 2 engineers vs 8 sales" width="760">
+  <img src="assets/examples/cursor-red-flags.png" alt="Startup due diligence red flags in Cursor: $12M raise vs $3.1M Form D, unbacked Fable 500 claims, 2 engineers vs 8 sales" width="760">
 </p>
 
 Every flag cites evidence IDs from the log, and the rubric note explains why it got its score and not a higher one.
@@ -65,7 +67,7 @@ Every flag cites evidence IDs from the log, and the rubric note explains why it 
 ### Verdict and report file
 
 <p align="center">
-  <img src="assets/examples/cursor-verdict.png" alt="Cursor agent finishing with a pass verdict and writing a 167-line report file" width="760">
+  <img src="assets/examples/cursor-verdict.png" alt="Startup due diligence pass verdict in Cursor with a written report file" width="760">
 </p>
 
 ### What if you'd run this on Theranos in 2014?
@@ -74,16 +76,16 @@ Satire. After the fact.
 
 <table>
 <tr>
-<td align="center"><strong>Investors, 2014</strong><br><img src="assets/examples/why-would-i-deceive-you.gif" alt="Close-up of Elizabeth Holmes with the subtitle, Why would I deceive you?" width="360"></td>
+<td align="center"><strong>Investors, 2014</strong><br><img src="assets/examples/why-would-i-deceive-you.gif" alt="Elizabeth Holmes saying Why would I deceive you? — the pitch this due diligence skill is built to pressure-test" width="360"></td>
 </tr>
 <tr>
-<td align="center"><strong>This skill, 2014</strong><br><img src="assets/examples/theranos-cursor.png" alt="Satirical Cursor scan of Theranos: the prompt, ranked red flags, and verdict RUN" width="860"></td>
+<td align="center"><strong>This skill, 2014</strong><br><img src="assets/examples/theranos-cursor.png" alt="Satirical Theranos startup due diligence scan in Cursor with ranked red flags and a RUN verdict" width="860"></td>
 </tr>
 </table>
 
 "Why would I deceive you?" That was the pitch. The other cell is the scan.
 
-## What's inside
+## Due diligence skills in this pack
 
 A full scan starts at `startup-due-diligence`.
 
@@ -104,9 +106,9 @@ A full scan starts at `startup-due-diligence`.
 | [dd-legal-reputation](skills/dd-legal-reputation/SKILL.md) | Dockets, lists, breaches |
 | [dd-role-fit](skills/dd-role-fit/SKILL.md) | Hire mode: seat, pay, clearance, peers |
 
-The report shape is [report.md](skills/startup-due-diligence/references/report.md). Scores are in [red-flag-rubric.md](skills/startup-due-diligence/references/red-flag-rubric.md). A finished fictional report is [examples/example-co-report.md](examples/example-co-report.md).
+The [report skeleton](skills/startup-due-diligence/references/report.md) is the output contract. [Red-flag severity scores](skills/startup-due-diligence/references/red-flag-rubric.md) live in the rubric. A finished fictional report is the [Example Co due diligence report](examples/example-co-report.md).
 
-## How it works
+## How the due diligence scan works
 
 1. `using-due-diligence` picks the skill.
 2. Phase 1 locks the legal entity. If two entities still fit, the verdict is `pass`. A missing suffix, with one brand and no competing entity, is a gap, and the scan continues.
@@ -114,10 +116,10 @@ The report shape is [report.md](skills/startup-due-diligence/references/report.m
 4. The orchestrator writes one evidence log and one verdict. Phase notes do not.
 
 <p align="center">
-  <img src="assets/examples/phase-flow.png" alt="Flow from the orchestrator through parallel researchers to a merged report" width="880">
+  <img src="assets/examples/phase-flow.png" alt="Startup due diligence phase flow: entity lock, parallel research skills, merged evidence log and verdict" width="880">
 </p>
 
-[SVG](assets/examples/phase-flow.svg) · [PNG](assets/examples/phase-flow.png)
+[Phase flow SVG](assets/examples/phase-flow.svg) · [Phase flow PNG](assets/examples/phase-flow.png)
 
 The orchestrator locks the entity, researchers run in parallel, and only the merge writes the verdict.
 
@@ -135,13 +137,13 @@ flowchart TD
 
 Evidence over vibes. People signals beat a press release. Read only. If a fact is missing, write not found.
 
-## Install for your agent
+## Install for Claude Code, Cursor, Codex, and other agents
 
 <a id="claude-code"></a>
 
 ### Claude Code
 
-Plugin, from a Claude Code session ([install docs](https://code.claude.com/docs/en/plugins/install)):
+Plugin, from a Claude Code session ([Claude Code plugin install docs](https://code.claude.com/docs/en/plugins/install)):
 
 ```text
 /plugin marketplace add stavT/agentic-due-diligence
@@ -197,7 +199,7 @@ Project path: `.agents/skills/`. Global path: `~/.agents/skills/`. Say `run star
 
 ### Gemini CLI
 
-Gemini CLI looks one directory deep, so pass the `skills` directory ([Agent Skills](https://geminicli.com/docs/cli/skills/)):
+Gemini CLI looks one directory deep, so pass the `skills` directory ([Gemini CLI Agent Skills docs](https://geminicli.com/docs/cli/skills/)):
 
 ```bash
 gemini skills install https://github.com/stavT/agentic-due-diligence.git --path skills --consent
@@ -249,7 +251,7 @@ Dots has no skill folder. Paste the same prompt. Replace the URL and the mode.
 Read AGENTS.md in https://github.com/stavT/agentic-due-diligence and run a full diligence scan on <company URL>, mode: hire
 ```
 
-[AGENTS.md](AGENTS.md) is enough for a full scan. The agent may read a browser session you are already signed into. It still must not message anyone. See [SECURITY.md](SECURITY.md).
+[AGENTS.md](AGENTS.md) is enough for a full scan. The agent may read a browser session you are already signed into. It still must not message anyone. See the [security and responsible-use guide](SECURITY.md).
 
 <a id="any-agent"></a>
 
@@ -261,7 +263,33 @@ git clone https://github.com/stavT/agentic-due-diligence.git
 
 Point the agent at [AGENTS.md](AGENTS.md) and say `run startup due diligence on <url>`.
 
-Other skills CLI hosts, including OpenCode, take the same `npx skills add` command with `-a`. See [supported agents](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
+Other skills CLI hosts, including OpenCode, take the same `npx skills add` command with `-a`. See the [skills CLI supported agents list](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
+
+## FAQ
+
+### What is Agentic Due Diligence?
+
+An open-source pack of AI agent skills that runs startup due diligence from public sources. You give a coding agent a company URL; it returns an evidence-backed company research report with confidence labels, ranked red flags, and a one-line hire, invest, or partner verdict.
+
+### Which AI agents does it support?
+
+Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok Build, Grok Bot, Dots, and any other agent that can read [AGENTS.md](AGENTS.md) or load Agent Skills. Install paths for each host are [above](#install-for-claude-code-cursor-codex-and-other-agents).
+
+### What is the difference between hire, invest, and partner mode?
+
+Same twelve research phases. Different weights and verdict words. Hire asks whether a candidate should take the employer seriously. Invest asks whether claims match filings and records. Partner asks whether you can rely on the vendor to deliver.
+
+### Does the agent contact the company?
+
+No. Passive research only. No email, calls, DMs, job applications, or new accounts. Login walls are recorded as `not found (login wall)`.
+
+### Is every claim in the report verified?
+
+No. Each claim is labeled `verified`, `company-claimed`, `secondary`, or `unverified`. Company sites and decks stay `company-claimed` until a primary record or independent source backs them. Gaps stay gaps.
+
+### Where should an AI assistant start in this repo?
+
+Read [llms.txt](llms.txt) for the map, then [AGENTS.md](AGENTS.md) for the full scan instructions, or install the skills and say `run startup due diligence on <company URL>`.
 
 ## Troubleshooting
 
@@ -275,7 +303,7 @@ Other skills CLI hosts, including OpenCode, take the same `npx skills add` comma
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). The code of conduct is [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). History is [CHANGELOG.md](CHANGELOG.md).
+See the [contributing guide](CONTRIBUTING.md). The [code of conduct](CODE_OF_CONDUCT.md) and [changelog](CHANGELOG.md) are in the repo root.
 
 ```bash
 python3 scripts/validate.py

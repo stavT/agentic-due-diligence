@@ -1,0 +1,49 @@
+# Agentic Due Diligence
+
+> Open-source AI agent skills for startup due diligence. One prompt and a company URL produce an evidence-backed company research report: sourced claims, ranked red flags, and a hire, invest, or partner verdict. Passive research only.
+
+Agentic Due Diligence is a skill pack for coding agents (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, Dots, and any agent that can read AGENTS.md). It does not contact companies. Company pages are claims until filings or independent sources back them. Empty searches are written as not found.
+
+## Start here
+
+- [README](https://github.com/stavT/agentic-due-diligence/blob/main/README.md): Install, modes, examples, FAQ, and per-agent quickstarts
+- [AGENTS.md](https://github.com/stavT/agentic-due-diligence/blob/main/AGENTS.md): Full scan instructions any coding agent can follow without installing skills
+- [Install with the skills CLI](https://github.com/stavT/agentic-due-diligence#install-the-skill-pack): `npx skills add stavT/agentic-due-diligence -y`
+
+## How to run a scan
+
+Ask the agent:
+
+```text
+run startup due diligence on <company URL>
+```
+
+Optional mode in the same sentence: `mode hire`, `mode invest`, or `mode partner`. Hire mode can include a role title.
+
+## Core skills
+
+- [using-due-diligence](https://github.com/stavT/agentic-due-diligence/blob/main/skills/using-due-diligence/SKILL.md): Bootstrap before any diligence response
+- [startup-due-diligence](https://github.com/stavT/agentic-due-diligence/blob/main/skills/startup-due-diligence/SKILL.md): Orchestrates the full scan and one-line verdict
+- [Skill index](https://github.com/stavT/agentic-due-diligence/blob/main/skills/README.md): All fourteen phase skills
+
+## Report contract
+
+- [Report skeleton](https://github.com/stavT/agentic-due-diligence/blob/main/skills/startup-due-diligence/references/report.md): Required headings and evidence-log shape
+- [Red-flag rubric](https://github.com/stavT/agentic-due-diligence/blob/main/skills/startup-due-diligence/references/red-flag-rubric.md): Severity meanings
+- [Example Co report](https://github.com/stavT/agentic-due-diligence/blob/main/examples/example-co-report.md): Finished fictional report
+- [Nimbus Robotics report](https://github.com/stavT/agentic-due-diligence/blob/main/examples/nimbus-robotics-report.md): Cursor demo report on a fictional target
+
+## Rules that matter
+
+- Evidence over vibes. No URL and no confidence label means the sentence does not belong in the report.
+- Never fabricate revenue, headcount, valuation, customers, quotes, dates, or case numbers.
+- Lock the legal entity before other phases. If two entities still fit, verdict is pass.
+- Passive research only. No outreach, no new accounts, no pretexting.
+- Allegations stay allegations. Record who said it, where, and the status.
+
+## Optional
+
+- [Security and responsible use](https://github.com/stavT/agentic-due-diligence/blob/main/SECURITY.md)
+- [Contributing](https://github.com/stavT/agentic-due-diligence/blob/main/CONTRIBUTING.md)
+- [Changelog](https://github.com/stavT/agentic-due-diligence/blob/main/CHANGELOG.md)
+- [MIT license](https://github.com/stavT/agentic-due-diligence/blob/main/LICENSE)

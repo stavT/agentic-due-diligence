@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.2
+
+- Improved README and docs discoverability: keyword-rich intro and headings, FAQ, descriptive alt and link text, and an `llms.txt` map for AI assistants.
+- Kept the single How it works section and the existing banner, badges, and satire layout.
+
 ## 1.3.1
 
 - Replaced the portrait on the Theranos satire card with the "Why would I deceive you?" GIF and removed the photo credit.
