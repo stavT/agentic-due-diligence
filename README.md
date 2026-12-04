@@ -123,18 +123,6 @@ The [report skeleton](skills/startup-due-diligence/references/report.md) is the 
 
 The orchestrator locks the entity, researchers run in parallel, and only the merge writes the verdict.
 
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor':'#8B5CF6','primaryTextColor':'#ffffff','primaryBorderColor':'#7C5CFC','lineColor':'#A78BFA','secondaryColor':'#2E1065','tertiaryColor':'#1E1B4B'}}}%%
-flowchart TD
-  prompt[One prompt] --> lock[1 Entity lock]
-  lock -->|not locked| stop[Verdict: pass]
-  lock -->|locked| fan[Phases 2 to 11]
-  fan --> people[5 People patterns]
-  fan --> rest[Product, leaders, funding, legal, and the rest]
-  people --> verdict[One-line verdict]
-  rest --> verdict
-```
-
 Evidence over vibes. People signals beat a press release. Read only. If a fact is missing, write not found.
 
 ## Install for Claude Code, Cursor, Codex, and other agents
