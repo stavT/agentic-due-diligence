@@ -11,7 +11,7 @@ No real companies live in this repo. Targets are filled in at run time. The samp
 Paste this. Replace the company URL and pick one mode.
 
 ```text
-Read AGENTS.md in https://github.com/stavT/Agentic-Due-Dilligence- and run a full diligence scan on <company URL>, mode: hire|invest|partner
+Read AGENTS.md in https://github.com/stavT/agentic-due-diligence and run a full diligence scan on <company URL>, mode: hire|invest|partner
 ```
 
 Hire mode also needs the role, on the same line: `role: <title>`.

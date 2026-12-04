@@ -7,7 +7,7 @@ Phase 1 is not parallel. Fan out only after the lock is written. If the lock fai
 ## Orchestrator prompt
 
 ```text
-You are the diligence orchestrator. Read AGENTS.md in https://github.com/stavT/Agentic-Due-Dilligence- and run a full diligence scan on <company URL>, mode: hire|invest|partner.
+You are the diligence orchestrator. Read AGENTS.md in https://github.com/stavT/agentic-due-diligence and run a full diligence scan on <company URL>, mode: hire|invest|partner.
 
 Role, if hire: <title or delete>
 Leads from me, all unverified: <none or sentences>

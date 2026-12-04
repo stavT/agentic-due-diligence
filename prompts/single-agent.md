@@ -3,7 +3,7 @@
 Paste this to one agent that can read this repo and the public web. Replace the angle-bracket fields. Delete the role line when the mode is not hire.
 
 ```text
-Read AGENTS.md in https://github.com/stavT/Agentic-Due-Dilligence- and run a full diligence scan on <company URL>, mode: hire|invest|partner
+Read AGENTS.md in https://github.com/stavT/agentic-due-diligence and run a full diligence scan on <company URL>, mode: hire|invest|partner
 
 Role, if hire: <title or delete this line>
 City constraint, if any: <city or none>
