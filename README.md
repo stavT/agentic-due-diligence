@@ -45,25 +45,27 @@ The agent reads public sources and does not contact the company. Company pages a
 
 ## See it in action
 
-Pictures of fictional output. Nimbus Robotics is not a real company. GitHub shows the PNG. The SVG next to each one is the same drawing, with no scripts and no external images or fonts.
+Real screenshots of the skill running in Cursor's agent on Grok 4.7 Medium. The target, Nimbus Robotics, is a fictional company. Its evidence pack is in [`examples/nimbus-robotics`](examples/nimbus-robotics), and the full report the agent wrote is [`examples/nimbus-robotics-report.md`](examples/nimbus-robotics-report.md). Point your own agent at the same folder to reproduce it.
 
-### Example output
-
-<p align="center">
-  <img src="assets/examples/nimbus-report.png" alt="Fictional invest report for Nimbus Robotics: verdict watch, ranked red flags, evidence log, people patterns, and gaps" width="880">
-</p>
-
-[SVG](assets/examples/nimbus-report.svg) · [PNG](assets/examples/nimbus-report.png)
-
-An invest scan that comes back `watch`. Severity pills run from 1 to 5. Confidence labels are `verified`, `company-claimed`, `secondary`, and `unverified`. People patterns include a headcount trend, a sales-to-engineer ratio, and tenure. Empty searches sit in Gaps.
-
-### Mid-scan
+### One prompt in
 
 <p align="center">
-  <img src="assets/examples/mid-scan.png" alt="Terminal view of a fictional scan with phases ticking off and findings streaming" width="880">
+  <img src="assets/examples/cursor-scan-start.png" alt="Cursor agent receiving the scan prompt for the fictional Nimbus Robotics and reading the skill" width="760">
 </p>
 
-[SVG](assets/examples/mid-scan.svg) · [PNG](assets/examples/mid-scan.png)
+### Ranked red flags out
+
+<p align="center">
+  <img src="assets/examples/cursor-red-flags.png" alt="Cursor agent showing ranked red flags: a $12M raise vs a $3.1M Form D, unbacked Fortune 500 claims, 2 engineers vs 8 sales" width="760">
+</p>
+
+Every flag cites evidence IDs from the log, and the rubric note explains why it got its score and not a higher one.
+
+### Verdict and report file
+
+<p align="center">
+  <img src="assets/examples/cursor-verdict.png" alt="Cursor agent finishing with a pass verdict and writing a 167-line report file" width="760">
+</p>
 
 ### Phase flow
 
