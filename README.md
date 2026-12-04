@@ -2,17 +2,45 @@
 
 <p align="center">Point any coding agent at this repo. Get one evidence-backed scan, with a source on every claim.</p>
 
+## Install
+
+Requires Node.js 22.20 or later. From the project you want the skills in:
+
+```bash
+npx skills add stavT/agentic-due-diligence
+```
+
+That is the [skills CLI](https://github.com/vercel-labs/skills). It discovers `skills/<name>/SKILL.md` and installs every skill it finds. The agent then triggers a skill from its `description`, with no slash command.
+
+```bash
+# one skill, no prompts
+npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -y
+
+# available in every project
+npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -g -y
+
+# one agent
+npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a claude-code -y
+```
+
+Say `run startup due diligence on <company URL>`. For a full scan the skill to name is `startup-due-diligence`.
+
+The `/due-diligence` slash command is not part of this install. It comes from the Claude Code plugin, in the section below.
+
 <p align="center">
   <img src="assets/mascot.svg" alt="A purple rounded star mascot with two oval eyes" width="180">
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-8B5CF6?style=flat-square"></a>
+  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-8B5CF6?style=flat-square&logo=opensourceinitiative&logoColor=white"></a>
   <a href="skills/"><img alt="14 skills" src="https://img.shields.io/badge/skills-14-7C5CFC?style=flat-square"></a>
-  <a href="#claude-code"><img alt="Works with Claude Code" src="https://img.shields.io/badge/Claude%20Code-supported-8B5CF6?style=flat-square"></a>
-  <a href="#cursor"><img alt="Works with Cursor" src="https://img.shields.io/badge/Cursor-supported-7C5CFC?style=flat-square"></a>
+  <a href="#claude-code"><img alt="Works with Claude Code" src="https://img.shields.io/badge/Claude%20Code-supported-8B5CF6?style=flat-square&logo=claude&logoColor=white"></a>
+  <a href="#cursor"><img alt="Works with Cursor" src="https://img.shields.io/badge/Cursor-supported-7C5CFC?style=flat-square&logo=cursor&logoColor=white"></a>
   <a href="#codex"><img alt="Works with Codex" src="https://img.shields.io/badge/Codex-supported-8B5CF6?style=flat-square"></a>
-  <a href="AGENTS.md"><img alt="AGENTS.md fallback" src="https://img.shields.io/badge/AGENTS.md-fallback-7C5CFC?style=flat-square"></a>
+  <a href="#gemini-cli"><img alt="Works with Gemini CLI" src="https://img.shields.io/badge/Gemini%20CLI-supported-7C5CFC?style=flat-square&logo=googlegemini&logoColor=white"></a>
+  <a href="#github-copilot"><img alt="Works with GitHub Copilot" src="https://img.shields.io/badge/GitHub%20Copilot-supported-8B5CF6?style=flat-square&logo=githubcopilot&logoColor=white"></a>
+  <a href="#always-on"><img alt="Grok Bot and always-on agents" src="https://img.shields.io/badge/Grok%20Bot%20%2F%20always--on-supported-7C5CFC?style=flat-square"></a>
+  <a href="AGENTS.md"><img alt="AGENTS.md fallback" src="https://img.shields.io/badge/AGENTS.md-fallback-8B5CF6?style=flat-square&logo=markdown&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -21,59 +49,156 @@
 
 The agent reads public sources. It does not contact the company. Company pages count as claims. Empty searches are written as **not found**. No real companies are stored in this repo. The sample is Example Co.
 
-## Best with always-on agents
-
-This pack is designed to work best with always-on agents such as Grok Bot, Dots, and other persistent agents. They can run a long multi-phase scan in the background, keep a signed-in browser the operator already uses so login-gated pages can be read (employee lists, review sites, forums), re-run the scan on a schedule, and deliver a ranked red-flag report when hires, departures, layoffs, or funding change.
-
-It still works in Claude Code, Cursor, and Codex. A one-shot session follows the same skills. If a page is login-walled and there is no session, the report records the gap. Reading a session the operator already signed into is still passive. The agent does not message anyone. See [SECURITY.md](SECURITY.md).
-
-## Quickstart
-
-```text
-Read AGENTS.md in https://github.com/stavT/agentic-due-diligence and run a full diligence scan on <company URL>, mode: hire|invest|partner
-```
-
-Hire mode can add `role: <title>` on the same line.
-
 | Mode | Question | Verdict |
 | --- | --- | --- |
 | `hire` | Should a candidate take this employer seriously? | apply / backup / pass |
 | `invest` | Do the claims match the records? | invest / watch / pass |
 | `partner` | Can you rely on this vendor to deliver? | partner / watch / pass |
 
-### Claude Code
+Hire mode can add the role in the same sentence: `run startup due diligence on <url>, mode hire, role <title>`.
+
+## Quickstart by agent
+
+<a id="claude-code"></a>
+<details>
+<summary>Claude Code</summary>
+
+Two different installs. The plugin adds the slash command. The skills CLI only adds skills, which trigger from their descriptions.
+
+Plugin, from a Claude Code session ([install docs](https://code.claude.com/docs/en/plugins/install)):
 
 ```text
 /plugin marketplace add stavT/agentic-due-diligence
 /plugin install agentic-due-diligence@agentic-due-diligence
+```
+
+Then:
+
+```text
 /due-diligence <company URL> hire
 ```
 
-Manifest: [.claude-plugin/plugin.json](.claude-plugin/plugin.json). Command: [commands/due-diligence.md](commands/due-diligence.md).
+`hire` may be `invest` or `partner`. The command file is [commands/due-diligence.md](commands/due-diligence.md). The marketplace name and the plugin name are both `agentic-due-diligence` ([.claude-plugin/marketplace.json](.claude-plugin/marketplace.json), [.claude-plugin/plugin.json](.claude-plugin/plugin.json)).
 
-### Cursor
+Skills only, no slash command:
 
-In Agent chat:
-
-```text
-/add-plugin agentic-due-diligence
+```bash
+npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a claude-code -y
 ```
 
-Opening this repo also loads [.cursor/rules/due-diligence.mdc](.cursor/rules/due-diligence.mdc), which points at the skills. Manifest: [.cursor-plugin/plugin.json](.cursor-plugin/plugin.json).
+Then say `run startup due diligence on <url>`.
 
-### Codex
+</details>
 
-Install the plugin from this repository. Codex reads [.codex-plugin/plugin.json](.codex-plugin/plugin.json) (`skills` points at `skills/`). Then use the one-line prompt above.
+<a id="cursor"></a>
+<details>
+<summary>Cursor</summary>
 
-### Plain clone
+```bash
+npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a cursor -y
+```
+
+Project installs land in `.agents/skills/`. A global install (`-g`) lands in `~/.cursor/skills/`. Cursor triggers the skill from its description. Say `run startup due diligence on <url>`.
+
+A plain clone of this repo also loads [.cursor/rules/due-diligence.mdc](.cursor/rules/due-diligence.mdc) and [AGENTS.md](AGENTS.md). Open the repo and ask for the scan. There is no Cursor slash command for this pack.
+
+</details>
+
+<a id="codex"></a>
+<details>
+<summary>Codex</summary>
+
+Plugin, from the Codex CLI ([plugin commands](https://learn.chatgpt.com/docs/developer-commands.md)):
+
+```bash
+codex plugin marketplace add stavT/agentic-due-diligence
+codex plugin add agentic-due-diligence@agentic-due-diligence
+```
+
+Or install the skill, which triggers from its description:
+
+```bash
+npx skills add stavT/agentic-due-diligence --skill startup-due-diligence -a codex -y
+```
+
+Project path: `.agents/skills/`. Global path: `~/.agents/skills/`. Say `run startup due diligence on <url>`. A clone can also be pointed at [AGENTS.md](AGENTS.md). This plugin does not add `/due-diligence`.
+
+</details>
+
+<a id="gemini-cli"></a>
+<details>
+<summary>Gemini CLI</summary>
+
+From the Gemini CLI docs ([Agent Skills](https://geminicli.com/docs/cli/skills/)):
+
+```bash
+gemini skills install https://github.com/stavT/agentic-due-diligence.git --consent
+```
+
+In the Gemini session:
+
+```text
+/skills reload
+```
+
+Then say `run startup due diligence on <url>`. Gemini reads the skill `description` and asks before it activates the skill. The same files install with `npx skills add … -a gemini-cli` into `.agents/skills/` (project) or `~/.gemini/skills/` (global).
+
+</details>
+
+<a id="github-copilot"></a>
+<details>
+<summary>GitHub Copilot</summary>
+
+Requires GitHub CLI 2.90 or later ([`gh skill install`](https://cli.github.com/manual/gh_skill_install)):
+
+```bash
+gh skill install stavT/agentic-due-diligence startup-due-diligence --agent github-copilot --scope user
+```
+
+Change `--agent` to `claude-code`, `cursor`, `codex`, or `gemini-cli` when you want a different host. `--scope user` installs for every project. The default scope is the current project. Copilot triggers the skill from its description. Say `run startup due diligence on <url>`.
+
+</details>
+
+<a id="always-on"></a>
+<details>
+<summary>Grok Bot, Dots, and other always-on agents</summary>
+
+Paste this. Replace the URL and the mode.
+
+```text
+Read AGENTS.md in https://github.com/stavT/agentic-due-diligence and run a full diligence scan on <company URL>, mode: hire
+```
+
+Or ask the agent to save that as a reusable skill. These agents can run the scan on a schedule and watch a company for new hires, departures, layoffs, and funding. If the operator is already signed into a browser, the agent may read LinkedIn, review sites, and forums through that session. It still must not message anyone. See [SECURITY.md](SECURITY.md). This page does not document product menus for those agents.
+
+</details>
+
+<a id="any-agent"></a>
+<details>
+<summary>Any other agent</summary>
 
 ```bash
 git clone https://github.com/stavT/agentic-due-diligence.git
 ```
 
-[AGENTS.md](AGENTS.md) is the universal fallback. An agent that never loads plugins can still run the scan from that file. The same instructions are split into skills for harnesses that discover `skills/*/SKILL.md`.
+Point the agent at [AGENTS.md](AGENTS.md). That file is enough for a full scan. Say `run startup due diligence on <url>`.
 
-Longer prompts: [single agent](skills/startup-due-diligence/references/single-agent-prompt.md), [orchestrator plus sub-agents](skills/startup-due-diligence/references/orchestrator-prompt.md).
+The skills CLI also supports OpenCode, Gemini CLI, Copilot, and the rest of its agent list (`npx skills add … -a opencode`). See [supported agents](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
+
+</details>
+
+Longer prompts, if you are briefing a sub-agent by hand: [single agent](skills/startup-due-diligence/references/single-agent-prompt.md), [orchestrator](skills/startup-due-diligence/references/orchestrator-prompt.md).
+
+## Troubleshooting
+
+| Problem | What to do |
+| --- | --- |
+| `npx skills` refuses to run | Install Node.js 22.20 or later. `node -v` must print `v22.20` or a newer 22, or any 24+. |
+| `No skills found` | The repo must contain `skills/<name>/SKILL.md` with `name` and `description` in the frontmatter. This repo does. |
+| Private repository | `npx skills add` uses your existing git credentials, then `gh` if that fails. If you cannot clone `stavT/agentic-due-diligence`, pass a local checkout: `npx skills add ./agentic-due-diligence --skill startup-due-diligence -y`. |
+| Skill does not trigger | Start a new session. In Gemini CLI run `/skills reload`. Confirm the files with `npx skills list` or `gh skill list`. The description is what the agent matches. |
+| Expected `/due-diligence` and it is missing | The slash command is only installed by the Claude Code plugin (`/plugin install agentic-due-diligence@agentic-due-diligence`). `npx skills` and `gh skill` do not install it. |
+| Login-walled page | With no signed-in browser, the report says `not found (login wall)`. Do not create an account to get past it. |
 
 ## How it works
 
@@ -153,13 +278,3 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). The code of conduct is [CODE_OF_CONDUCT.
 ## License
 
 [MIT](LICENSE).
-
-## GitHub About
-
-Set these on the repository. They are not applied automatically.
-
-Suggested description:
-
-> Evidence-backed startup due diligence skills for Claude Code, Cursor, Codex, and any agent that reads AGENTS.md.
-
-Suggested topics: `agent-skills`, `due-diligence`, `startup`, `claude-code`, `cursor`, `codex`, `agents-md`, `company-research`

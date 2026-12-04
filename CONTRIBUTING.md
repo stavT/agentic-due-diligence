@@ -29,11 +29,3 @@ The same check runs in GitHub Actions.
 ## Reports
 
 A finished report must include: Run header, Entity lock, Evidence log, Findings by phase, Red flags, Green flags, Gaps, and Verdict. The sample is `examples/example-co-report.md`. It is fiction.
-
-## GitHub About
-
-The owner sets these manually. Suggested description:
-
-> Evidence-backed startup due diligence skills for Claude Code, Cursor, Codex, and any agent that reads AGENTS.md.
-
-Suggested topics: `agent-skills`, `due-diligence`, `startup`, `claude-code`, `cursor`, `codex`, `agents-md`, `company-research`

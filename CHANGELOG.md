@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+- Lead the README with `npx skills add stavT/agentic-due-diligence`.
+- Document a per-agent quickstart for Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, always-on agents, and a plain AGENTS.md clone.
+- Separate description-triggered skills from the Claude Code `/due-diligence` slash command.
+
 ## 1.0.0
 
 - Restructured the playbook into Agent Skills. Each phase is a skill with a when-to-use description, a module, and acceptance tests.

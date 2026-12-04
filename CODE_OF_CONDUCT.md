@@ -21,6 +21,6 @@ Contributors and maintainers keep this a respectful place to report bugs, improv
 
 ## Enforcement
 
-Maintainers may edit or close comments, issues, and pull requests that break this code. Report a conduct problem through a private security advisory on this repository, or by emailing the maintainers if a private channel is listed on the GitHub org. Describe what happened. Do not include a dossier on a private person.
+Maintainers may edit or close comments, issues, and pull requests that break this code. Report a conduct problem through a private security advisory on this repository. Describe what happened. Do not include a dossier on a private person.
 
 This code is adapted from the Contributor Covenant, version 2.1.
