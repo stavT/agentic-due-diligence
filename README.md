@@ -68,16 +68,6 @@ Every flag cites evidence IDs from the log, and the rubric note explains why it 
   <img src="assets/examples/cursor-verdict.png" alt="Cursor agent finishing with a pass verdict and writing a 167-line report file" width="760">
 </p>
 
-### Phase flow
-
-<p align="center">
-  <img src="assets/examples/phase-flow.png" alt="Flow from the orchestrator through parallel researchers to a merged report" width="880">
-</p>
-
-[SVG](assets/examples/phase-flow.svg) · [PNG](assets/examples/phase-flow.png)
-
-The orchestrator locks the entity, researchers run in parallel, and only the merge writes the verdict.
-
 ### What if you'd run this on Theranos in 2014?
 
 Satire. After the fact.
@@ -122,6 +112,14 @@ The report shape is [report.md](skills/startup-due-diligence/references/report.m
 2. Phase 1 locks the legal entity. If two entities still fit, the verdict is `pass`. A missing suffix, with one brand and no competing entity, is a gap, and the scan continues.
 3. Phases 2–11 run after the lock. People patterns are mandatory. Hire mode adds role fit.
 4. The orchestrator writes one evidence log and one verdict. Phase notes do not.
+
+<p align="center">
+  <img src="assets/examples/phase-flow.png" alt="Flow from the orchestrator through parallel researchers to a merged report" width="880">
+</p>
+
+[SVG](assets/examples/phase-flow.svg) · [PNG](assets/examples/phase-flow.png)
+
+The orchestrator locks the entity, researchers run in parallel, and only the merge writes the verdict.
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'primaryColor':'#8B5CF6','primaryTextColor':'#ffffff','primaryBorderColor':'#7C5CFC','lineColor':'#A78BFA','secondaryColor':'#2E1065','tertiaryColor':'#1E1B4B'}}}%%
