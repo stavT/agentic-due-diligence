@@ -54,7 +54,7 @@ One tell is a reason to look closer. Three tells and you label the piece `compan
 
 | Signal | Typical score |
 | --- | --- |
-| Heavy announcement pace, and phases 2 and 8 found thin traction | 4 |
+| Heavy announcement pace, and phases 2 and 8 found thin traction | 4. A customer count or a logo list that appears only in a release or a press article is the product row at 3, not this row. |
 | The main public "coverage" is sponsored or partner content | 3, or 4 if it is the only coverage |
 | Award with no methodology, no cohort, and no data, used as proof of scale | 3, or 4 when it substitutes for customers |
 | "Hundreds of jobs" or similar local promise with no hiring evidence in phase 5 | 3 |

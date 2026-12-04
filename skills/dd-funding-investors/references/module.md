@@ -60,12 +60,15 @@ Pick a cost assumption and show it ("this run used $20,000 fully loaded per pers
 | Signal | Typical score |
 | --- | --- |
 | Press amount and Form D amount disagree | 4, or 5 if the larger number is doing work in an invest decision and no later filing explains it |
+| A reported round names its investors, and no filing contradicts the amount | 3. A missing Form D is a gap. Do not raise it to 4 because the number is large or is used in a pitch. |
+| A directory, aggregator, or jobs profile shows an older round after a later round is in a press report or a filing | 2. Write it as a gap. Do not treat the later round as fabricated, and do not use the directory as a contradicting filing. |
 | No filing, no investor name, and a specific round size in the pitch | 4 in invest, 3 otherwise |
+| A named officer gives a calendar date for profitability or for a next round, the evidence freeze is after that date, and there is no confirmation and no later round | 3. Do not use this row when the date is still ahead of the freeze. Do not raise it to 4 or 5. |
 | Valuation with no source | 3, and do not repeat the number in the verdict |
 | Investor page does not list the company, while the company lists the investor | 3 |
 | Related persons on Form D overlap the board in a way phase 4 should score | hand off to phase 4 — do not double-count |
 | Filing, investor post, and amount all agree | green flag |
-| The filing states going-concern doubt, or cash that does not cover the burn or obligations in that filing | score once, from the rubric | Quote it in findings. Do not also score it as leverage. |
+| The filing states substantial doubt, a material uncertainty relating to going concern, that continuation depends on financing that is not guaranteed, or cash that does not cover the burn or obligations in that filing | score once, from the rubric | Quote it in findings. Do not also score it as leverage. |
 
 Undisclosed does not mean illegal. Many companies file late or not in a way your search found. Say "no Form D found on <date>" rather than "they hid the round."
 

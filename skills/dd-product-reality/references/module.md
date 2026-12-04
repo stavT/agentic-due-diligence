@@ -49,6 +49,7 @@ site:<DOMAIN> "years" (experience OR building OR research OR deployed)
 | Named reporting says a different mechanism does the work the company says its product does, and the evidence has no rebuttal | 5 in invest and partner when that mechanism is the product. 4 in hire. | Use the rubric row. Do not treat a single anonymous review as this row. |
 | "X years of work" squeezed into a formation that is much younger, or "X years delivered in Y weeks" | 4 when they use it as proof of maturity |
 | Customer logos you cannot tie to a named person or a customer-side source | 3 |
+| A customer count or a logo list appears only in a company release or a press article | 3, and the claim stays company-claimed. Do not score it 4 or 5 unless the company lowers the figure, named reporting contradicts the mechanism, or the company later cuts the count. |
 | Pricing and docs both absent, and careers is mostly sales roles | 3, and feed phase 5 |
 | GitHub that is a fork, a renamed tutorial, or untouched for a long time, offered as proof of a team | 3 |
 | A real changelog, named customers you can trace, and public docs | green flag, not a red flag |
