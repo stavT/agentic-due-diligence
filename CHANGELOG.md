@@ -1,9 +1,13 @@
 # Changelog
 
+## 1.3.1
+
+- Replaced the portrait on the Theranos satire card with the "Why would I deceive you?" GIF and removed the photo credit.
+
 ## 1.3.0
 
 - Added real Cursor screenshots of a scan on the fictional Nimbus Robotics, its evidence pack and full report under `examples/`, a phase-flow diagram, and a labeled Theranos satire card.
-- Credited the 2014 Elizabeth Holmes portrait (Max Morse for TechCrunch, CC BY 2.0) used only on that satire card.
+- Labeled the Theranos satire card.
 
 ## 1.2.0
 
