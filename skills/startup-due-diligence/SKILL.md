@@ -1,6 +1,6 @@
 ---
 name: startup-due-diligence
-description: "Run a full hire, invest, or partner diligence scan and merge it into one evidence-backed report. Use when the user wants a complete company scan, a verdict, or a ranked red-flag report."
+description: "Open-source startup due diligence agent skill. Run a full hire, invest, or partner scan and merge it into one evidence-backed report with ranked red flags. Use when the user wants a complete company scan, a verdict, or a ranked red-flag report."
 ---
 
 # Startup due diligence
