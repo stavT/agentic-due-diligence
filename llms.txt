@@ -1,6 +1,6 @@
-# Agentic Due Diligence
+# Agentic Due Diligence: startup due diligence agent skill
 
-> Open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts. Passive research only.
+> Open-source startup due diligence agent skill: ranked red flags and hire, invest or partner verdicts. Passive research only.
 
 Agentic Due Diligence is an open-source [Agent Skills](https://agentskills.io) pack for coding agents (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Grok, Dots, and any agent that can read AGENTS.md). It runs a company scan from public sources, including reverse due diligence when you need to vet a startup before joining. It does not contact companies. Company pages are claims until filings or independent sources back them. Empty searches are written as not found.
 

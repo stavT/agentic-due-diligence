@@ -1,6 +1,6 @@
-# Agentic Due Diligence
+# Agentic Due Diligence: startup due diligence agent skill
 
-> Open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts. Passive research only.
+> Open-source startup due diligence agent skill: ranked red flags and hire, invest or partner verdicts. Passive research only.
 
 Site: https://stavt.github.io/agentic-due-diligence/
 Source: https://github.com/stavT/agentic-due-diligence
