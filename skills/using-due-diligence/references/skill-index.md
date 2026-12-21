@@ -18,5 +18,6 @@ Load the row you need. A full scan starts at `startup-due-diligence` and then pu
 | [dd-press-forensics](../../dd-press-forensics/SKILL.md) | Phase 10. Use after product and funding notes exist, so announcement volume can be compared with evidence. |
 | [dd-legal-reputation](../../dd-legal-reputation/SKILL.md) | Phase 11. Use after the entity is locked. Attach a case only when the caption matches the lock. |
 | [dd-role-fit](../../dd-role-fit/SKILL.md) | Phase 12. Use in hire mode. In invest or partner mode, write skipped unless the user also asked whether hiring is real. |
+| [dd-deeptech-hardware](../../dd-deeptech-hardware/SKILL.md) | Optional domain phase. Use after the entity is locked when evaluating physical-tech, hardware, robotics, energy, biotech, or university spin-off claims. |
 
 Reference files for the full scan live in [startup-due-diligence/references](../../startup-due-diligence/references/).

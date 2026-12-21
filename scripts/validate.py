@@ -30,6 +30,7 @@ REQUIRED_SKILLS = {
     "dd-press-forensics",
     "dd-legal-reputation",
     "dd-role-fit",
+    "dd-deeptech-hardware",
 }
 
 PHASE_SKILLS = REQUIRED_SKILLS - {"using-due-diligence", "startup-due-diligence"}
